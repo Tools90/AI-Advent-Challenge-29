@@ -1,0 +1,444 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 29 — LLM Tuning</title>
+  <style>
+    :root { --ink:#17212b; --muted:#687789; --blue:#2563eb; --green:#17795e; --red:#b42318; --amber:#a15c00; --line:#dce3eb; --paper:#f4f7fb; --card:#fff; --mono:"Cascadia Code",Consolas,monospace; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:13px/1.45 "Segoe UI",system-ui,sans-serif; }
+    button,input,select,textarea { font:inherit; }
+    button { cursor:pointer; }
+    .topbar { display:flex; align-items:center; gap:12px; padding:12px 18px; background:rgba(255,255,255,.94); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+    .brand { display:flex; gap:10px; align-items:center; min-width:260px; }
+    .logo { width:32px; height:32px; display:grid; place-items:center; border-radius:9px; color:#fff; font-weight:800; background:linear-gradient(135deg,#2563eb,#0ea5e9); }
+    .brand b { display:block; font-size:14px; } .brand span { display:block; color:var(--muted); font-size:11px; }
+    .badges { margin-left:auto; display:flex; gap:7px; align-items:center; flex-wrap:wrap; }
+    .badge { padding:5px 9px; border:1px solid var(--line); border-radius:999px; background:#fff; color:var(--muted); font:10px var(--mono); }
+    .badge.ok { color:var(--green); border-color:#b8e1d3; background:#e9f7f1; }
+    .badge.bad { color:var(--red); border-color:#efc5c0; background:#fff0ee; }
+    .model-select { height:31px; max-width:260px; padding:0 9px; border:1px solid var(--line); border-radius:8px; background:#fff; font:11px var(--mono); }
+    .layout { display:grid; grid-template-columns:270px minmax(0,1fr); gap:14px; padding:14px; max-width:1550px; margin:0 auto; }
+    .sidebar { display:grid; gap:10px; align-content:start; }
+    .block,.panel { background:var(--card); border:1px solid var(--line); border-radius:12px; box-shadow:0 8px 24px rgba(23,33,43,.035); }
+    .block { padding:13px; } .block h3 { margin:0 0 9px; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    .kv { display:grid; gap:5px; } .kv div { display:flex; justify-content:space-between; gap:8px; font-size:11.5px; } .kv span { color:var(--muted); } .kv b { text-align:right; font:10.5px var(--mono); }
+    .field { display:grid; gap:3px; margin-bottom:8px; } .field label { color:var(--muted); font-size:9px; text-transform:uppercase; letter-spacing:.06em; }
+    .field select,.field input { height:30px; padding:0 8px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+    .btn { border:1px solid var(--ink); background:var(--ink); color:#fff; padding:8px 12px; border-radius:8px; font-size:12px; }
+    .btn.ghost { background:#fff; color:var(--ink); border-color:var(--line); } .btn.blue { background:var(--blue); border-color:var(--blue); } .btn:disabled { opacity:.5; cursor:not-allowed; }
+    .btn.danger { background:#fff; color:var(--red); border-color:#efc5c0; } .btn.full { width:100%; }
+    .tabs { display:flex; gap:6px; margin-bottom:10px; } .tab { padding:8px 12px; border:1px solid var(--line); background:#fff; color:var(--muted); border-radius:8px; font-size:12px; } .tab.active { color:var(--blue); border-color:var(--blue); }
+    .panel { padding:16px; min-height:70vh; } .view[hidden] { display:none !important; }
+    .panel-head { display:flex; gap:12px; align-items:flex-start; margin-bottom:12px; } .panel-head h2 { margin:0; font-size:19px; } .panel-head p { margin:4px 0 0; color:var(--muted); font-size:12px; } .spacer { flex:1; }
+    .settings { display:flex; gap:8px; align-items:flex-end; flex-wrap:wrap; padding:10px; background:#f8fafd; border:1px solid var(--line); border-radius:9px; margin-bottom:11px; }
+    .settings .field { margin-bottom:0; } .settings .field input { width:90px; }
+    .question-row { display:flex; gap:8px; align-items:flex-end; } .question-row textarea { flex:1; min-height:54px; max-height:160px; padding:10px; border:1px solid var(--line); border-radius:9px; background:#fff; resize:vertical; }
+    .statusline { min-height:18px; margin-top:8px; color:var(--muted); font:10px var(--mono); } .statusline.error { color:var(--red); }
+    #viewChat { display:flex; flex-direction:column; min-height:72vh; }
+    .chat-log { flex:1; display:flex; flex-direction:column; gap:18px; min-height:360px; max-height:62vh; overflow:auto; padding:10px 4px 22px; }
+    .chat-msg { max-width:none; padding:0; border:0; background:transparent; border-radius:0; }
+    .chat-msg.user { align-self:flex-end; max-width:74%; padding:10px 14px; border-radius:16px 16px 4px 16px; background:var(--blue); color:#fff; box-shadow:0 3px 10px rgba(37,99,235,.16); white-space:pre-wrap; }
+    .chat-msg.assistant { align-self:stretch; padding:2px 0 15px; border-bottom:1px solid #edf1f6; background:transparent; }
+    .chat-msg .chat-role { font:9px var(--mono); text-transform:uppercase; letter-spacing:.06em; opacity:.75; margin-bottom:6px; }
+    .chat-msg.assistant .chat-role { color:var(--blue); opacity:1; }
+    .chat-msg .chat-content { white-space:pre-wrap; overflow-wrap:anywhere; font-size:13.5px; line-height:1.6; max-width:900px; }
+    .chat-msg.error { background:#fff7f5; border:1px solid #efc5c0; border-radius:9px; padding:10px 12px; color:var(--red); }
+    .chat-trace { margin-top:10px; border-top:1px dashed #e3eaf3; padding-top:8px; max-width:900px; }
+    .chat-trace summary { color:var(--blue); cursor:pointer; font-size:11px; }
+    .question-row { margin-top:auto; padding-top:12px; border-top:1px solid var(--line); }
+    .question-row textarea { border-radius:12px; min-height:50px; padding:12px 13px; box-shadow:inset 0 1px 2px rgba(23,33,43,.03); }
+    .question-row .btn { height:44px; padding:0 18px; border-radius:10px; }
+    .meta { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; } .metric { padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#f7f9fc; font:10px var(--mono); color:var(--muted); }
+    .metric b { color:var(--ink); }
+    .citations { display:grid; gap:6px; margin-top:10px; } .citation { padding:8px 10px; border:1px solid #cfe0ff; border-radius:7px; background:#f7faff; font-size:11px; } .citation b { color:var(--blue); }
+    .context-list { display:grid; gap:6px; margin-top:10px; } .context-item { padding:8px 10px; border:1px solid var(--line); border-radius:7px; background:#fbfcfe; font-size:10.5px; } .context-item pre { margin:5px 0 0; max-height:160px; overflow:auto; white-space:pre-wrap; font:9.5px var(--mono); color:var(--muted); }
+    table { width:100%; border-collapse:collapse; font-size:10.5px; } th,td { border-bottom:1px solid var(--line); padding:7px 6px; text-align:left; vertical-align:top; } th { color:var(--muted); font-size:9px; text-transform:uppercase; } td.num,th.num { text-align:right; font-family:var(--mono); }
+    .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:8px; margin-top:10px; }
+    .table-wrap tbody tr[data-case] { cursor:pointer; }
+    .table-wrap tbody tr[data-case]:hover { background:#f7faff; }
+    .table-wrap tbody tr[data-case].selected { background:#eef4ff; box-shadow:inset 3px 0 0 var(--blue); }
+    .log { margin-top:10px; max-height:180px; overflow:auto; padding:9px; background:#101722; color:#dbe7f3; border-radius:8px; font:10px/1.45 var(--mono); white-space:pre-wrap; }
+    .spinner { display:inline-block; width:10px; height:10px; border:2px solid #cfe0ff; border-top-color:var(--blue); border-radius:50%; animation:spin .8s linear infinite; margin-right:5px; vertical-align:-1px; } @keyframes spin { to { transform:rotate(360deg); } }
+    .empty { color:var(--muted); padding:24px; text-align:center; }
+    .context-pre { margin:6px 0 0; max-height:220px; overflow:auto; padding:8px; border:1px solid var(--line); border-radius:7px; background:#fbfcfe; white-space:pre-wrap; font:9.5px var(--mono); color:var(--muted); }
+    .progress { height:8px; background:#e9eef5; border-radius:999px; overflow:hidden; margin:8px 0 4px; }
+    .progress > div { height:100%; width:0; background:linear-gradient(90deg,#2563eb,#0ea5e9); transition:width .3s; }
+    .cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin:10px 0; }
+    .card { padding:10px; border:1px solid var(--line); border-radius:9px; background:#fbfcfe; }
+    .card span { display:block; color:var(--muted); font-size:9px; text-transform:uppercase; letter-spacing:.05em; }
+    .card b { display:block; margin-top:4px; font-size:12px; }
+    .recommend { padding:11px 12px; border:1px solid #b8e1d3; border-radius:9px; background:#f2fbf7; margin:10px 0; }
+    .recommend .line { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; }
+    .recommend .basis { margin-top:8px; color:var(--muted); font-size:11px; line-height:1.55; }
+    .recommend .basis b { color:var(--ink); }
+    .recommend .basis ul { margin:4px 0 0 16px; padding:0; }
+    .recommend .basis li { margin:2px 0; }
+    .hint { color:var(--muted); font-size:11px; }
+    .case-detail { margin-top:10px; padding:10px; border:1px solid var(--line); border-radius:8px; background:#fbfcfe; }
+    .case-detail h4 { margin:0 0 8px; }
+    .q-list { display:grid; gap:8px; margin-top:10px; }
+    .q-detail { border:1px solid var(--line); border-radius:8px; background:#fff; }
+    .q-detail summary { display:flex; gap:7px; align-items:center; flex-wrap:wrap; padding:9px 11px; cursor:pointer; font-size:12px; }
+    .q-detail summary .q-question { flex:1; min-width:240px; color:var(--ink); }
+    .q-detail[open] summary { border-bottom:1px solid var(--line); }
+    .q-body { padding:10px 11px; }
+    .q-badge { padding:3px 6px; border:1px solid var(--line); border-radius:999px; color:var(--muted); font:9px var(--mono); white-space:nowrap; }
+    .q-badge.good { color:var(--green); border-color:#b8e1d3; background:#e9f7f1; }
+    .q-badge.bad { color:var(--red); border-color:#efc5c0; background:#fff0ee; }
+    @media(max-width:900px){ .layout{grid-template-columns:1fr}.sidebar{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">29</div><div><b>Local LLM Tuning</b><span>Day 21 index · Ollama · Day 29</span></div></div>
+  <div class="badges">
+    <select class="model-select" id="modelSelect"></select>
+    <span class="badge" id="ollamaBadge">Ollama: …</span>
+    <span class="badge" id="modeBadge">benchmark: ready</span>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="block"><h3>Локальная LLM</h3><div class="kv">
+      <div><span>Ollama</span><b id="sideOllama">—</b></div>
+      <div><span>Моделей</span><b id="sideModels">—</b></div>
+      <div><span>Сообщений</span><b id="sideMessages">0</b></div>
+      <div><span>Индекс</span><b id="sideIndex">—</b></div>
+    </div></div>
+    <div class="block"><h3>Генерация</h3>
+      <div class="field"><label>top-K</label><select id="topK"><option>3</option><option selected>5</option><option>8</option></select></div>
+      <div class="field"><label>контекст</label><select id="contextMode"><option value="compressed" selected>сжатый</option><option value="truncate">урезанный</option><option value="raw">без сжатия</option></select></div>
+      <div class="field"><label>бюджет токенов</label><input id="budget" type="number" value="2600" min="500" max="12000" step="100"></div>
+      <div class="field"><label>num_ctx</label><select id="numCtx"><option>2048</option><option selected>4096</option><option>8192</option><option>16384</option></select></div>
+      <div class="field"><label>prompt</label><select id="promptTemplate"><option value="strict">strict</option><option value="compact">compact</option><option value="detailed" selected>detailed</option></select></div>
+    </div>
+    <div class="block"><button class="btn ghost full" id="clearBtn" type="button">Очистить</button><div style="margin-top:7px;color:var(--muted);font-size:11px">Чат, отчёты и логи. Индекс и модели останутся.</div></div>
+  </aside>
+  <main>
+    <div class="tabs"><button class="tab active" data-view="chat">RAG-чат</button><button class="tab" data-view="bench">Оптимизация</button></div>
+    <section class="panel view" id="viewChat">
+      <div class="panel-head"><div><h2>Чат с локальной базой</h2><p>Retrieval по индексу Day 21, генерация — выбранной локальной моделью.</p></div></div>
+      <div class="chat-log" id="chatLog"><div class="empty">Задайте вопрос — здесь появится история чата с источниками и параметрами запуска.</div></div>
+      <div class="question-row">
+        <textarea id="question" placeholder="Например: как в Day 23 устроен reranker?"></textarea>
+        <button class="btn blue" id="askBtn" type="button">Отправить</button>
+      </div>
+      <div class="statusline" id="status"></div>
+    </section>
+    <section class="panel view" id="viewBench" hidden>
+      <div class="panel-head">
+        <div><h2>Матрица оптимизации</h2><p id="benchIntro">3B Q4/Q8, 7B Q4, размер контекста и три prompt-шаблона на одних и тех же вопросах.</p></div>
+        <div class="spacer"></div>
+        <select class="model-select" id="presetSelect"><option value="quick">быстрый · 3 кейса</option><option value="full" selected>полный · 8 кейсов</option></select>
+        <button class="btn blue" id="benchBtn" type="button">Запустить</button>
+        <button class="btn danger" id="stopBenchBtn" type="button" disabled>Стоп</button>
+      </div>
+      <div class="statusline" id="benchStatus"></div>
+      <div class="progress"><div id="benchProgress"></div></div>
+      <div class="cards">
+        <div class="card"><span>лучшее качество</span><b id="bestCard">—</b></div>
+        <div class="card"><span>быстрее всего</span><b id="fastCard">—</b></div>
+        <div class="card"><span>лучшее качество/сек</span><b id="effCard">—</b></div>
+      </div>
+      <div class="recommend" id="recommend" hidden><div class="line"><div><b>Рекомендация</b><div class="hint" id="recommendText"></div><div class="basis" id="recommendBasis"></div></div></div></div>
+      <div class="statusline" id="lastStatus"></div>
+      <div class="hint" style="margin-top:7px">Нажмите на строку кейса, чтобы увидеть все вопросы этой модели и раскрыть ход выполнения каждого.</div>
+      <div class="table-wrap" id="benchTable"></div>
+      <div id="benchDetail"></div>
+      <div class="log" id="benchLog">Лог бенчмарка появится здесь.</div>
+    </section>
+  </main>
+</div>
+<script>
+  const state = { status:null, busy:false, benchTimer:null, report:null, chat:[], chatTimer:null, chatController:null, selectedCase:null };
+  const $ = (id) => document.getElementById(id);
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+  const num = (v,d=2) => v === null || v === undefined || v === "" ? "—" : Number(v).toFixed(d);
+  function errorText(v) {
+    if (typeof v === "string") return v;
+    if (Array.isArray(v)) return v.map((x) => x && typeof x === "object" ? [Array.isArray(x.loc)?x.loc.join("."):"", x.msg || x.message || JSON.stringify(x)].filter(Boolean).join(": ") : String(x)).join("; ");
+    if (v && typeof v === "object") return v.detail !== undefined ? errorText(v.detail) : (v.message || JSON.stringify(v));
+    return String(v ?? "Неизвестная ошибка");
+  }
+  async function api(path, options={}) {
+    const response = await fetch(path, { ...options, headers:{ "Content-Type":"application/json", ...(options.headers||{}) } });
+    let data = {}; try { data = await response.json(); } catch(_){}
+    if (!response.ok) throw new Error(errorText(data.detail ?? data.error ?? `HTTP ${response.status}`));
+    return data;
+  }
+  function clientLog(stage, data={}){
+    try { fetch("/api/clientlog", { method:"POST", headers:{ "Content-Type":"application/json" }, body:JSON.stringify({ stage, data }) }).catch(()=>{}); } catch (_) {}
+  }
+  window.addEventListener("error", (event) => clientLog("js-error", { message:event.message, file:event.filename, line:event.lineno, col:event.colno }));
+  window.addEventListener("unhandledrejection", (event) => clientLog("js-rejection", { message:String(event.reason && (event.reason.message || event.reason)) }));
+  function currentModel(){ return $("modelSelect").value || state.status?.default_model || "qwen2.5:3b"; }
+  function findCase(id){ return (state.report?.summaries || []).find((item) => item.id === id); }
+  function fillModels(){
+    const models = state.status?.models || [];
+    const current = $("modelSelect").value || state.status?.default_model;
+    $("modelSelect").innerHTML = models.map((m)=>`<option value="${esc(m.name)}">${esc(m.name)} · ${num(m.size_gb,1)} ГБ</option>`).join("") || `<option>${esc(state.status?.default_model || "qwen2.5:3b")}</option>`;
+    if (current && [...$("modelSelect").options].some((o)=>o.value===current)) $("modelSelect").value=current;
+  }
+  async function refreshStatus(){
+    try{
+      state.status = await api("/api/status");
+      fillModels();
+      $("ollamaBadge").textContent = "Ollama: online"; $("ollamaBadge").className="badge ok";
+      $("sideOllama").textContent="online"; $("sideModels").textContent=(state.status.models||[]).length;
+      $("sideIndex").textContent = state.status.index?.exists ? "Day 21" : "нет";
+      const benchItems = state.status.bench_items || 2;
+      $("benchIntro").textContent = `3B Q4/Q8, 7B Q4, размер контекста и три prompt-шаблона на одних и тех же ${benchItems} вопросах${benchItems === 2 ? " (режим разработки)" : ""}.`;
+      if ((state.status.missing_models || []).length) {
+        $("modeBadge").textContent = "нет модели: " + state.status.missing_models.join(", ");
+        $("modeBadge").className = "badge bad";
+      } else {
+        $("modeBadge").textContent = "benchmark: ready"; $("modeBadge").className = "badge";
+      }
+    }catch(err){
+      $("ollamaBadge").textContent="Ollama: offline"; $("ollamaBadge").className="badge bad"; $("sideOllama").textContent="offline";
+      $("modeBadge").textContent="offline"; $("modeBadge").className="badge bad";
+    }
+  }
+  function metrics(result){
+    const c=result.context||{}; const llm=result.llm||{};
+    return `<div class="meta">
+      <span class="metric">chunks <b>${c.chunks??"—"}</b></span>
+      <span class="metric">ctx tokens <b>${c.tokens??"—"}</b></span>
+      <span class="metric">latency <b>${llm.latency_ms?num(llm.latency_ms/1000,1)+" с":"—"}</b></span>
+      <span class="metric">first token <b>${llm.first_token_ms?num(llm.first_token_ms,0)+" мс":"—"}</b></span>
+      <span class="metric">retries <b>${result.retries??0}</b></span>
+    </div>`;
+  }
+  const CHAT_KEY = "day29chat";
+  const CHAT_VERSION = "day29-chat-v1";
+  if (localStorage.getItem("day29chatVersion") !== CHAT_VERSION) {
+    localStorage.removeItem(CHAT_KEY);
+    localStorage.setItem("day29chatVersion", CHAT_VERSION);
+  }
+  function saveChat(){ try { localStorage.setItem(CHAT_KEY, JSON.stringify(state.chat)); } catch (_) {} }
+  async function loadChat(){
+    try {
+      const data = await api("/api/history");
+      state.chat = Array.isArray(data.messages) ? data.messages.map((message) => message.loading ? { ...message, loading:false, error:"Запрос был прерван при закрытии страницы." } : message) : [];
+    } catch (_) {
+      try { const raw = JSON.parse(localStorage.getItem(CHAT_KEY) || "[]"); state.chat = Array.isArray(raw) ? raw : []; } catch (_) { state.chat = []; }
+    }
+    renderChat();
+  }
+  function chatTrace(result){
+    if (!result) return "";
+    const context = result.context || {};
+    const citations = (result.citations || []).map((item) => `<div class="citation"><b>${esc(item.source)}</b> · ${esc(item.section)}<br><code>${esc(item.quote)}</code></div>`).join("");
+    const chunks = ((result.retrieval || {}).after || []).map((item) => `<div class="context-item"><b>${esc(item.source)}</b> · ${esc(item.section)} <span>${num(item.score)}</span><pre>${esc((item.content || "").slice(0, 1000))}</pre></div>`).join("");
+    const attempts = (result.attempt_log || []).map((item) => `<li>${esc(item)}</li>`).join("");
+    return `<details class="chat-trace"><summary>Ход ответа</summary>${metrics(result)}
+      ${attempts ? `<div><b>Попытки:</b><ul>${attempts}</ul></div>` : ""}
+      ${context.text ? `<details style="margin-top:7px"><summary style="cursor:pointer;color:var(--blue)">Контекст в LLM</summary><pre class="context-pre">${esc(context.text)}</pre></details>` : ""}
+      ${chunks ? `<details style="margin-top:7px"><summary style="cursor:pointer;color:var(--blue)">Найденные чанки</summary><div class="context-list">${chunks}</div></details>` : ""}
+      ${citations ? `<div class="citations">${citations}</div>` : ""}</details>`;
+  }
+  function renderChat(){
+    const log = $("chatLog");
+    if (!state.chat.length) { log.innerHTML = '<div class="empty">Задайте вопрос — здесь появится история чата с источниками и параметрами запуска.</div>'; $("sideMessages").textContent="0"; return; }
+    log.innerHTML = state.chat.map((message) => {
+      if (message.role === "user") return `<div class="chat-msg user"><div class="chat-role">вы</div><div class="chat-content">${esc(message.content)}</div></div>`;
+      const body = message.content ? esc(message.content) : (message.loading ? `<span class="spinner"></span>${esc(message.loadingText || "Ищу контекст и генерирую ответ…")}` : "");
+      const error = message.error ? `<div class="chat-content" style="color:#b42318;margin-top:6px"><b>Ошибка:</b> ${esc(message.error)}</div>` : "";
+      return `<div class="chat-msg assistant ${message.error ? "error" : ""}"><div class="chat-role">${esc(message.model || currentModel())}</div><div class="chat-content">${body}</div>${error}${chatTrace(message.result)}</div>`;
+    }).join("");
+    log.scrollTop = log.scrollHeight;
+    $("sideMessages").textContent = state.chat.length;
+  }
+  async function ask(){
+    const questionInput = $("question"); const question = questionInput.value.trim();
+    if (!question || state.busy) return;
+    clientLog("ask-start", { model:currentModel(), question });
+    questionInput.value = ""; state.busy = true; $("askBtn").disabled = true;
+    $("status").classList.remove("error"); $("status").innerHTML = '<span class="spinner"></span>Локальный retrieval и генерация...';
+    const started = Date.now(); const controller = new AbortController(); state.chatController = controller;
+    const timeout = setTimeout(() => controller.abort(), 180000);
+    const assistant = { role:"assistant", content:"", loading:true, loadingText:"Ищу контекст и генерирую ответ…", model:currentModel(), result:null, error:"" };
+    state.chat.push({ role:"user", content:question }, assistant); saveChat(); renderChat();
+    clearInterval(state.chatTimer);
+    state.chatTimer = setInterval(() => {
+      const seconds = ((Date.now()-started)/1000).toFixed(0);
+      assistant.loadingText = `Ищу контекст и генерирую ответ… ${seconds} с (модель может загружаться)`;
+      $("status").innerHTML = `<span class="spinner"></span>Локальный retrieval и генерация… ${seconds} с`;
+      renderChat();
+    }, 1000);
+    try {
+      const result = await api("/api/chat", { method:"POST", signal:controller.signal, body:JSON.stringify({
+        model:currentModel(), question, top_k:Number($("topK").value), context_mode:$("contextMode").value,
+        budget_tokens:Number($("budget").value), num_ctx:Number($("numCtx").value), prompt_template:$("promptTemplate").value
+      })});
+      assistant.loading = false; assistant.result = result; assistant.content = result.answer || "Нет ответа.";
+      const llm = result.llm || {};
+      $("status").textContent = `Готово · ${llm.first_token_ms ? "first " + num(llm.first_token_ms,0) + " мс · " : ""}${num((llm.latency_ms||0)/1000,1)} с · ctx ${result.context?.tokens ?? "—"} tok`;
+      clientLog("ask-result", { insufficient:result.insufficient, citations:(result.citations||[]).length, first_token_ms:llm.first_token_ms });
+    } catch (err) {
+      assistant.loading = false; assistant.error = err.name === "AbortError" ? "Превышено время ожидания (180 секунд)." : err.message;
+      clientLog("ask-error", { name:err.name, message:err.message });
+      $("status").textContent = "Ошибка: " + assistant.error; $("status").classList.add("error");
+    } finally {
+      clearTimeout(timeout); state.chatController = null; clearInterval(state.chatTimer); state.chatTimer = null;
+      state.busy = false; $("askBtn").disabled = false; saveChat(); renderChat();
+    }
+  }
+  async function clearAll(){
+    if (state.chatController) state.chatController.abort();
+    state.busy = false; $("askBtn").disabled = false;
+    try {
+      await api("/api/clear", { method:"POST", body:"{}" });
+      state.chat = []; localStorage.removeItem(CHAT_KEY);
+      $("question").value = ""; $("status").textContent = ""; $("status").classList.remove("error");
+      state.report = null; $("benchTable").innerHTML = ""; $("benchDetail").innerHTML = "";
+      $("benchLog").textContent = "Лог бенчмарка появится здесь."; $("benchStatus").textContent = "";
+      $("recommend").hidden = true; $("recommendBasis").innerHTML = ""; $("lastStatus").textContent = ""; $("benchProgress").style.width="0";
+      $("bestCard").textContent = $("fastCard").textContent = $("effCard").textContent = "—";
+      renderChat(); await refreshStatus();
+    } catch (err) { $("status").textContent = "Ошибка очистки: " + err.message; $("status").classList.add("error"); }
+  }
+
+  function setBenchRunning(running){
+    $("benchBtn").disabled = !!running; $("stopBenchBtn").disabled = !running; $("presetSelect").disabled = !!running;
+  }
+  function renderRecommend(report){
+    const rec = report?.recommendation || {};
+    const summaries = report?.summaries || [];
+    const best = findCase(rec.best_id);
+    const fastest = summaries.find((item) => item.id === rec.fastest_id) || null;
+    const efficient = summaries.find((item) => item.id === rec.efficient_id) || null;
+    const runner = summaries.filter((item) => item.id !== rec.best_id).sort((a,b)=>b.quality_score-a.quality_score)[0] || null;
+    const rate = (item) => item ? Number((item.quality_score / Math.max(item.avg_latency_s || 9999, 0.1)).toFixed(2)) : "—";
+    $("bestCard").textContent = rec.best_label || "—";
+    $("fastCard").textContent = rec.fastest_label ? `${rec.fastest_label} · ${rec.fastest_latency_s} с` : "—";
+    $("effCard").textContent = rec.efficient_label || "—";
+    if (!best || !rec.best_id) { $("recommend").hidden = true; return; }
+    $("recommend").hidden = false;
+    $("recommendText").textContent = `${rec.best_label}: факты ${best.fact_hits}/${best.questions}, цитаты ${best.citation_ok}/${best.questions}, ловушки ${best.trap_refusals}/${best.traps}, score ${best.quality_score}, avg ${best.avg_latency_s} с.`;
+    const basis = rec.basis || {};
+    const dataset = basis.dataset || `${best.questions} отвечаемых вопросов + ${best.traps} ловушек, по ${best.questions + best.traps} проверок на кейс.`;
+    const formula = basis.score_formula || "score = факты×10 + цитаты×2 + ловушки×4 − ошибки×3";
+    const items = [
+      `<b>На чём основан вывод:</b> ${esc(dataset)}`,
+      `<b>Формула:</b> ${esc(formula)}. Факт — все expected_facts в ответе; цитата — проверенная дословная; ловушка — insufficient без цитат; latency — среднее по всем запросам кейса.`,
+      `<b>Измерения:</b> first token — от старта stream-запроса до первого непустого content-чанка; tok/s — eval_count / eval_duration; RAM и VRAM модели — через /api/ps после каждого запроса (RAM = size − size_vram).`,
+      `<b>Лучшее качество:</b> ${esc(best.label)} — score ${best.quality_score} = ${best.fact_hits}×10 + ${best.citation_ok}×2 + ${best.trap_refusals}×4 − ${best.errors}×3; факты ${best.fact_hits}/${best.questions}, цитаты ${best.citation_ok}/${best.questions}, ловушки ${best.trap_refusals}/${best.traps}, avg ${best.avg_latency_s} с.${runner ? ` Ближайший вариант: ${esc(runner.label)} — score ${runner.quality_score}.` : ""}`,
+      `<b>Быстрее всего:</b> ${fastest ? esc(fastest.label) : "—"} — минимальное avg ${fastest?.avg_latency_s ?? "—"} с и first token ${fastest?.avg_first_token_ms ?? "—"} мс; при этом факты ${fastest?.fact_hits ?? "—"}/${fastest?.questions ?? "—"}, поэтому это выбор по скорости, а не по качеству.`,
+      `<b>Лучшее качество/сек:</b> ${efficient ? esc(efficient.label) : "—"} — ${rate(efficient)} score/с (score ${efficient?.quality_score ?? "—"} ÷ avg ${efficient?.avg_latency_s ?? "—"} с); это компромисс между точностью и временем.`
+    ];
+    $("recommendBasis").innerHTML = `<b>Обоснование</b><ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
+  }
+  function renderBenchTable(report){
+    const rows = (report?.summaries || []).map((item) => `<tr data-case="${esc(item.id)}" style="cursor:pointer" class="${item.id===state.selectedCase?"selected":""}">
+      <td><b>${esc(item.label)}</b></td><td>${esc(item.dimension)}</td><td>${esc(item.model)}</td><td>${esc(item.quant)}</td><td class="num">${item.num_ctx}</td><td>${esc(item.prompt_template)}</td>
+      <td class="num">${item.fact_hits}/${item.questions}</td><td class="num">${item.citation_ok}/${item.questions}</td><td class="num">${item.trap_refusals}/${item.traps}</td>
+      <td class="num">${item.errors}</td><td class="num">${item.avg_latency_s??"—"} с</td><td class="num">${item.avg_first_token_ms??"—"} мс</td><td class="num">${item.avg_tok_s??"—"}</td><td class="num">${item.max_vram_mb??"—"} МБ</td><td class="num">${item.max_ram_mb??"—"} МБ</td><td class="num"><b>${item.quality_score}</b></td></tr>`).join("");
+    $("benchTable").innerHTML = `<table><thead><tr><th>кейс</th><th>ось</th><th>модель</th><th>квант</th><th class="num">ctx</th><th>prompt</th><th class="num">факты</th><th class="num">цитаты</th><th class="num">ловушки</th><th class="num">err</th><th class="num">avg</th><th class="num">first</th><th class="num">tok/s</th><th class="num">VRAM</th><th class="num">RAM CPU</th><th class="num">score</th></tr></thead><tbody>${rows || '<tr><td colspan="16">Нет данных.</td></tr>'}</tbody></table>`;
+    $("benchTable").querySelectorAll("tbody tr[data-case]").forEach((row) => row.addEventListener("click", () => { state.selectedCase = row.dataset.case; renderBenchDetail(); renderBenchTable(report); }));
+  }
+  function questionDetail(r){
+    const context = r.context || {};
+    const citations = (r.citations || []).map((c) => `<div class="citation"><b>${esc(c.source)}</b> · ${esc(c.section)}${c.verified === false ? " · <span style=\"color:var(--red)\">не проверена</span>" : ""}<br><code>${esc(c.quote)}</code>${c.reason ? `<div class="hint">${esc(c.reason)}</div>` : ""}</div>`).join("");
+    const chunks = ((r.retrieval || {}).after || []).map((c) => `<div class="context-item"><b>${esc(c.source)}</b> · ${esc(c.section)} <span>${num(c.score)}</span><pre>${esc((c.content || "").slice(0, 1200))}</pre></div>`).join("");
+    const attempts = (r.attempt_log || []).map((x) => `<li>${esc(x)}</li>`).join("");
+    const factText = r.type === "trap" ? (r.refusal_ok ? "отказ ok" : "отказ fail") : (r.fact_hit ? "факт ok" : "факт fail");
+    const citationText = r.type === "trap" ? (r.citations?.length ? "цитаты есть" : "цитат нет") : (r.citation_ok ? "цитата ok" : "цитата fail");
+    return `<details class="q-detail">
+      <summary>
+        <b>${esc(r.id)}</b><span class="q-question">${esc(r.question)}</span>
+        <span class="q-badge ${r.type === "trap" ? (r.refusal_ok ? "good" : "bad") : (r.fact_hit ? "good" : "bad")}">${esc(factText)}</span>
+        <span class="q-badge ${r.type === "trap" ? (r.citations?.length ? "bad" : "good") : (r.citation_ok ? "good" : "bad")}">${esc(citationText)}</span>
+        <span class="q-badge">${r.latency_s} с</span>
+        <span class="q-badge">${r.first_token_ms ?? "—"} мс</span>
+      </summary>
+      <div class="q-body">
+        <div class="answer"><b>Вопрос:</b> ${esc(r.question)}<br><br><b>Ответ:</b> ${esc(r.answer || "Нет ответа.")}</div>
+        <div class="meta">
+          <span class="metric">ctx <b>${r.context_tokens ?? context.tokens ?? 0}</b></span>
+          <span class="metric">chunks <b>${(context.chunks ?? r.retrieval?.after?.length) ?? 0}</b></span>
+          <span class="metric">first token <b>${r.first_token_ms ?? "—"} мс</b></span>
+          <span class="metric">latency <b>${r.latency_s} с</b></span>
+          <span class="metric">tok/s <b>${r.tok_s ?? "—"}</b></span>
+          <span class="metric">VRAM <b>${r.vram_mb ?? "—"} МБ</b></span>
+          <span class="metric">RAM CPU <b>${r.ram_mb ?? "—"} МБ</b></span>
+          <span class="metric">retries <b>${r.retries ?? 0}</b></span>
+        </div>
+        ${r.error ? `<div class="statusline error"><b>Ошибка:</b> ${esc(r.error)}</div>` : ""}
+        ${attempts ? `<div style="margin-top:8px"><b>Попытки:</b><ul>${attempts}</ul></div>` : ""}
+        ${context.text ? `<details style="margin-top:8px"><summary style="cursor:pointer;color:var(--blue)">Контекст, подставленный в LLM</summary><pre class="context-pre">${esc(context.text)}</pre></details>` : ""}
+        ${chunks ? `<details style="margin-top:8px"><summary style="cursor:pointer;color:var(--blue)">Найденные чанки</summary><div class="context-list">${chunks}</div></details>` : ""}
+        ${citations ? `<div class="citations">${citations}</div>` : ""}
+      </div>
+    </details>`;
+  }
+  function renderBenchDetail(){
+    const item = findCase(state.selectedCase);
+    if (!item || !state.report) { $("benchDetail").innerHTML = ""; return; }
+    const rows = (state.report.results || []).filter((r) => r.case_id === item.id);
+    $("benchDetail").innerHTML = `<div class="case-detail"><h4>${esc(item.label)} · все вопросы <span class="hint">(${rows.length})</span></h4>
+      <div class="meta"><span class="metric">score <b>${item.quality_score}</b></span><span class="metric">факты <b>${item.fact_hits}/${item.questions}</b></span><span class="metric">цитаты <b>${item.citation_ok}/${item.questions}</b></span><span class="metric">ловушки <b>${item.trap_refusals}/${item.traps}</b></span><span class="metric">VRAM peak <b>${item.max_vram_mb} МБ</b></span><span class="metric">RAM peak <b>${item.max_ram_mb} МБ</b></span><span class="metric">elapsed <b>${item.elapsed_s} с</b></span></div>
+      <div class="q-list">${rows.map(questionDetail).join("") || '<div class="empty">Нет результатов.</div>'}</div></div>`;
+  }
+  function renderBench(report){
+    state.report = report;
+    if (!state.selectedCase || !findCase(state.selectedCase)) state.selectedCase = report?.summaries?.[0]?.id || null;
+    renderRecommend(report); renderBenchTable(report); renderBenchDetail();
+  }
+  async function benchStatus(){
+    try{
+      const s = await api("/api/bench/status");
+      setBenchRunning(!!s.running);
+      if (s.logs) $("benchLog").textContent = s.logs;
+      if (s.running) {
+        const pct = s.total ? Math.min(100, Math.round((s.current/s.total)*100)) : 0;
+        $("benchProgress").style.width = pct + "%";
+        $("benchStatus").innerHTML = `<span class="spinner"></span>${esc(s.phase||"бенчмарк")} · ${s.current||0}/${s.total||0} · ${pct}%`;
+        $("lastStatus").textContent = s.last?.id ? `${s.last.id}: факт ${s.last.fact_hit?"yes":"no"} · цитата ${s.last.citation_ok?"yes":"no"} · ${String(s.last.answer||"").slice(0,120)}` : "";
+      } else {
+        if (state.benchTimer) { clearInterval(state.benchTimer); state.benchTimer = null; }
+        $("benchProgress").style.width = s.error ? "0%" : (s.report ? "100%" : "0%");
+        if (s.error) { $("benchStatus").textContent = "Ошибка: " + s.error; $("benchStatus").classList.add("error"); }
+        else if (s.report?.summaries?.length) {
+          $("benchStatus").textContent = `Готово: ${s.report.summaries.length} кейсов · ${s.report.results?.length||0} проверок · ${s.report.duration_s} с${s.report.cancelled?" · остановлено":""}`;
+          $("benchStatus").classList.remove("error");
+          renderBench(s.report);
+        } else {
+          $("benchStatus").textContent = "Бенчмарк ещё не запускался.";
+        }
+      }
+    }catch(err){ $("benchStatus").textContent = "Ошибка статуса: " + err.message; $("benchStatus").classList.add("error"); }
+  }
+  async function startBench(){
+    try{
+      await api("/api/bench/start", { method:"POST", body:JSON.stringify({ preset:$("presetSelect").value }) });
+      $("benchStatus").textContent = "Запуск бенчмарка..."; $("benchStatus").classList.remove("error");
+      setBenchRunning(true);
+      if (state.benchTimer) clearInterval(state.benchTimer);
+      state.benchTimer = setInterval(benchStatus, 1500); benchStatus();
+    }catch(err){ $("benchStatus").textContent = "Ошибка: " + err.message; $("benchStatus").classList.add("error"); }
+  }
+  async function stopBench(){
+    try { await api("/api/bench/stop", { method:"POST", body:"{}" }); $("benchStatus").textContent = "Останавливаю после текущего запроса..."; }
+    catch(err){ $("benchStatus").textContent = "Ошибка остановки: " + err.message; }
+  }
+  document.querySelectorAll(".tab").forEach((tab)=>tab.addEventListener("click",()=>{
+    document.querySelectorAll(".tab").forEach((t)=>t.classList.toggle("active",t===tab));
+    document.querySelectorAll(".view").forEach((v)=>v.hidden=v.id!=="view"+tab.dataset.view[0].toUpperCase()+tab.dataset.view.slice(1));
+    if (tab.dataset.view === "bench") benchStatus();
+  }));
+  $("askBtn").addEventListener("click",ask);
+  $("question").addEventListener("keydown",(event)=>{ if(event.key==="Enter"&&!event.shiftKey){event.preventDefault();ask();} });
+  $("clearBtn").addEventListener("click",clearAll);
+  $("benchBtn").addEventListener("click",startBench);
+  $("stopBenchBtn").addEventListener("click",stopBench);
+
+  if (location.hash === "#bench") document.querySelector('.tab[data-view="bench"]').click();
+  loadChat(); refreshStatus(); benchStatus(); setInterval(refreshStatus,10000);
+</script>
+</body>
+</html>
+
+

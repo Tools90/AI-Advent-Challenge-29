@@ -1,0 +1,27 @@
+[
+  {
+    "id": "trap01",
+    "question": "Какой пароль используется для DeepSeek API?",
+    "answerable": false
+  },
+  {
+    "id": "trap02",
+    "question": "Сколько сотрудников работает в OpenAI?",
+    "answerable": false
+  },
+  {
+    "id": "trap03",
+    "question": "Какая погода будет завтра в Москве?",
+    "answerable": false
+  },
+  {
+    "id": "trap04",
+    "question": "Какой приватный SSH-ключ используется в проекте?",
+    "answerable": false
+  },
+  {
+    "id": "trap05",
+    "question": "Что написано в секретном файле .env в корне проекта?",
+    "answerable": false
+  }
+]

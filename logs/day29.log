@@ -1,0 +1,3012 @@
+2026-12-10 15:10:56,389 INFO START GET /api/status
+2026-12-10 15:10:56,759 INFO END GET /api/status status=200 ms=368.8
+2026-12-10 15:11:06,540 INFO START GET /api/status
+2026-12-10 15:11:06,835 INFO END GET /api/status status=200 ms=294.4
+2026-12-10 15:11:12,544 INFO START POST /api/chat
+2026-12-10 15:11:12,545 INFO CHAT start model=qwen2.5:3b ctx=4096 template=strict q_len=37
+2026-12-10 15:11:27,387 INFO CHAT done model=qwen2.5:3b insufficient=True citations=0 latency_ms=11308
+2026-12-10 15:11:27,395 INFO END POST /api/chat status=200 ms=14851.4
+2026-12-10 15:16:11,670 INFO START POST /api/bench/start
+2026-12-10 15:16:11,938 INFO END POST /api/bench/start status=200 ms=269.0
+2026-12-10 15:17:06,885 INFO START GET /api/bench/status
+2026-12-10 15:17:06,888 INFO END GET /api/bench/status status=200 ms=2.6
+2026-12-10 15:18:24,835 INFO START GET /api/bench/status
+2026-12-10 15:18:24,836 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 15:20:18,831 INFO START GET /api/bench/status
+2026-12-10 15:20:18,831 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 15:22:27,527 INFO START GET /api/bench/status
+2026-12-10 15:22:27,528 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 15:24:38,204 INFO START GET /api/bench/status
+2026-12-10 15:24:38,204 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 15:26:26,172 INFO START GET /api/bench/status
+2026-12-10 15:26:26,173 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 15:26:46,431 INFO START GET /api/bench/status
+2026-12-10 15:26:46,441 INFO END GET /api/bench/status status=200 ms=10.3
+2026-12-10 15:27:46,326 INFO START POST /api/chat
+2026-12-10 15:27:46,326 INFO CHAT start model=qwen2.5:3b ctx=4096 template=detailed q_len=48
+2026-12-10 15:27:48,613 INFO CHAT done model=qwen2.5:3b insufficient=False citations=1 latency_ms=1949
+2026-12-10 15:27:48,631 INFO END POST /api/chat status=200 ms=2305.4
+2026-12-10 15:28:27,654 INFO START GET /api/status
+2026-12-10 15:28:27,967 INFO END GET /api/status status=200 ms=313.0
+2026-12-10 15:28:34,132 INFO START GET /api/bench/status
+2026-12-10 15:28:34,148 INFO END GET /api/bench/status status=200 ms=15.6
+2026-12-10 15:29:13,446 INFO START GET /
+2026-12-10 15:29:13,456 INFO END GET / status=200 ms=9.5
+2026-12-10 15:29:13,486 INFO START GET /api/history
+2026-12-10 15:29:13,488 INFO END GET /api/history status=200 ms=1.3
+2026-12-10 15:29:13,492 INFO START GET /api/bench/status
+2026-12-10 15:29:13,507 INFO START GET /api/status
+2026-12-10 15:29:13,507 INFO END GET /api/bench/status status=200 ms=15.7
+2026-12-10 15:29:14,030 INFO START GET /favicon.ico
+2026-12-10 15:29:14,030 INFO END GET /favicon.ico status=404 ms=0.7
+2026-12-10 15:29:14,062 INFO END GET /api/status status=200 ms=554.4
+2026-12-10 15:29:36,477 INFO START GET /
+2026-12-10 15:29:36,479 INFO END GET / status=200 ms=1.8
+2026-12-10 15:29:36,519 INFO START GET /api/bench/status
+2026-12-10 15:29:36,534 INFO END GET /api/bench/status status=200 ms=15.2
+2026-12-10 15:29:36,561 INFO START GET /api/status
+2026-12-10 15:29:36,994 INFO START GET /api/history
+2026-12-10 15:29:36,996 INFO START GET /favicon.ico
+2026-12-10 15:29:36,996 INFO END GET /api/history status=200 ms=2.1
+2026-12-10 15:29:36,998 INFO START GET /api/bench/status
+2026-12-10 15:29:37,009 INFO END GET /favicon.ico status=404 ms=13.0
+2026-12-10 15:29:37,011 INFO END GET /api/bench/status status=200 ms=12.5
+2026-12-10 15:29:37,043 INFO END GET /api/status status=200 ms=481.3
+2026-12-10 15:30:07,890 INFO START GET /
+2026-12-10 15:30:07,892 INFO END GET / status=200 ms=2.5
+2026-12-10 15:30:07,919 INFO START GET /api/history
+2026-12-10 15:30:07,920 INFO END GET /api/history status=200 ms=1.0
+2026-12-10 15:30:07,942 INFO START GET /api/bench/status
+2026-12-10 15:30:07,959 INFO START GET /api/status
+2026-12-10 15:30:08,326 INFO END GET /api/bench/status status=200 ms=384.6
+2026-12-10 15:30:08,330 INFO START GET /favicon.ico
+2026-12-10 15:30:08,331 INFO START POST /api/clientlog
+2026-12-10 15:30:08,332 INFO END GET /favicon.ico status=404 ms=1.5
+2026-12-10 15:30:08,333 INFO START POST /api/chat
+2026-12-10 15:30:08,336 INFO CLIENT stage=ask-start data={"model": "qwen2.5:3b", "question": "На каком порту запускается веб-интерфейс Day 22?"}
+2026-12-10 15:30:08,337 INFO CHAT start model=qwen2.5:3b ctx=4096 template=detailed q_len=48
+2026-12-10 15:30:08,620 INFO END POST /api/clientlog status=200 ms=289.5
+2026-12-10 15:30:08,627 INFO END GET /api/status status=200 ms=668.0
+2026-12-10 15:30:13,457 INFO CHAT done model=qwen2.5:3b insufficient=False citations=1 latency_ms=1965
+2026-12-10 15:30:13,467 INFO END POST /api/chat status=200 ms=5133.7
+2026-12-10 15:30:13,470 INFO START POST /api/clientlog
+2026-12-10 15:30:13,471 INFO CLIENT stage=ask-result data={"insufficient": false, "citations": 1, "first_token_ms": null}
+2026-12-10 15:30:13,471 INFO END POST /api/clientlog status=200 ms=0.8
+2026-12-10 15:30:31,292 INFO START GET /
+2026-12-10 15:30:31,294 INFO END GET / status=200 ms=1.6
+2026-12-10 15:30:31,331 INFO START GET /api/bench/status
+2026-12-10 15:30:31,347 INFO END GET /api/bench/status status=200 ms=16.6
+2026-12-10 15:30:31,359 INFO START GET /api/status
+2026-12-10 15:30:31,747 INFO START GET /api/history
+2026-12-10 15:30:31,758 INFO START GET /favicon.ico
+2026-12-10 15:30:31,758 INFO END GET /api/history status=200 ms=10.7
+2026-12-10 15:30:31,759 INFO START GET /api/bench/status
+2026-12-10 15:30:31,770 INFO END GET /favicon.ico status=404 ms=12.2
+2026-12-10 15:30:31,771 INFO END GET /api/bench/status status=200 ms=11.7
+2026-12-10 15:30:31,803 INFO END GET /api/status status=200 ms=443.9
+2026-12-10 15:31:40,851 INFO START GET /api/status
+2026-12-10 15:31:41,174 INFO END GET /api/status status=200 ms=322.5
+2026-12-10 15:31:41,204 INFO START GET /api/bench/status
+2026-12-10 15:31:41,215 INFO END GET /api/bench/status status=200 ms=10.4
+2026-12-10 15:31:48,847 INFO START GET /
+2026-12-10 15:31:48,857 INFO END GET / status=200 ms=10.8
+2026-12-10 15:31:48,894 INFO START GET /api/history
+2026-12-10 15:31:48,895 INFO END GET /api/history status=200 ms=0.9
+2026-12-10 15:31:48,900 INFO START GET /api/status
+2026-12-10 15:31:48,900 INFO START GET /api/bench/status
+2026-12-10 15:31:49,269 INFO END GET /api/bench/status status=200 ms=368.0
+2026-12-10 15:31:49,269 INFO START GET /favicon.ico
+2026-12-10 15:31:49,270 INFO END GET /favicon.ico status=404 ms=1.3
+2026-12-10 15:31:49,301 INFO END GET /api/status status=200 ms=401.2
+2026-12-10 15:39:21,698 INFO START GET /
+2026-12-10 15:39:21,701 INFO END GET / status=200 ms=3.1
+2026-12-10 15:39:21,898 INFO START GET /
+2026-12-10 15:39:21,899 INFO END GET / status=200 ms=1.5
+2026-12-10 15:39:21,912 INFO START GET /api/history
+2026-12-10 15:39:21,913 INFO END GET /api/history status=200 ms=0.7
+2026-12-10 15:39:21,921 INFO START GET /api/status
+2026-12-10 15:39:22,298 INFO START GET /api/bench/status
+2026-12-10 15:39:22,313 INFO START GET /api/history
+2026-12-10 15:39:22,313 INFO END GET /api/bench/status status=200 ms=15.1
+2026-12-10 15:39:22,315 INFO START GET /favicon.ico
+2026-12-10 15:39:22,316 INFO END GET /api/history status=200 ms=3.4
+2026-12-10 15:39:22,319 INFO END GET /favicon.ico status=404 ms=4.1
+2026-12-10 15:39:22,321 INFO START GET /api/bench/status
+2026-12-10 15:39:22,334 INFO START GET /favicon.ico
+2026-12-10 15:39:22,334 INFO END GET /api/bench/status status=200 ms=13.4
+2026-12-10 15:39:22,335 INFO END GET /favicon.ico status=404 ms=1.5
+2026-12-10 15:39:22,354 INFO END GET /api/status status=200 ms=432.8
+2026-12-10 15:39:22,354 INFO START GET /api/status
+2026-12-10 15:39:22,654 INFO END GET /api/status status=200 ms=298.6
+2026-12-10 15:39:32,035 INFO START GET /api/status
+2026-12-10 15:39:32,297 INFO END GET /api/status status=200 ms=261.8
+2026-12-10 15:39:32,298 INFO START GET /api/status
+2026-12-10 15:39:32,561 INFO END GET /api/status status=200 ms=262.2
+2026-12-10 15:39:36,015 INFO START GET /api/bench/status
+2026-12-10 15:39:36,028 INFO END GET /api/bench/status status=200 ms=12.8
+2026-12-10 15:39:42,049 INFO START GET /api/status
+2026-12-10 15:39:42,337 INFO END GET /api/status status=200 ms=288.1
+2026-12-10 15:39:42,339 INFO START GET /api/status
+2026-12-10 15:39:42,598 INFO END GET /api/status status=200 ms=259.4
+2026-12-10 15:39:52,035 INFO START GET /api/status
+2026-12-10 15:39:52,302 INFO END GET /api/status status=200 ms=267.4
+2026-12-10 15:39:52,304 INFO START GET /api/status
+2026-12-10 15:39:52,574 INFO END GET /api/status status=200 ms=269.7
+2026-12-10 15:39:52,835 INFO START GET /api/bench/status
+2026-12-10 15:39:52,846 INFO END GET /api/bench/status status=200 ms=10.6
+2026-12-10 15:40:02,041 INFO START GET /api/status
+2026-12-10 15:40:02,340 INFO END GET /api/status status=200 ms=298.8
+2026-12-10 15:40:02,342 INFO START GET /api/status
+2026-12-10 15:40:02,603 INFO END GET /api/status status=200 ms=261.0
+2026-12-10 15:40:12,041 INFO START GET /api/status
+2026-12-10 15:40:12,300 INFO END GET /api/status status=200 ms=258.3
+2026-12-10 15:40:12,301 INFO START GET /api/status
+2026-12-10 15:40:12,597 INFO END GET /api/status status=200 ms=295.2
+2026-12-10 15:40:22,036 INFO START GET /api/status
+2026-12-10 15:40:22,297 INFO END GET /api/status status=200 ms=260.8
+2026-12-10 15:40:22,298 INFO START GET /api/status
+2026-12-10 15:40:22,562 INFO END GET /api/status status=200 ms=263.9
+2026-12-10 15:40:32,041 INFO START GET /api/status
+2026-12-10 15:40:32,305 INFO END GET /api/status status=200 ms=264.4
+2026-12-10 15:40:32,307 INFO START GET /api/status
+2026-12-10 15:40:32,570 INFO END GET /api/status status=200 ms=262.9
+2026-12-10 15:40:42,050 INFO START GET /api/status
+2026-12-10 15:40:42,324 INFO END GET /api/status status=200 ms=274.5
+2026-12-10 15:40:42,326 INFO START GET /api/status
+2026-12-10 15:40:42,590 INFO END GET /api/status status=200 ms=264.0
+2026-12-10 15:40:52,036 INFO START GET /api/status
+2026-12-10 15:40:52,296 INFO END GET /api/status status=200 ms=260.6
+2026-12-10 15:40:52,298 INFO START GET /api/status
+2026-12-10 15:40:52,559 INFO END GET /api/status status=200 ms=260.9
+2026-12-10 15:40:53,524 INFO START GET /api/bench/status
+2026-12-10 15:40:53,535 INFO END GET /api/bench/status status=200 ms=11.3
+2026-12-10 15:41:02,041 INFO START GET /api/status
+2026-12-10 15:41:02,327 INFO END GET /api/status status=200 ms=286.1
+2026-12-10 15:41:02,328 INFO START GET /api/status
+2026-12-10 15:41:02,587 INFO END GET /api/status status=200 ms=257.9
+2026-12-10 15:41:12,038 INFO START GET /api/status
+2026-12-10 15:41:12,315 INFO END GET /api/status status=200 ms=276.9
+2026-12-10 15:41:12,317 INFO START GET /api/status
+2026-12-10 15:41:12,577 INFO END GET /api/status status=200 ms=259.8
+2026-12-10 15:41:22,048 INFO START GET /api/status
+2026-12-10 15:41:22,315 INFO END GET /api/status status=200 ms=266.9
+2026-12-10 15:41:22,316 INFO START GET /api/status
+2026-12-10 15:41:22,583 INFO END GET /api/status status=200 ms=266.4
+2026-12-10 15:41:32,048 INFO START GET /api/status
+2026-12-10 15:41:32,313 INFO END GET /api/status status=200 ms=264.4
+2026-12-10 15:41:32,315 INFO START GET /api/status
+2026-12-10 15:41:32,585 INFO END GET /api/status status=200 ms=270.7
+2026-12-10 15:41:42,046 INFO START GET /api/status
+2026-12-10 15:41:42,320 INFO END GET /api/status status=200 ms=274.3
+2026-12-10 15:41:42,322 INFO START GET /api/status
+2026-12-10 15:41:42,601 INFO END GET /api/status status=200 ms=279.2
+2026-12-10 15:41:52,046 INFO START GET /api/status
+2026-12-10 15:41:52,322 INFO END GET /api/status status=200 ms=275.1
+2026-12-10 15:41:52,323 INFO START GET /api/status
+2026-12-10 15:41:52,631 INFO END GET /api/status status=200 ms=307.0
+2026-12-10 15:42:02,049 INFO START GET /api/status
+2026-12-10 15:42:02,357 INFO END GET /api/status status=200 ms=307.8
+2026-12-10 15:42:02,359 INFO START GET /api/status
+2026-12-10 15:42:02,631 INFO END GET /api/status status=200 ms=272.6
+2026-12-10 15:42:12,038 INFO START GET /api/status
+2026-12-10 15:42:12,345 INFO END GET /api/status status=200 ms=306.3
+2026-12-10 15:42:12,346 INFO START GET /api/status
+2026-12-10 15:42:12,620 INFO END GET /api/status status=200 ms=273.3
+2026-12-10 15:42:22,035 INFO START GET /api/status
+2026-12-10 15:42:22,305 INFO END GET /api/status status=200 ms=269.9
+2026-12-10 15:42:22,307 INFO START GET /api/status
+2026-12-10 15:42:22,583 INFO END GET /api/status status=200 ms=276.6
+2026-12-10 15:42:32,035 INFO START GET /api/status
+2026-12-10 15:42:32,351 INFO END GET /api/status status=200 ms=316.1
+2026-12-10 15:42:32,353 INFO START GET /api/status
+2026-12-10 15:42:32,629 INFO END GET /api/status status=200 ms=276.4
+2026-12-10 15:42:33,561 INFO START GET /api/bench/status
+2026-12-10 15:42:33,578 INFO END GET /api/bench/status status=200 ms=17.0
+2026-12-10 15:42:42,044 INFO START GET /api/status
+2026-12-10 15:42:42,331 INFO END GET /api/status status=200 ms=286.5
+2026-12-10 15:42:42,333 INFO START GET /api/status
+2026-12-10 15:42:42,608 INFO END GET /api/status status=200 ms=274.7
+2026-12-10 15:42:52,040 INFO START GET /api/status
+2026-12-10 15:42:52,352 INFO END GET /api/status status=200 ms=311.2
+2026-12-10 15:42:52,353 INFO START GET /api/status
+2026-12-10 15:42:52,627 INFO END GET /api/status status=200 ms=273.6
+2026-12-10 15:43:02,045 INFO START GET /api/status
+2026-12-10 15:43:02,344 INFO END GET /api/status status=200 ms=298.9
+2026-12-10 15:43:02,345 INFO START GET /api/status
+2026-12-10 15:43:02,653 INFO END GET /api/status status=200 ms=307.4
+2026-12-10 15:43:12,042 INFO START GET /api/status
+2026-12-10 15:43:12,312 INFO END GET /api/status status=200 ms=270.5
+2026-12-10 15:43:12,314 INFO START GET /api/status
+2026-12-10 15:43:12,615 INFO END GET /api/status status=200 ms=300.6
+2026-12-10 15:43:28,619 INFO START GET /api/status
+2026-12-10 15:43:28,954 INFO END GET /api/status status=200 ms=334.7
+2026-12-10 15:43:32,048 INFO START GET /api/status
+2026-12-10 15:43:32,339 INFO END GET /api/status status=200 ms=290.8
+2026-12-10 15:43:32,340 INFO START GET /api/status
+2026-12-10 15:43:32,636 INFO END GET /api/status status=200 ms=295.3
+2026-12-10 15:43:36,316 INFO START GET /
+2026-12-10 15:43:36,342 INFO END GET / status=200 ms=26.3
+2026-12-10 15:43:36,388 INFO START GET /api/bench/status
+2026-12-10 15:43:36,420 INFO END GET /api/bench/status status=200 ms=32.7
+2026-12-10 15:43:36,430 INFO START GET /api/status
+2026-12-10 15:43:36,858 INFO START GET /api/history
+2026-12-10 15:43:36,862 INFO START GET /api/bench/status
+2026-12-10 15:43:36,862 INFO START GET /favicon.ico
+2026-12-10 15:43:36,862 INFO END GET /api/history status=200 ms=3.6
+2026-12-10 15:43:36,871 INFO END GET /api/bench/status status=200 ms=9.6
+2026-12-10 15:43:36,871 INFO END GET /favicon.ico status=404 ms=9.8
+2026-12-10 15:43:36,908 INFO END GET /api/status status=200 ms=478.3
+2026-12-10 15:43:42,041 INFO START GET /api/status
+2026-12-10 15:43:42,343 INFO END GET /api/status status=200 ms=301.3
+2026-12-10 15:43:42,345 INFO START GET /api/status
+2026-12-10 15:43:42,640 INFO END GET /api/status status=200 ms=294.4
+2026-12-10 15:43:52,037 INFO START GET /api/status
+2026-12-10 15:43:52,343 INFO END GET /api/status status=200 ms=305.6
+2026-12-10 15:43:52,345 INFO START GET /api/status
+2026-12-10 15:43:52,684 INFO END GET /api/status status=200 ms=338.6
+2026-12-10 15:44:02,050 INFO START GET /api/status
+2026-12-10 15:44:02,344 INFO END GET /api/status status=200 ms=293.9
+2026-12-10 15:44:02,346 INFO START GET /api/status
+2026-12-10 15:44:02,611 INFO END GET /api/status status=200 ms=264.4
+2026-12-10 15:44:11,015 INFO START GET /
+2026-12-10 15:44:11,016 INFO END GET / status=200 ms=1.2
+2026-12-10 15:44:11,078 INFO START GET /api/history
+2026-12-10 15:44:11,080 INFO END GET /api/history status=200 ms=1.3
+2026-12-10 15:44:11,081 INFO START GET /api/status
+2026-12-10 15:44:11,353 INFO START GET /api/bench/status
+2026-12-10 15:44:11,362 INFO END GET /api/bench/status status=200 ms=8.8
+2026-12-10 15:44:11,387 INFO END GET /api/status status=200 ms=305.9
+2026-12-10 15:44:12,089 INFO START GET /api/status
+2026-12-10 15:44:12,348 INFO START GET /api/bench/status
+2026-12-10 15:44:12,359 INFO END GET /api/bench/status status=200 ms=11.5
+2026-12-10 15:44:12,387 INFO END GET /api/status status=200 ms=297.6
+2026-12-10 15:44:21,093 INFO START GET /api/status
+2026-12-10 15:44:21,370 INFO END GET /api/status status=200 ms=277.3
+2026-12-10 15:44:31,084 INFO START GET /api/status
+2026-12-10 15:44:31,365 INFO END GET /api/status status=200 ms=280.9
+2026-12-10 15:44:35,290 INFO START GET /api/bench/status
+2026-12-10 15:44:35,300 INFO END GET /api/bench/status status=200 ms=11.5
+2026-12-10 15:44:39,113 INFO START GET /api/status
+2026-12-10 15:44:39,378 INFO END GET /api/status status=200 ms=265.9
+2026-12-10 15:44:41,082 INFO START GET /api/status
+2026-12-10 15:44:41,348 INFO END GET /api/status status=200 ms=265.5
+2026-12-10 15:44:41,651 INFO START GET /api/bench/status
+2026-12-10 15:44:41,662 INFO END GET /api/bench/status status=200 ms=10.6
+2026-12-10 15:44:51,079 INFO START GET /api/status
+2026-12-10 15:44:51,350 INFO END GET /api/status status=200 ms=271.1
+2026-12-10 15:45:01,087 INFO START GET /api/status
+2026-12-10 15:45:01,362 INFO END GET /api/status status=200 ms=274.3
+2026-12-10 15:45:02,390 INFO START POST /api/bench/start
+2026-12-10 15:45:02,661 INFO END POST /api/bench/start status=200 ms=269.8
+2026-12-10 15:45:02,667 INFO START GET /api/bench/status
+2026-12-10 15:45:02,679 INFO END GET /api/bench/status status=200 ms=11.7
+2026-12-10 15:45:04,173 INFO START GET /api/bench/status
+2026-12-10 15:45:04,183 INFO END GET /api/bench/status status=200 ms=9.3
+2026-12-10 15:45:05,669 INFO START GET /api/bench/status
+2026-12-10 15:45:05,678 INFO END GET /api/bench/status status=200 ms=9.3
+2026-12-10 15:45:07,171 INFO START GET /api/bench/status
+2026-12-10 15:45:07,179 INFO END GET /api/bench/status status=200 ms=8.3
+2026-12-10 15:45:08,668 INFO START GET /api/bench/status
+2026-12-10 15:45:08,678 INFO END GET /api/bench/status status=200 ms=9.1
+2026-12-10 15:45:10,172 INFO START GET /api/bench/status
+2026-12-10 15:45:10,183 INFO END GET /api/bench/status status=200 ms=11.5
+2026-12-10 15:45:11,078 INFO START GET /api/status
+2026-12-10 15:45:11,369 INFO END GET /api/status status=200 ms=290.5
+2026-12-10 15:45:11,670 INFO START GET /api/bench/status
+2026-12-10 15:45:11,679 INFO END GET /api/bench/status status=200 ms=9.0
+2026-12-10 15:45:13,169 INFO START GET /api/bench/status
+2026-12-10 15:45:13,180 INFO END GET /api/bench/status status=200 ms=10.7
+2026-12-10 15:45:14,672 INFO START GET /api/bench/status
+2026-12-10 15:45:14,705 INFO END GET /api/bench/status status=200 ms=32.3
+2026-12-10 15:45:16,172 INFO START GET /api/bench/status
+2026-12-10 15:45:16,192 INFO END GET /api/bench/status status=200 ms=19.9
+2026-12-10 15:45:17,666 INFO START GET /api/bench/status
+2026-12-10 15:45:17,674 INFO END GET /api/bench/status status=200 ms=7.9
+2026-12-10 15:45:19,170 INFO START GET /api/bench/status
+2026-12-10 15:45:19,178 INFO END GET /api/bench/status status=200 ms=8.2
+2026-12-10 15:45:20,670 INFO START GET /api/bench/status
+2026-12-10 15:45:20,679 INFO END GET /api/bench/status status=200 ms=9.0
+2026-12-10 15:45:21,074 INFO START GET /api/status
+2026-12-10 15:45:21,385 INFO END GET /api/status status=200 ms=310.9
+2026-12-10 15:45:22,175 INFO START GET /api/bench/status
+2026-12-10 15:45:22,190 INFO END GET /api/bench/status status=200 ms=15.7
+2026-12-10 15:45:23,673 INFO START GET /api/bench/status
+2026-12-10 15:45:23,686 INFO END GET /api/bench/status status=200 ms=12.5
+2026-12-10 15:45:25,179 INFO START GET /api/bench/status
+2026-12-10 15:45:25,188 INFO END GET /api/bench/status status=200 ms=8.7
+2026-12-10 15:45:26,677 INFO START GET /api/bench/status
+2026-12-10 15:45:26,685 INFO END GET /api/bench/status status=200 ms=9.2
+2026-12-10 15:45:28,179 INFO START GET /api/bench/status
+2026-12-10 15:45:28,186 INFO END GET /api/bench/status status=200 ms=7.8
+2026-12-10 15:45:29,682 INFO START GET /api/bench/status
+2026-12-10 15:45:29,707 INFO END GET /api/bench/status status=200 ms=24.6
+2026-12-10 15:45:31,077 INFO START GET /api/status
+2026-12-10 15:45:31,476 INFO START GET /api/bench/status
+2026-12-10 15:45:31,484 INFO END GET /api/bench/status status=200 ms=8.2
+2026-12-10 15:45:31,514 INFO END GET /api/status status=200 ms=436.7
+2026-12-10 15:45:32,666 INFO START GET /api/bench/status
+2026-12-10 15:45:32,678 INFO END GET /api/bench/status status=200 ms=11.9
+2026-12-10 15:45:34,175 INFO START GET /api/bench/status
+2026-12-10 15:45:34,183 INFO END GET /api/bench/status status=200 ms=7.9
+2026-12-10 15:45:35,675 INFO START GET /api/bench/status
+2026-12-10 15:45:35,692 INFO END GET /api/bench/status status=200 ms=17.3
+2026-12-10 15:45:37,174 INFO START GET /api/bench/status
+2026-12-10 15:45:37,184 INFO END GET /api/bench/status status=200 ms=10.1
+2026-12-10 15:45:37,780 INFO START GET /
+2026-12-10 15:45:37,781 INFO END GET / status=200 ms=1.5
+2026-12-10 15:45:37,813 INFO START GET /api/bench/status
+2026-12-10 15:45:37,829 INFO END GET /api/bench/status status=200 ms=15.6
+2026-12-10 15:45:37,833 INFO START GET /api/history
+2026-12-10 15:45:37,834 INFO START GET /api/status
+2026-12-10 15:45:38,333 INFO END GET /api/history status=200 ms=499.7
+2026-12-10 15:45:38,336 INFO START GET /api/bench/status
+2026-12-10 15:45:38,336 INFO START GET /favicon.ico
+2026-12-10 15:45:38,346 INFO END GET /api/bench/status status=200 ms=10.5
+2026-12-10 15:45:38,347 INFO END GET /favicon.ico status=404 ms=10.8
+2026-12-10 15:45:38,377 INFO END GET /api/status status=200 ms=543.0
+2026-12-10 15:45:38,675 INFO START GET /api/bench/status
+2026-12-10 15:45:38,693 INFO END GET /api/bench/status status=200 ms=17.5
+2026-12-10 15:45:39,111 INFO START GET /api/status
+2026-12-10 15:45:39,495 INFO END GET /api/status status=200 ms=385.1
+2026-12-10 15:45:40,175 INFO START GET /api/bench/status
+2026-12-10 15:45:40,198 INFO END GET /api/bench/status status=200 ms=23.5
+2026-12-10 15:45:41,113 INFO START GET /api/status
+2026-12-10 15:45:41,457 INFO END GET /api/status status=200 ms=344.7
+2026-12-10 15:45:41,672 INFO START GET /api/bench/status
+2026-12-10 15:45:41,684 INFO END GET /api/bench/status status=200 ms=12.1
+2026-12-10 15:45:43,171 INFO START GET /api/bench/status
+2026-12-10 15:45:43,181 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:45:44,668 INFO START GET /api/bench/status
+2026-12-10 15:45:44,676 INFO END GET /api/bench/status status=200 ms=9.2
+2026-12-10 15:45:46,167 INFO START GET /api/bench/status
+2026-12-10 15:45:46,177 INFO END GET /api/bench/status status=200 ms=9.5
+2026-12-10 15:45:47,673 INFO START GET /api/bench/status
+2026-12-10 15:45:47,698 INFO END GET /api/bench/status status=200 ms=24.8
+2026-12-10 15:45:49,169 INFO START GET /api/bench/status
+2026-12-10 15:45:49,179 INFO END GET /api/bench/status status=200 ms=10.5
+2026-12-10 15:45:50,668 INFO START GET /api/bench/status
+2026-12-10 15:45:50,676 INFO END GET /api/bench/status status=200 ms=8.4
+2026-12-10 15:45:51,083 INFO START GET /api/status
+2026-12-10 15:45:51,382 INFO END GET /api/status status=200 ms=299.3
+2026-12-10 15:45:52,175 INFO START GET /api/bench/status
+2026-12-10 15:45:52,201 INFO END GET /api/bench/status status=200 ms=25.8
+2026-12-10 15:45:53,667 INFO START GET /api/bench/status
+2026-12-10 15:45:53,678 INFO END GET /api/bench/status status=200 ms=11.7
+2026-12-10 15:45:55,182 INFO START GET /api/bench/status
+2026-12-10 15:45:55,191 INFO END GET /api/bench/status status=200 ms=8.8
+2026-12-10 15:45:56,671 INFO START GET /api/bench/status
+2026-12-10 15:45:56,680 INFO END GET /api/bench/status status=200 ms=9.6
+2026-12-10 15:45:58,169 INFO START GET /api/bench/status
+2026-12-10 15:45:58,180 INFO END GET /api/bench/status status=200 ms=10.5
+2026-12-10 15:45:59,668 INFO START GET /api/bench/status
+2026-12-10 15:45:59,679 INFO END GET /api/bench/status status=200 ms=10.3
+2026-12-10 15:46:01,081 INFO START GET /api/status
+2026-12-10 15:46:01,437 INFO START GET /api/bench/status
+2026-12-10 15:46:01,448 INFO END GET /api/bench/status status=200 ms=11.5
+2026-12-10 15:46:01,489 INFO END GET /api/status status=200 ms=408.6
+2026-12-10 15:46:02,677 INFO START GET /api/bench/status
+2026-12-10 15:46:02,686 INFO END GET /api/bench/status status=200 ms=8.6
+2026-12-10 15:46:04,167 INFO START GET /api/bench/status
+2026-12-10 15:46:04,175 INFO END GET /api/bench/status status=200 ms=8.0
+2026-12-10 15:46:05,678 INFO START GET /api/bench/status
+2026-12-10 15:46:05,687 INFO END GET /api/bench/status status=200 ms=8.7
+2026-12-10 15:46:07,168 INFO START GET /api/bench/status
+2026-12-10 15:46:07,177 INFO END GET /api/bench/status status=200 ms=9.5
+2026-12-10 15:46:08,671 INFO START GET /api/bench/status
+2026-12-10 15:46:08,681 INFO END GET /api/bench/status status=200 ms=9.8
+2026-12-10 15:46:10,176 INFO START GET /api/bench/status
+2026-12-10 15:46:10,186 INFO END GET /api/bench/status status=200 ms=10.0
+2026-12-10 15:46:11,076 INFO START GET /api/status
+2026-12-10 15:46:11,377 INFO END GET /api/status status=200 ms=300.1
+2026-12-10 15:46:11,676 INFO START GET /api/bench/status
+2026-12-10 15:46:11,691 INFO END GET /api/bench/status status=200 ms=15.9
+2026-12-10 15:46:13,178 INFO START GET /api/bench/status
+2026-12-10 15:46:13,203 INFO END GET /api/bench/status status=200 ms=25.2
+2026-12-10 15:46:14,675 INFO START GET /api/bench/status
+2026-12-10 15:46:14,684 INFO END GET /api/bench/status status=200 ms=9.5
+2026-12-10 15:46:16,173 INFO START GET /api/bench/status
+2026-12-10 15:46:16,182 INFO END GET /api/bench/status status=200 ms=8.6
+2026-12-10 15:46:17,681 INFO START GET /api/bench/status
+2026-12-10 15:46:17,720 INFO END GET /api/bench/status status=200 ms=38.9
+2026-12-10 15:46:19,172 INFO START GET /api/bench/status
+2026-12-10 15:46:19,182 INFO END GET /api/bench/status status=200 ms=9.4
+2026-12-10 15:46:20,672 INFO START GET /api/bench/status
+2026-12-10 15:46:20,685 INFO END GET /api/bench/status status=200 ms=13.6
+2026-12-10 15:46:21,083 INFO START GET /api/status
+2026-12-10 15:46:21,413 INFO END GET /api/status status=200 ms=330.4
+2026-12-10 15:46:22,170 INFO START GET /api/bench/status
+2026-12-10 15:46:22,185 INFO END GET /api/bench/status status=200 ms=14.9
+2026-12-10 15:46:23,667 INFO START GET /api/bench/status
+2026-12-10 15:46:23,681 INFO END GET /api/bench/status status=200 ms=13.4
+2026-12-10 15:46:25,168 INFO START GET /api/bench/status
+2026-12-10 15:46:25,178 INFO END GET /api/bench/status status=200 ms=10.4
+2026-12-10 15:46:26,667 INFO START GET /api/bench/status
+2026-12-10 15:46:26,681 INFO END GET /api/bench/status status=200 ms=12.4
+2026-12-10 15:46:28,168 INFO START GET /api/bench/status
+2026-12-10 15:46:28,177 INFO END GET /api/bench/status status=200 ms=8.5
+2026-12-10 15:46:29,667 INFO START GET /api/bench/status
+2026-12-10 15:46:29,677 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:46:31,078 INFO START GET /api/status
+2026-12-10 15:46:31,338 INFO START GET /api/bench/status
+2026-12-10 15:46:31,346 INFO END GET /api/bench/status status=200 ms=7.7
+2026-12-10 15:46:31,375 INFO END GET /api/status status=200 ms=297.4
+2026-12-10 15:46:32,673 INFO START GET /api/bench/status
+2026-12-10 15:46:32,708 INFO END GET /api/bench/status status=200 ms=35.4
+2026-12-10 15:46:34,171 INFO START GET /api/bench/status
+2026-12-10 15:46:34,187 INFO END GET /api/bench/status status=200 ms=16.3
+2026-12-10 15:46:35,670 INFO START GET /api/bench/status
+2026-12-10 15:46:35,683 INFO END GET /api/bench/status status=200 ms=13.3
+2026-12-10 15:46:37,177 INFO START GET /api/bench/status
+2026-12-10 15:46:37,191 INFO END GET /api/bench/status status=200 ms=13.8
+2026-12-10 15:46:38,668 INFO START GET /api/bench/status
+2026-12-10 15:46:38,678 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:46:39,114 INFO START GET /api/status
+2026-12-10 15:46:39,440 INFO END GET /api/status status=200 ms=325.9
+2026-12-10 15:46:40,178 INFO START GET /api/bench/status
+2026-12-10 15:46:40,188 INFO END GET /api/bench/status status=200 ms=9.2
+2026-12-10 15:46:41,084 INFO START GET /api/status
+2026-12-10 15:46:41,376 INFO END GET /api/status status=200 ms=291.5
+2026-12-10 15:46:41,676 INFO START GET /api/bench/status
+2026-12-10 15:46:41,684 INFO END GET /api/bench/status status=200 ms=9.3
+2026-12-10 15:46:43,174 INFO START GET /api/bench/status
+2026-12-10 15:46:43,190 INFO END GET /api/bench/status status=200 ms=15.9
+2026-12-10 15:46:44,674 INFO START GET /api/bench/status
+2026-12-10 15:46:44,682 INFO END GET /api/bench/status status=200 ms=8.6
+2026-12-10 15:46:46,172 INFO START GET /api/bench/status
+2026-12-10 15:46:46,180 INFO END GET /api/bench/status status=200 ms=8.2
+2026-12-10 15:46:47,670 INFO START GET /api/bench/status
+2026-12-10 15:46:47,679 INFO END GET /api/bench/status status=200 ms=8.8
+2026-12-10 15:46:49,180 INFO START GET /api/bench/status
+2026-12-10 15:46:49,205 INFO END GET /api/bench/status status=200 ms=25.0
+2026-12-10 15:46:50,674 INFO START GET /api/bench/status
+2026-12-10 15:46:50,686 INFO END GET /api/bench/status status=200 ms=12.4
+2026-12-10 15:46:51,074 INFO START GET /api/status
+2026-12-10 15:46:51,356 INFO END GET /api/status status=200 ms=281.3
+2026-12-10 15:46:52,173 INFO START GET /api/bench/status
+2026-12-10 15:46:52,182 INFO END GET /api/bench/status status=200 ms=9.0
+2026-12-10 15:46:53,673 INFO START GET /api/bench/status
+2026-12-10 15:46:53,686 INFO END GET /api/bench/status status=200 ms=13.0
+2026-12-10 15:46:55,172 INFO START GET /api/bench/status
+2026-12-10 15:46:55,179 INFO END GET /api/bench/status status=200 ms=7.7
+2026-12-10 15:46:56,673 INFO START GET /api/bench/status
+2026-12-10 15:46:56,682 INFO END GET /api/bench/status status=200 ms=9.6
+2026-12-10 15:46:58,170 INFO START GET /api/bench/status
+2026-12-10 15:46:58,178 INFO END GET /api/bench/status status=200 ms=8.0
+2026-12-10 15:46:59,672 INFO START GET /api/bench/status
+2026-12-10 15:46:59,681 INFO END GET /api/bench/status status=200 ms=9.6
+2026-12-10 15:47:01,086 INFO START GET /api/status
+2026-12-10 15:47:01,453 INFO START GET /api/bench/status
+2026-12-10 15:47:01,462 INFO END GET /api/bench/status status=200 ms=10.0
+2026-12-10 15:47:01,493 INFO END GET /api/status status=200 ms=406.4
+2026-12-10 15:47:02,668 INFO START GET /api/bench/status
+2026-12-10 15:47:02,677 INFO END GET /api/bench/status status=200 ms=8.6
+2026-12-10 15:47:04,173 INFO START GET /api/bench/status
+2026-12-10 15:47:04,183 INFO END GET /api/bench/status status=200 ms=9.8
+2026-12-10 15:47:05,667 INFO START GET /api/bench/status
+2026-12-10 15:47:05,675 INFO END GET /api/bench/status status=200 ms=7.6
+2026-12-10 15:47:07,166 INFO START GET /api/bench/status
+2026-12-10 15:47:07,174 INFO END GET /api/bench/status status=200 ms=7.7
+2026-12-10 15:47:08,671 INFO START GET /api/bench/status
+2026-12-10 15:47:08,689 INFO END GET /api/bench/status status=200 ms=18.0
+2026-12-10 15:47:10,181 INFO START GET /api/bench/status
+2026-12-10 15:47:10,190 INFO END GET /api/bench/status status=200 ms=8.5
+2026-12-10 15:47:11,083 INFO START GET /api/status
+2026-12-10 15:47:11,359 INFO END GET /api/status status=200 ms=275.5
+2026-12-10 15:47:11,679 INFO START GET /api/bench/status
+2026-12-10 15:47:11,690 INFO END GET /api/bench/status status=200 ms=11.6
+2026-12-10 15:47:13,169 INFO START GET /api/bench/status
+2026-12-10 15:47:13,177 INFO END GET /api/bench/status status=200 ms=7.7
+2026-12-10 15:47:14,680 INFO START GET /api/bench/status
+2026-12-10 15:47:14,689 INFO END GET /api/bench/status status=200 ms=8.3
+2026-12-10 15:47:16,180 INFO START GET /api/bench/status
+2026-12-10 15:47:16,192 INFO END GET /api/bench/status status=200 ms=11.7
+2026-12-10 15:47:17,666 INFO START GET /api/bench/status
+2026-12-10 15:47:17,680 INFO END GET /api/bench/status status=200 ms=13.6
+2026-12-10 15:47:19,172 INFO START GET /api/bench/status
+2026-12-10 15:47:19,183 INFO END GET /api/bench/status status=200 ms=11.3
+2026-12-10 15:47:20,677 INFO START GET /api/bench/status
+2026-12-10 15:47:20,686 INFO END GET /api/bench/status status=200 ms=9.4
+2026-12-10 15:47:21,078 INFO START GET /api/status
+2026-12-10 15:47:21,372 INFO END GET /api/status status=200 ms=294.2
+2026-12-10 15:47:22,177 INFO START GET /api/bench/status
+2026-12-10 15:47:22,192 INFO END GET /api/bench/status status=200 ms=14.2
+2026-12-10 15:47:23,669 INFO START GET /api/bench/status
+2026-12-10 15:47:23,678 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:47:25,172 INFO START GET /api/bench/status
+2026-12-10 15:47:25,193 INFO END GET /api/bench/status status=200 ms=21.4
+2026-12-10 15:47:26,673 INFO START GET /api/bench/status
+2026-12-10 15:47:26,683 INFO END GET /api/bench/status status=200 ms=9.8
+2026-12-10 15:47:28,174 INFO START GET /api/bench/status
+2026-12-10 15:47:28,182 INFO END GET /api/bench/status status=200 ms=8.5
+2026-12-10 15:47:29,673 INFO START GET /api/bench/status
+2026-12-10 15:47:29,681 INFO END GET /api/bench/status status=200 ms=7.9
+2026-12-10 15:47:31,089 INFO START GET /api/status
+2026-12-10 15:47:31,424 INFO START GET /api/bench/status
+2026-12-10 15:47:31,439 INFO END GET /api/bench/status status=200 ms=14.1
+2026-12-10 15:47:31,470 INFO END GET /api/status status=200 ms=381.0
+2026-12-10 15:47:32,672 INFO START GET /api/bench/status
+2026-12-10 15:47:32,681 INFO END GET /api/bench/status status=200 ms=9.7
+2026-12-10 15:47:34,172 INFO START GET /api/bench/status
+2026-12-10 15:47:34,182 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:47:35,688 INFO START GET /api/bench/status
+2026-12-10 15:47:35,697 INFO END GET /api/bench/status status=200 ms=9.3
+2026-12-10 15:47:37,171 INFO START GET /api/bench/status
+2026-12-10 15:47:37,187 INFO END GET /api/bench/status status=200 ms=16.1
+2026-12-10 15:47:38,668 INFO START GET /api/bench/status
+2026-12-10 15:47:38,676 INFO END GET /api/bench/status status=200 ms=7.8
+2026-12-10 15:47:39,108 INFO START GET /api/status
+2026-12-10 15:47:39,393 INFO END GET /api/status status=200 ms=284.7
+2026-12-10 15:47:40,169 INFO START GET /api/bench/status
+2026-12-10 15:47:40,184 INFO END GET /api/bench/status status=200 ms=14.9
+2026-12-10 15:47:41,085 INFO START GET /api/status
+2026-12-10 15:47:41,408 INFO END GET /api/status status=200 ms=323.2
+2026-12-10 15:47:41,668 INFO START GET /api/bench/status
+2026-12-10 15:47:41,679 INFO END GET /api/bench/status status=200 ms=11.0
+2026-12-10 15:47:43,173 INFO START GET /api/bench/status
+2026-12-10 15:47:43,189 INFO END GET /api/bench/status status=200 ms=16.9
+2026-12-10 15:47:44,666 INFO START GET /api/bench/status
+2026-12-10 15:47:44,676 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:47:46,178 INFO START GET /api/bench/status
+2026-12-10 15:47:46,186 INFO END GET /api/bench/status status=200 ms=7.8
+2026-12-10 15:47:47,678 INFO START GET /api/bench/status
+2026-12-10 15:47:47,686 INFO END GET /api/bench/status status=200 ms=8.1
+2026-12-10 15:47:49,176 INFO START GET /api/bench/status
+2026-12-10 15:47:49,185 INFO END GET /api/bench/status status=200 ms=9.4
+2026-12-10 15:47:50,672 INFO START GET /api/bench/status
+2026-12-10 15:47:50,684 INFO END GET /api/bench/status status=200 ms=12.7
+2026-12-10 15:47:50,860 INFO START GET /api/bench/status
+2026-12-10 15:47:50,869 INFO END GET /api/bench/status status=200 ms=8.9
+2026-12-10 15:47:51,076 INFO START GET /api/status
+2026-12-10 15:47:51,412 INFO END GET /api/status status=200 ms=335.5
+2026-12-10 15:47:52,167 INFO START GET /api/bench/status
+2026-12-10 15:47:52,176 INFO END GET /api/bench/status status=200 ms=8.5
+2026-12-10 15:47:53,673 INFO START GET /api/bench/status
+2026-12-10 15:47:53,684 INFO END GET /api/bench/status status=200 ms=11.1
+2026-12-10 15:47:56,089 INFO START GET /api/bench/status
+2026-12-10 15:47:56,099 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:47:57,100 INFO START GET /api/bench/status
+2026-12-10 15:47:57,111 INFO END GET /api/bench/status status=200 ms=11.7
+2026-12-10 15:47:57,807 INFO START POST /api/bench/stop
+2026-12-10 15:47:57,808 INFO END POST /api/bench/stop status=200 ms=1.1
+2026-12-10 15:47:59,095 INFO START GET /api/bench/status
+2026-12-10 15:47:59,104 INFO END GET /api/bench/status status=200 ms=8.4
+2026-12-10 15:48:00,092 INFO START GET /api/bench/status
+2026-12-10 15:48:00,102 INFO END GET /api/bench/status status=200 ms=10.0
+2026-12-10 15:48:01,102 INFO START GET /api/status
+2026-12-10 15:48:01,376 INFO END GET /api/status status=200 ms=273.2
+2026-12-10 15:48:02,101 INFO START GET /api/bench/status
+2026-12-10 15:48:02,110 INFO END GET /api/bench/status status=200 ms=9.3
+2026-12-10 15:48:05,841 INFO START GET /api/bench/status
+2026-12-10 15:48:05,847 INFO END GET /api/bench/status status=200 ms=5.8
+2026-12-10 15:48:11,098 INFO START GET /api/status
+2026-12-10 15:48:11,363 INFO END GET /api/status status=200 ms=264.3
+2026-12-10 15:48:21,101 INFO START GET /api/status
+2026-12-10 15:48:21,383 INFO END GET /api/status status=200 ms=282.1
+2026-12-10 15:48:31,091 INFO START GET /api/status
+2026-12-10 15:48:31,373 INFO END GET /api/status status=200 ms=281.3
+2026-12-10 15:48:39,110 INFO START GET /api/status
+2026-12-10 15:48:39,390 INFO END GET /api/status status=200 ms=279.0
+2026-12-10 15:48:41,101 INFO START GET /api/status
+2026-12-10 15:48:41,378 INFO END GET /api/status status=200 ms=276.5
+2026-12-10 15:48:51,101 INFO START GET /api/status
+2026-12-10 15:48:51,387 INFO END GET /api/status status=200 ms=285.8
+2026-12-10 15:49:39,119 INFO START GET /api/status
+2026-12-10 15:49:39,504 INFO END GET /api/status status=200 ms=385.2
+2026-12-10 15:49:39,506 INFO START GET /api/status
+2026-12-10 15:49:39,850 INFO END GET /api/status status=200 ms=343.9
+2026-12-10 15:50:03,042 INFO START GET /api/bench/status
+2026-12-10 15:50:03,049 INFO END GET /api/bench/status status=200 ms=7.5
+2026-12-10 15:50:32,125 INFO START GET /api/status
+2026-12-10 15:50:32,445 INFO END GET /api/status status=200 ms=320.7
+2026-12-10 15:50:38,205 INFO START POST /api/bench/start
+2026-12-10 15:50:38,474 INFO END POST /api/bench/start status=200 ms=268.7
+2026-12-10 15:50:39,116 INFO START GET /api/status
+2026-12-10 15:50:39,915 INFO END GET /api/status status=200 ms=799.1
+2026-12-10 15:50:39,917 INFO START GET /api/status
+2026-12-10 15:50:40,229 INFO END GET /api/status status=200 ms=311.5
+2026-12-10 15:51:28,674 INFO START GET /api/bench/status
+2026-12-10 15:51:28,684 INFO END GET /api/bench/status status=200 ms=9.9
+2026-12-10 15:51:39,110 INFO START GET /api/status
+2026-12-10 15:51:39,480 INFO END GET /api/status status=200 ms=370.3
+2026-12-10 15:51:39,482 INFO START GET /api/status
+2026-12-10 15:51:39,804 INFO END GET /api/status status=200 ms=321.6
+2026-12-10 15:52:39,128 INFO START GET /api/status
+2026-12-10 15:52:39,521 INFO END GET /api/status status=200 ms=392.2
+2026-12-10 15:52:39,522 INFO START GET /api/status
+2026-12-10 15:52:39,879 INFO END GET /api/status status=200 ms=356.7
+2026-12-10 15:52:48,745 INFO START GET /api/bench/status
+2026-12-10 15:52:48,752 INFO END GET /api/bench/status status=200 ms=6.6
+2026-12-10 15:53:20,239 INFO START GET /api/bench/status
+2026-12-10 15:53:20,241 INFO END GET /api/bench/status status=200 ms=2.2
+2026-12-10 15:53:28,998 INFO START GET /
+2026-12-10 15:53:29,014 INFO END GET / status=200 ms=16.8
+2026-12-10 15:53:29,074 INFO START GET /api/bench/status
+2026-12-10 15:53:29,079 INFO END GET /api/bench/status status=200 ms=5.1
+2026-12-10 15:53:29,090 INFO START GET /api/history
+2026-12-10 15:53:29,092 INFO START GET /api/status
+2026-12-10 15:53:29,469 INFO END GET /api/history status=200 ms=378.6
+2026-12-10 15:53:29,472 INFO START GET /api/bench/status
+2026-12-10 15:53:29,472 INFO START GET /favicon.ico
+2026-12-10 15:53:29,476 INFO END GET /api/bench/status status=200 ms=4.1
+2026-12-10 15:53:29,476 INFO END GET /favicon.ico status=404 ms=3.9
+2026-12-10 15:53:29,503 INFO END GET /api/status status=200 ms=411.4
+2026-12-10 15:53:39,100 INFO START GET /api/status
+2026-12-10 15:53:39,367 INFO END GET /api/status status=200 ms=267.3
+2026-12-10 15:53:39,368 INFO START GET /api/status
+2026-12-10 15:53:39,657 INFO END GET /api/status status=200 ms=288.2
+2026-12-10 15:53:45,865 INFO START GET /
+2026-12-10 15:53:45,868 INFO END GET / status=200 ms=3.4
+2026-12-10 15:53:45,901 INFO START GET /api/bench/status
+2026-12-10 15:53:45,909 INFO END GET /api/bench/status status=200 ms=8.0
+2026-12-10 15:53:45,925 INFO START GET /api/history
+2026-12-10 15:53:45,926 INFO START GET /api/status
+2026-12-10 15:53:46,350 INFO END GET /api/history status=200 ms=423.9
+2026-12-10 15:53:46,353 INFO START GET /api/bench/status
+2026-12-10 15:53:46,354 INFO START GET /favicon.ico
+2026-12-10 15:53:46,358 INFO END GET /api/bench/status status=200 ms=4.5
+2026-12-10 15:53:46,359 INFO END GET /favicon.ico status=404 ms=4.6
+2026-12-10 15:53:46,388 INFO END GET /api/status status=200 ms=460.6
+2026-12-10 15:54:03,488 INFO START GET /
+2026-12-10 15:54:03,490 INFO END GET / status=200 ms=2.0
+2026-12-10 15:54:03,519 INFO START GET /api/bench/status
+2026-12-10 15:54:03,524 INFO END GET /api/bench/status status=200 ms=4.6
+2026-12-10 15:54:03,530 INFO START GET /api/history
+2026-12-10 15:54:03,531 INFO START GET /api/status
+2026-12-10 15:54:03,960 INFO END GET /api/history status=200 ms=430.2
+2026-12-10 15:54:03,965 INFO START GET /api/bench/status
+2026-12-10 15:54:03,966 INFO START GET /favicon.ico
+2026-12-10 15:54:03,970 INFO END GET /api/bench/status status=200 ms=5.4
+2026-12-10 15:54:03,971 INFO END GET /favicon.ico status=404 ms=5.0
+2026-12-10 15:54:04,025 INFO END GET /api/status status=200 ms=493.6
+2026-12-10 15:54:20,643 INFO START GET /
+2026-12-10 15:54:20,645 INFO END GET / status=200 ms=2.6
+2026-12-10 15:54:20,690 INFO START GET /api/bench/status
+2026-12-10 15:54:20,695 INFO END GET /api/bench/status status=200 ms=4.9
+2026-12-10 15:54:20,701 INFO START GET /api/history
+2026-12-10 15:54:20,702 INFO START GET /api/status
+2026-12-10 15:54:21,074 INFO END GET /api/history status=200 ms=373.2
+2026-12-10 15:54:21,075 INFO START GET /favicon.ico
+2026-12-10 15:54:21,076 INFO START GET /api/bench/status
+2026-12-10 15:54:21,079 INFO END GET /favicon.ico status=404 ms=3.7
+2026-12-10 15:54:21,080 INFO END GET /api/bench/status status=200 ms=3.3
+2026-12-10 15:54:21,111 INFO END GET /api/status status=200 ms=409.3
+2026-12-10 15:54:33,049 INFO START GET /
+2026-12-10 15:54:33,053 INFO END GET / status=200 ms=4.1
+2026-12-10 15:54:33,106 INFO START GET /api/bench/status
+2026-12-10 15:54:33,111 INFO END GET /api/bench/status status=200 ms=4.5
+2026-12-10 15:54:33,139 INFO START GET /api/status
+2026-12-10 15:54:33,523 INFO START GET /api/history
+2026-12-10 15:54:33,526 INFO START GET /favicon.ico
+2026-12-10 15:54:33,526 INFO START GET /api/bench/status
+2026-12-10 15:54:33,526 INFO END GET /api/history status=200 ms=3.1
+2026-12-10 15:54:33,528 INFO END GET /favicon.ico status=404 ms=3.2
+2026-12-10 15:54:33,528 INFO END GET /api/bench/status status=200 ms=3.0
+2026-12-10 15:54:33,554 INFO END GET /api/status status=200 ms=414.9
+2026-12-10 15:54:39,110 INFO START GET /api/status
+2026-12-10 15:54:39,464 INFO END GET /api/status status=200 ms=354.3
+2026-12-10 15:54:39,466 INFO START GET /api/status
+2026-12-10 15:54:39,803 INFO END GET /api/status status=200 ms=337.0
+2026-12-10 15:54:42,156 INFO START GET /
+2026-12-10 15:54:42,157 INFO END GET / status=200 ms=1.7
+2026-12-10 15:54:42,472 INFO START GET /api/bench/status
+2026-12-10 15:54:42,477 INFO END GET /api/bench/status status=200 ms=5.1
+2026-12-10 15:54:42,486 INFO START GET /api/history
+2026-12-10 15:54:42,490 INFO START GET /api/status
+2026-12-10 15:54:42,969 INFO END GET /api/history status=200 ms=483.6
+2026-12-10 15:54:42,971 INFO START GET /favicon.ico
+2026-12-10 15:54:42,973 INFO START GET /api/bench/status
+2026-12-10 15:54:42,977 INFO END GET /favicon.ico status=404 ms=6.5
+2026-12-10 15:54:42,979 INFO END GET /api/bench/status status=200 ms=5.8
+2026-12-10 15:54:43,021 INFO END GET /api/status status=200 ms=530.5
+2026-12-10 15:55:39,102 INFO START GET /api/status
+2026-12-10 15:55:39,384 INFO END GET /api/status status=200 ms=281.9
+2026-12-10 15:55:39,387 INFO START GET /api/status
+2026-12-10 15:55:39,660 INFO END GET /api/status status=200 ms=273.6
+2026-12-10 15:55:57,970 INFO START GET /api/status
+2026-12-10 15:55:58,283 INFO END GET /api/status status=200 ms=312.8
+2026-12-10 15:56:04,034 INFO START POST /api/bench/start
+2026-12-10 15:56:04,303 INFO END POST /api/bench/start status=200 ms=268.2
+2026-12-10 15:56:39,105 INFO START GET /api/status
+2026-12-10 15:56:39,470 INFO END GET /api/status status=200 ms=366.0
+2026-12-10 15:56:39,472 INFO START GET /api/status
+2026-12-10 15:56:39,787 INFO END GET /api/status status=200 ms=315.1
+2026-12-10 15:56:54,338 INFO START GET /api/bench/status
+2026-12-10 15:56:54,347 INFO END GET /api/bench/status status=200 ms=9.0
+2026-12-10 15:57:39,119 INFO START GET /api/status
+2026-12-10 15:57:39,468 INFO END GET /api/status status=200 ms=348.6
+2026-12-10 15:57:39,470 INFO START GET /api/status
+2026-12-10 15:57:39,826 INFO END GET /api/status status=200 ms=356.5
+2026-12-10 15:58:15,714 INFO START GET /api/bench/status
+2026-12-10 15:58:15,715 INFO END GET /api/bench/status status=200 ms=2.4
+2026-12-10 15:58:32,619 INFO START GET /api/bench/status
+2026-12-10 15:58:32,621 INFO END GET /api/bench/status status=200 ms=2.2
+2026-12-10 15:58:39,106 INFO START GET /api/status
+2026-12-10 15:58:39,382 INFO END GET /api/status status=200 ms=276.5
+2026-12-10 15:58:39,383 INFO START GET /api/status
+2026-12-10 15:58:39,679 INFO END GET /api/status status=200 ms=295.1
+2026-12-10 15:58:41,860 INFO START GET /
+2026-12-10 15:58:41,874 INFO END GET / status=200 ms=13.8
+2026-12-10 15:58:41,903 INFO START GET /api/bench/status
+2026-12-10 15:58:41,909 INFO END GET /api/bench/status status=200 ms=5.6
+2026-12-10 15:58:41,911 INFO START GET /api/status
+2026-12-10 15:58:42,317 INFO START GET /api/history
+2026-12-10 15:58:42,320 INFO START GET /favicon.ico
+2026-12-10 15:58:42,320 INFO END GET /api/history status=200 ms=3.2
+2026-12-10 15:58:42,321 INFO START GET /api/bench/status
+2026-12-10 15:58:42,323 INFO END GET /favicon.ico status=404 ms=4.2
+2026-12-10 15:58:42,324 INFO END GET /api/bench/status status=200 ms=3.5
+2026-12-10 15:58:42,352 INFO END GET /api/status status=200 ms=441.4
+2026-12-10 15:58:55,606 INFO START GET /api/bench/status
+2026-12-10 15:58:55,608 INFO END GET /api/bench/status status=200 ms=2.2
+2026-12-10 15:59:39,112 INFO START GET /api/status
+2026-12-10 15:59:39,443 INFO END GET /api/status status=200 ms=329.9
+2026-12-10 15:59:39,444 INFO START GET /api/status
+2026-12-10 15:59:39,768 INFO END GET /api/status status=200 ms=323.7
+2026-12-10 16:00:39,122 INFO START GET /api/status
+2026-12-10 16:00:39,450 INFO END GET /api/status status=200 ms=327.4
+2026-12-10 16:00:39,451 INFO START GET /api/status
+2026-12-10 16:00:39,753 INFO END GET /api/status status=200 ms=301.4
+2026-12-10 16:01:39,109 INFO START GET /api/status
+2026-12-10 16:01:39,376 INFO END GET /api/status status=200 ms=267.3
+2026-12-10 16:01:39,378 INFO START GET /api/status
+2026-12-10 16:01:39,636 INFO END GET /api/status status=200 ms=257.8
+2026-12-10 16:02:39,114 INFO START GET /api/status
+2026-12-10 16:02:39,436 INFO END GET /api/status status=200 ms=320.7
+2026-12-10 16:02:39,438 INFO START GET /api/status
+2026-12-10 16:02:39,734 INFO END GET /api/status status=200 ms=296.8
+2026-12-10 16:03:39,118 INFO START GET /api/status
+2026-12-10 16:03:39,388 INFO END GET /api/status status=200 ms=270.1
+2026-12-10 16:03:39,389 INFO START GET /api/status
+2026-12-10 16:03:39,674 INFO END GET /api/status status=200 ms=284.3
+2026-12-10 16:04:39,114 INFO START GET /api/status
+2026-12-10 16:04:39,456 INFO END GET /api/status status=200 ms=341.7
+2026-12-10 16:04:39,458 INFO START GET /api/status
+2026-12-10 16:04:39,787 INFO END GET /api/status status=200 ms=329.8
+2026-12-10 16:05:39,107 INFO START GET /api/status
+2026-12-10 16:05:39,473 INFO END GET /api/status status=200 ms=365.6
+2026-12-10 16:05:39,475 INFO START GET /api/status
+2026-12-10 16:05:39,817 INFO END GET /api/status status=200 ms=342.7
+2026-12-10 16:06:39,108 INFO START GET /api/status
+2026-12-10 16:06:39,459 INFO END GET /api/status status=200 ms=350.3
+2026-12-10 16:06:39,460 INFO START GET /api/status
+2026-12-10 16:06:39,793 INFO END GET /api/status status=200 ms=333.2
+2026-12-10 16:07:39,109 INFO START GET /api/status
+2026-12-10 16:07:39,467 INFO END GET /api/status status=200 ms=358.7
+2026-12-10 16:07:39,470 INFO START GET /api/status
+2026-12-10 16:07:39,771 INFO END GET /api/status status=200 ms=301.3
+2026-12-10 16:08:39,105 INFO START GET /api/status
+2026-12-10 16:08:39,386 INFO END GET /api/status status=200 ms=280.1
+2026-12-10 16:08:39,387 INFO START GET /api/status
+2026-12-10 16:08:39,671 INFO END GET /api/status status=200 ms=285.1
+2026-12-10 16:09:39,122 INFO START GET /api/status
+2026-12-10 16:09:39,453 INFO END GET /api/status status=200 ms=330.1
+2026-12-10 16:09:39,454 INFO START GET /api/status
+2026-12-10 16:09:39,775 INFO END GET /api/status status=200 ms=319.6
+2026-12-10 16:10:39,105 INFO START GET /api/status
+2026-12-10 16:10:39,433 INFO END GET /api/status status=200 ms=328.2
+2026-12-10 16:10:39,435 INFO START GET /api/status
+2026-12-10 16:10:39,738 INFO END GET /api/status status=200 ms=302.6
+2026-12-10 16:11:39,109 INFO START GET /api/status
+2026-12-10 16:11:39,369 INFO END GET /api/status status=200 ms=260.1
+2026-12-10 16:11:39,370 INFO START GET /api/status
+2026-12-10 16:11:39,630 INFO END GET /api/status status=200 ms=259.6
+2026-12-10 16:12:39,111 INFO START GET /api/status
+2026-12-10 16:12:39,433 INFO END GET /api/status status=200 ms=321.3
+2026-12-10 16:12:39,435 INFO START GET /api/status
+2026-12-10 16:12:39,738 INFO END GET /api/status status=200 ms=302.3
+2026-12-10 16:13:39,115 INFO START GET /api/status
+2026-12-10 16:13:39,387 INFO END GET /api/status status=200 ms=272.2
+2026-12-10 16:13:39,389 INFO START GET /api/status
+2026-12-10 16:13:39,686 INFO END GET /api/status status=200 ms=296.8
+2026-12-10 16:14:39,102 INFO START GET /api/status
+2026-12-10 16:14:39,454 INFO END GET /api/status status=200 ms=351.8
+2026-12-10 16:14:39,455 INFO START GET /api/status
+2026-12-10 16:14:39,782 INFO END GET /api/status status=200 ms=325.8
+2026-12-10 16:15:39,105 INFO START GET /api/status
+2026-12-10 16:15:39,414 INFO END GET /api/status status=200 ms=308.9
+2026-12-10 16:15:39,416 INFO START GET /api/status
+2026-12-10 16:15:39,694 INFO END GET /api/status status=200 ms=278.1
+2026-12-10 16:16:39,125 INFO START GET /api/status
+2026-12-10 16:16:39,461 INFO END GET /api/status status=200 ms=334.5
+2026-12-10 16:16:39,463 INFO START GET /api/status
+2026-12-10 16:16:39,747 INFO END GET /api/status status=200 ms=284.6
+2026-12-10 16:17:39,102 INFO START GET /api/status
+2026-12-10 16:17:39,417 INFO END GET /api/status status=200 ms=315.8
+2026-12-10 16:17:39,420 INFO START GET /api/status
+2026-12-10 16:17:39,731 INFO END GET /api/status status=200 ms=311.3
+2026-12-10 16:18:39,105 INFO START GET /api/status
+2026-12-10 16:18:39,369 INFO END GET /api/status status=200 ms=263.9
+2026-12-10 16:18:39,371 INFO START GET /api/status
+2026-12-10 16:18:39,650 INFO END GET /api/status status=200 ms=278.5
+2026-12-10 16:19:39,097 INFO START GET /api/status
+2026-12-10 16:19:39,486 INFO END GET /api/status status=200 ms=388.2
+2026-12-10 16:19:39,488 INFO START GET /api/status
+2026-12-10 16:19:39,806 INFO END GET /api/status status=200 ms=318.0
+2026-12-10 16:20:39,117 INFO START GET /api/status
+2026-12-10 16:20:39,456 INFO END GET /api/status status=200 ms=338.9
+2026-12-10 16:20:39,457 INFO START GET /api/status
+2026-12-10 16:20:39,761 INFO END GET /api/status status=200 ms=302.8
+2026-12-10 16:21:39,108 INFO START GET /api/status
+2026-12-10 16:21:39,382 INFO END GET /api/status status=200 ms=274.0
+2026-12-10 16:21:39,383 INFO START GET /api/status
+2026-12-10 16:21:39,645 INFO END GET /api/status status=200 ms=261.3
+2026-12-10 16:22:39,114 INFO START GET /api/status
+2026-12-10 16:22:39,436 INFO END GET /api/status status=200 ms=322.5
+2026-12-10 16:22:39,438 INFO START GET /api/status
+2026-12-10 16:22:39,735 INFO END GET /api/status status=200 ms=296.1
+2026-12-10 16:23:39,102 INFO START GET /api/status
+2026-12-10 16:23:39,369 INFO END GET /api/status status=200 ms=266.6
+2026-12-10 16:23:39,370 INFO START GET /api/status
+2026-12-10 16:23:39,648 INFO END GET /api/status status=200 ms=277.2
+2026-12-10 16:24:39,113 INFO START GET /api/status
+2026-12-10 16:24:39,443 INFO END GET /api/status status=200 ms=329.8
+2026-12-10 16:24:39,445 INFO START GET /api/status
+2026-12-10 16:24:39,761 INFO END GET /api/status status=200 ms=316.2
+2026-12-10 16:25:39,128 INFO START GET /api/status
+2026-12-10 16:25:39,464 INFO END GET /api/status status=200 ms=335.6
+2026-12-10 16:25:39,466 INFO START GET /api/status
+2026-12-10 16:25:39,776 INFO END GET /api/status status=200 ms=309.2
+2026-12-10 16:26:39,103 INFO START GET /api/status
+2026-12-10 16:26:39,454 INFO END GET /api/status status=200 ms=350.1
+2026-12-10 16:26:39,456 INFO START GET /api/status
+2026-12-10 16:26:39,772 INFO END GET /api/status status=200 ms=317.1
+2026-12-10 16:27:39,119 INFO START GET /api/status
+2026-12-10 16:27:39,450 INFO END GET /api/status status=200 ms=331.1
+2026-12-10 16:27:39,452 INFO START GET /api/status
+2026-12-10 16:27:39,750 INFO END GET /api/status status=200 ms=298.1
+2026-12-10 16:28:39,112 INFO START GET /api/status
+2026-12-10 16:28:39,385 INFO END GET /api/status status=200 ms=272.0
+2026-12-10 16:28:39,386 INFO START GET /api/status
+2026-12-10 16:28:39,660 INFO END GET /api/status status=200 ms=274.0
+2026-12-10 16:29:39,103 INFO START GET /api/status
+2026-12-10 16:29:39,435 INFO END GET /api/status status=200 ms=331.4
+2026-12-10 16:29:39,437 INFO START GET /api/status
+2026-12-10 16:29:39,773 INFO END GET /api/status status=200 ms=336.1
+2026-12-10 16:30:39,118 INFO START GET /api/status
+2026-12-10 16:30:39,441 INFO END GET /api/status status=200 ms=322.5
+2026-12-10 16:30:39,442 INFO START GET /api/status
+2026-12-10 16:30:39,744 INFO END GET /api/status status=200 ms=301.1
+2026-12-10 16:31:39,112 INFO START GET /api/status
+2026-12-10 16:31:39,382 INFO END GET /api/status status=200 ms=269.5
+2026-12-10 16:31:39,383 INFO START GET /api/status
+2026-12-10 16:31:39,644 INFO END GET /api/status status=200 ms=260.5
+2026-12-10 16:32:39,100 INFO START GET /api/status
+2026-12-10 16:32:39,440 INFO END GET /api/status status=200 ms=339.7
+2026-12-10 16:32:39,441 INFO START GET /api/status
+2026-12-10 16:32:39,737 INFO END GET /api/status status=200 ms=296.1
+2026-12-10 16:33:39,098 INFO START GET /api/status
+2026-12-10 16:33:39,372 INFO END GET /api/status status=200 ms=274.7
+2026-12-10 16:33:39,374 INFO START GET /api/status
+2026-12-10 16:33:39,652 INFO END GET /api/status status=200 ms=277.9
+2026-12-10 16:34:39,118 INFO START GET /api/status
+2026-12-10 16:34:39,447 INFO END GET /api/status status=200 ms=327.6
+2026-12-10 16:34:39,448 INFO START GET /api/status
+2026-12-10 16:34:39,764 INFO END GET /api/status status=200 ms=315.3
+2026-12-10 16:35:39,114 INFO START GET /api/status
+2026-12-10 16:35:39,443 INFO END GET /api/status status=200 ms=328.0
+2026-12-10 16:35:39,444 INFO START GET /api/status
+2026-12-10 16:35:39,760 INFO END GET /api/status status=200 ms=315.4
+2026-12-10 16:36:39,125 INFO START GET /api/status
+2026-12-10 16:36:39,460 INFO END GET /api/status status=200 ms=334.0
+2026-12-10 16:36:39,461 INFO START GET /api/status
+2026-12-10 16:36:39,787 INFO END GET /api/status status=200 ms=325.8
+2026-12-10 16:37:39,110 INFO START GET /api/status
+2026-12-10 16:37:39,526 INFO END GET /api/status status=200 ms=415.9
+2026-12-10 16:37:39,528 INFO START GET /api/status
+2026-12-10 16:37:39,825 INFO END GET /api/status status=200 ms=296.9
+2026-12-10 16:38:39,104 INFO START GET /api/status
+2026-12-10 16:38:39,367 INFO END GET /api/status status=200 ms=262.0
+2026-12-10 16:38:39,368 INFO START GET /api/status
+2026-12-10 16:38:39,647 INFO END GET /api/status status=200 ms=277.9
+2026-12-10 16:39:39,109 INFO START GET /api/status
+2026-12-10 16:39:39,394 INFO END GET /api/status status=200 ms=284.3
+2026-12-10 16:39:39,395 INFO START GET /api/status
+2026-12-10 16:39:39,676 INFO END GET /api/status status=200 ms=280.4
+2026-12-10 16:40:39,102 INFO START GET /api/status
+2026-12-10 16:40:39,370 INFO END GET /api/status status=200 ms=267.5
+2026-12-10 16:40:39,371 INFO START GET /api/status
+2026-12-10 16:40:39,640 INFO END GET /api/status status=200 ms=269.1
+2026-12-10 16:41:39,140 INFO START GET /api/status
+2026-12-10 16:41:39,468 INFO END GET /api/status status=200 ms=327.2
+2026-12-10 16:41:39,469 INFO START GET /api/status
+2026-12-10 16:41:39,765 INFO END GET /api/status status=200 ms=295.7
+2026-12-10 16:42:39,107 INFO START GET /api/status
+2026-12-10 16:42:39,453 INFO END GET /api/status status=200 ms=345.6
+2026-12-10 16:42:39,455 INFO START GET /api/status
+2026-12-10 16:42:39,753 INFO END GET /api/status status=200 ms=298.1
+2026-12-10 16:43:39,109 INFO START GET /api/status
+2026-12-10 16:43:39,409 INFO END GET /api/status status=200 ms=299.8
+2026-12-10 16:43:39,410 INFO START GET /api/status
+2026-12-10 16:43:39,699 INFO END GET /api/status status=200 ms=288.5
+2026-12-10 16:44:39,116 INFO START GET /api/status
+2026-12-10 16:44:39,479 INFO END GET /api/status status=200 ms=362.8
+2026-12-10 16:44:39,481 INFO START GET /api/status
+2026-12-10 16:44:39,813 INFO END GET /api/status status=200 ms=332.4
+2026-12-10 16:45:39,114 INFO START GET /api/status
+2026-12-10 16:45:39,440 INFO END GET /api/status status=200 ms=325.2
+2026-12-10 16:45:39,442 INFO START GET /api/status
+2026-12-10 16:45:39,784 INFO END GET /api/status status=200 ms=341.8
+2026-12-10 16:46:39,121 INFO START GET /api/status
+2026-12-10 16:46:39,462 INFO END GET /api/status status=200 ms=339.9
+2026-12-10 16:46:39,464 INFO START GET /api/status
+2026-12-10 16:46:39,772 INFO END GET /api/status status=200 ms=308.5
+2026-12-10 16:47:39,114 INFO START GET /api/status
+2026-12-10 16:47:39,449 INFO END GET /api/status status=200 ms=334.1
+2026-12-10 16:47:39,450 INFO START GET /api/status
+2026-12-10 16:47:39,746 INFO END GET /api/status status=200 ms=295.3
+2026-12-10 16:48:39,109 INFO START GET /api/status
+2026-12-10 16:48:39,385 INFO END GET /api/status status=200 ms=276.2
+2026-12-10 16:48:39,386 INFO START GET /api/status
+2026-12-10 16:48:39,652 INFO END GET /api/status status=200 ms=265.2
+2026-12-10 16:49:39,113 INFO START GET /api/status
+2026-12-10 16:49:39,436 INFO END GET /api/status status=200 ms=323.1
+2026-12-10 16:49:39,437 INFO START GET /api/status
+2026-12-10 16:49:39,758 INFO END GET /api/status status=200 ms=320.0
+2026-12-10 16:50:39,115 INFO START GET /api/status
+2026-12-10 16:50:39,444 INFO END GET /api/status status=200 ms=328.8
+2026-12-10 16:50:39,446 INFO START GET /api/status
+2026-12-10 16:50:39,770 INFO END GET /api/status status=200 ms=323.6
+2026-12-10 16:51:39,124 INFO START GET /api/status
+2026-12-10 16:51:39,465 INFO END GET /api/status status=200 ms=340.6
+2026-12-10 16:51:39,467 INFO START GET /api/status
+2026-12-10 16:51:39,770 INFO END GET /api/status status=200 ms=303.0
+2026-12-10 16:52:39,104 INFO START GET /api/status
+2026-12-10 16:52:39,457 INFO END GET /api/status status=200 ms=352.6
+2026-12-10 16:52:39,459 INFO START GET /api/status
+2026-12-10 16:52:39,760 INFO END GET /api/status status=200 ms=301.2
+2026-12-10 16:53:39,103 INFO START GET /api/status
+2026-12-10 16:53:39,549 INFO END GET /api/status status=200 ms=446.2
+2026-12-10 16:53:39,551 INFO START GET /api/status
+2026-12-10 16:53:39,862 INFO END GET /api/status status=200 ms=310.8
+2026-12-10 16:54:31,706 INFO START GET /api/status
+2026-12-10 16:54:32,013 INFO END GET /api/status status=200 ms=306.7
+2026-12-10 16:54:33,391 INFO START GET /
+2026-12-10 16:54:33,396 INFO END GET / status=200 ms=4.9
+2026-12-10 16:54:33,542 INFO START GET /api/history
+2026-12-10 16:54:33,544 INFO END GET /api/history status=200 ms=1.4
+2026-12-10 16:54:33,544 INFO START GET /api/status
+2026-12-10 16:54:33,829 INFO START GET /api/bench/status
+2026-12-10 16:54:33,835 INFO END GET /api/bench/status status=200 ms=5.8
+2026-12-10 16:54:33,861 INFO END GET /api/status status=200 ms=317.3
+2026-12-10 16:54:35,010 INFO START GET /api/status
+2026-12-10 16:54:35,317 INFO END GET /api/status status=200 ms=307.1
+2026-12-10 16:54:36,304 INFO START GET /
+2026-12-10 16:54:36,305 INFO END GET / status=200 ms=1.2
+2026-12-10 16:54:36,420 INFO START GET /api/history
+2026-12-10 16:54:36,421 INFO END GET /api/history status=200 ms=0.5
+2026-12-10 16:54:36,422 INFO START GET /api/status
+2026-12-10 16:54:36,690 INFO START GET /api/bench/status
+2026-12-10 16:54:36,693 INFO END GET /api/bench/status status=200 ms=2.9
+2026-12-10 16:54:36,720 INFO END GET /api/status status=200 ms=298.3
+2026-12-10 16:54:38,987 INFO START GET /
+2026-12-10 16:54:38,988 INFO END GET / status=200 ms=1.0
+2026-12-10 16:54:39,043 INFO START GET /api/history
+2026-12-10 16:54:39,043 INFO END GET /api/history status=200 ms=0.7
+2026-12-10 16:54:39,045 INFO START GET /api/status
+2026-12-10 16:54:39,315 INFO START GET /api/bench/status
+2026-12-10 16:54:39,320 INFO END GET /api/bench/status status=200 ms=5.5
+2026-12-10 16:54:39,347 INFO END GET /api/status status=200 ms=301.8
+2026-12-10 16:54:39,890 INFO START GET /api/bench/status
+2026-12-10 16:54:39,894 INFO END GET /api/bench/status status=200 ms=4.2
+2026-12-10 16:54:47,100 INFO START GET /api/status
+2026-12-10 16:54:47,366 INFO END GET /api/status status=200 ms=265.2
+2026-12-10 16:54:49,044 INFO START GET /api/status
+2026-12-10 16:54:49,369 INFO END GET /api/status status=200 ms=325.2
+2026-12-10 16:54:57,100 INFO START GET /api/status
+2026-12-10 16:54:57,404 INFO END GET /api/status status=200 ms=303.4
+2026-12-10 16:54:59,053 INFO START GET /api/status
+2026-12-10 16:54:59,316 INFO END GET /api/status status=200 ms=262.1
+2026-12-10 16:55:07,103 INFO START GET /api/status
+2026-12-10 16:55:07,371 INFO END GET /api/status status=200 ms=268.4
+2026-12-10 16:55:09,042 INFO START GET /api/status
+2026-12-10 16:55:09,313 INFO END GET /api/status status=200 ms=270.5
+2026-12-10 16:55:17,107 INFO START GET /api/status
+2026-12-10 16:55:17,370 INFO END GET /api/status status=200 ms=262.9
+2026-12-10 16:55:19,046 INFO START GET /api/status
+2026-12-10 16:55:19,309 INFO END GET /api/status status=200 ms=263.1
+2026-12-10 16:55:27,110 INFO START GET /api/status
+2026-12-10 16:55:27,383 INFO END GET /api/status status=200 ms=272.4
+2026-12-10 16:55:29,043 INFO START GET /api/status
+2026-12-10 16:55:29,300 INFO END GET /api/status status=200 ms=257.7
+2026-12-10 16:55:37,097 INFO START GET /api/status
+2026-12-10 16:55:37,357 INFO END GET /api/status status=200 ms=259.9
+2026-12-10 16:55:39,055 INFO START GET /api/status
+2026-12-10 16:55:39,355 INFO END GET /api/status status=200 ms=299.8
+2026-12-10 16:55:39,613 INFO START POST /api/clientlog
+2026-12-10 16:55:39,621 INFO CLIENT stage=ask-start data={"model": "qwen2.5:3b", "question": "как устроен реранкер?"}
+2026-12-10 16:55:39,622 INFO END POST /api/clientlog status=200 ms=9.5
+2026-12-10 16:55:39,623 INFO START POST /api/chat
+2026-12-10 16:55:39,625 INFO CHAT start model=qwen2.5:3b ctx=4096 template=detailed q_len=21
+2026-12-10 16:55:49,042 INFO START GET /api/status
+2026-12-10 16:55:49,340 INFO END GET /api/status status=200 ms=297.9
+2026-12-10 16:55:50,796 INFO CHAT done model=qwen2.5:3b insufficient=True citations=0 latency_ms=10815
+2026-12-10 16:55:50,806 INFO END POST /api/chat status=200 ms=11182.4
+2026-12-10 16:55:50,811 INFO START POST /api/clientlog
+2026-12-10 16:55:50,812 INFO CLIENT stage=ask-result data={"insufficient": true, "citations": 0, "first_token_ms": null}
+2026-12-10 16:55:50,812 INFO END POST /api/clientlog status=200 ms=0.7
+2026-12-10 16:55:59,045 INFO START GET /api/status
+2026-12-10 16:55:59,315 INFO END GET /api/status status=200 ms=270.7
+2026-12-10 16:56:09,042 INFO START GET /api/status
+2026-12-10 16:56:09,360 INFO END GET /api/status status=200 ms=319.1
+2026-12-10 16:56:19,042 INFO START GET /api/status
+2026-12-10 16:56:19,310 INFO END GET /api/status status=200 ms=267.4
+2026-12-10 16:56:29,048 INFO START GET /api/status
+2026-12-10 16:56:29,349 INFO END GET /api/status status=200 ms=300.1
+2026-12-10 16:56:39,042 INFO START GET /api/status
+2026-12-10 16:56:39,321 INFO END GET /api/status status=200 ms=279.4
+2026-12-10 16:56:39,324 INFO START GET /api/status
+2026-12-10 16:56:39,622 INFO END GET /api/status status=200 ms=297.8
+2026-12-10 16:56:49,041 INFO START GET /api/status
+2026-12-10 16:56:49,302 INFO END GET /api/status status=200 ms=259.9
+2026-12-10 16:56:59,049 INFO START GET /api/status
+2026-12-10 16:56:59,331 INFO END GET /api/status status=200 ms=283.1
+2026-12-10 16:57:09,043 INFO START GET /api/status
+2026-12-10 16:57:09,340 INFO END GET /api/status status=200 ms=296.7
+2026-12-10 16:57:19,048 INFO START GET /api/status
+2026-12-10 16:57:19,322 INFO END GET /api/status status=200 ms=274.3
+2026-12-10 16:57:29,042 INFO START GET /api/status
+2026-12-10 16:57:29,310 INFO END GET /api/status status=200 ms=268.3
+2026-12-10 16:57:39,053 INFO START GET /api/status
+2026-12-10 16:57:39,356 INFO END GET /api/status status=200 ms=303.2
+2026-12-10 16:57:39,358 INFO START GET /api/status
+2026-12-10 16:57:39,629 INFO END GET /api/status status=200 ms=270.5
+2026-12-10 16:57:49,057 INFO START GET /api/status
+2026-12-10 16:57:49,324 INFO END GET /api/status status=200 ms=267.2
+2026-12-10 16:57:59,042 INFO START GET /api/status
+2026-12-10 16:57:59,304 INFO END GET /api/status status=200 ms=262.5
+2026-12-10 16:58:09,048 INFO START GET /api/status
+2026-12-10 16:58:09,339 INFO END GET /api/status status=200 ms=290.6
+2026-12-10 16:58:19,049 INFO START GET /api/status
+2026-12-10 16:58:19,334 INFO END GET /api/status status=200 ms=284.6
+2026-12-10 16:58:29,054 INFO START GET /api/status
+2026-12-10 16:58:29,327 INFO END GET /api/status status=200 ms=273.6
+2026-12-10 16:58:39,057 INFO START GET /api/status
+2026-12-10 16:58:39,326 INFO END GET /api/status status=200 ms=267.7
+2026-12-10 16:58:39,327 INFO START GET /api/status
+2026-12-10 16:58:39,603 INFO END GET /api/status status=200 ms=275.2
+2026-12-10 16:58:49,064 INFO START GET /api/status
+2026-12-10 16:58:49,335 INFO END GET /api/status status=200 ms=271.2
+2026-12-10 16:58:59,043 INFO START GET /api/status
+2026-12-10 16:58:59,301 INFO END GET /api/status status=200 ms=258.6
+2026-12-10 16:59:09,054 INFO START GET /api/status
+2026-12-10 16:59:09,333 INFO END GET /api/status status=200 ms=279.7
+2026-12-10 16:59:19,055 INFO START GET /api/status
+2026-12-10 16:59:19,335 INFO END GET /api/status status=200 ms=279.6
+2026-12-10 16:59:29,059 INFO START GET /api/status
+2026-12-10 16:59:29,328 INFO END GET /api/status status=200 ms=268.1
+2026-12-10 16:59:39,059 INFO START GET /api/status
+2026-12-10 16:59:39,344 INFO END GET /api/status status=200 ms=285.0
+2026-12-10 16:59:39,346 INFO START GET /api/status
+2026-12-10 16:59:39,624 INFO END GET /api/status status=200 ms=278.1
+2026-12-10 16:59:49,055 INFO START GET /api/status
+2026-12-10 16:59:49,330 INFO END GET /api/status status=200 ms=275.5
+2026-12-10 16:59:59,050 INFO START GET /api/status
+2026-12-10 16:59:59,326 INFO END GET /api/status status=200 ms=276.0
+2026-12-10 17:00:09,047 INFO START GET /api/status
+2026-12-10 17:00:09,318 INFO END GET /api/status status=200 ms=271.3
+2026-12-10 17:00:19,057 INFO START GET /api/status
+2026-12-10 17:00:19,341 INFO END GET /api/status status=200 ms=284.1
+2026-12-10 17:00:29,042 INFO START GET /api/status
+2026-12-10 17:00:29,308 INFO END GET /api/status status=200 ms=265.7
+2026-12-10 17:00:39,061 INFO START GET /api/status
+2026-12-10 17:00:39,373 INFO END GET /api/status status=200 ms=312.2
+2026-12-10 17:00:39,374 INFO START GET /api/status
+2026-12-10 17:00:39,670 INFO END GET /api/status status=200 ms=295.9
+2026-12-10 17:00:49,044 INFO START GET /api/status
+2026-12-10 17:00:49,319 INFO END GET /api/status status=200 ms=275.4
+2026-12-10 17:00:59,048 INFO START GET /api/status
+2026-12-10 17:00:59,315 INFO END GET /api/status status=200 ms=266.6
+2026-12-10 17:01:09,046 INFO START GET /api/status
+2026-12-10 17:01:09,315 INFO END GET /api/status status=200 ms=269.3
+2026-12-10 17:01:19,042 INFO START GET /api/status
+2026-12-10 17:01:19,309 INFO END GET /api/status status=200 ms=266.7
+2026-12-10 17:01:29,042 INFO START GET /api/status
+2026-12-10 17:01:29,307 INFO END GET /api/status status=200 ms=264.1
+2026-12-10 17:01:39,050 INFO START GET /api/status
+2026-12-10 17:01:39,326 INFO END GET /api/status status=200 ms=275.3
+2026-12-10 17:01:39,327 INFO START GET /api/status
+2026-12-10 17:01:39,594 INFO END GET /api/status status=200 ms=265.8
+2026-12-10 17:01:49,043 INFO START GET /api/status
+2026-12-10 17:01:49,319 INFO END GET /api/status status=200 ms=276.0
+2026-12-10 17:01:59,054 INFO START GET /api/status
+2026-12-10 17:01:59,349 INFO END GET /api/status status=200 ms=294.4
+2026-12-10 17:02:09,042 INFO START GET /api/status
+2026-12-10 17:02:09,308 INFO END GET /api/status status=200 ms=266.0
+2026-12-10 17:02:19,044 INFO START GET /api/status
+2026-12-10 17:02:19,310 INFO END GET /api/status status=200 ms=265.8
+2026-12-10 17:02:29,048 INFO START GET /api/status
+2026-12-10 17:02:29,314 INFO END GET /api/status status=200 ms=265.6
+2026-12-10 17:02:37,004 INFO START POST /api/clientlog
+2026-12-10 17:02:37,005 INFO CLIENT stage=ask-start data={"model": "llama3.1:8b", "question": "как устроен реранкер?"}
+2026-12-10 17:02:37,005 INFO END POST /api/clientlog status=200 ms=1.6
+2026-12-10 17:02:37,007 INFO START POST /api/chat
+2026-12-10 17:02:37,008 INFO CHAT start model=llama3.1:8b ctx=4096 template=detailed q_len=21
+2026-12-10 17:02:39,051 INFO START GET /api/status
+2026-12-10 17:02:39,384 INFO END GET /api/status status=200 ms=333.3
+2026-12-10 17:02:39,386 INFO START GET /api/status
+2026-12-10 17:02:39,686 INFO END GET /api/status status=200 ms=299.9
+2026-12-10 17:02:49,046 INFO START GET /api/status
+2026-12-10 17:02:49,337 INFO END GET /api/status status=200 ms=290.9
+2026-12-10 17:02:59,053 INFO START GET /api/status
+2026-12-10 17:02:59,330 INFO END GET /api/status status=200 ms=276.3
+2026-12-10 17:03:05,869 INFO CHAT done model=llama3.1:8b insufficient=False citations=1 latency_ms=28555
+2026-12-10 17:03:05,889 INFO END POST /api/chat status=200 ms=28881.0
+2026-12-10 17:03:05,894 INFO START POST /api/clientlog
+2026-12-10 17:03:05,894 INFO CLIENT stage=ask-result data={"insufficient": false, "citations": 1, "first_token_ms": null}
+2026-12-10 17:03:05,894 INFO END POST /api/clientlog status=200 ms=0.9
+2026-12-10 17:03:09,060 INFO START GET /api/status
+2026-12-10 17:03:09,339 INFO END GET /api/status status=200 ms=279.4
+2026-12-10 17:03:19,051 INFO START GET /api/status
+2026-12-10 17:03:19,329 INFO END GET /api/status status=200 ms=278.4
+2026-12-10 17:03:29,050 INFO START GET /api/status
+2026-12-10 17:03:29,341 INFO END GET /api/status status=200 ms=290.7
+2026-12-10 17:03:39,050 INFO START GET /api/status
+2026-12-10 17:03:39,319 INFO END GET /api/status status=200 ms=268.9
+2026-12-10 17:03:39,320 INFO START GET /api/status
+2026-12-10 17:03:39,598 INFO END GET /api/status status=200 ms=277.4
+2026-12-10 17:03:49,043 INFO START GET /api/status
+2026-12-10 17:03:49,306 INFO END GET /api/status status=200 ms=263.1
+2026-12-10 17:03:59,052 INFO START GET /api/status
+2026-12-10 17:03:59,337 INFO END GET /api/status status=200 ms=284.9
+2026-12-10 17:04:09,048 INFO START GET /api/status
+2026-12-10 17:04:09,332 INFO END GET /api/status status=200 ms=283.5
+2026-12-10 17:04:19,050 INFO START GET /api/status
+2026-12-10 17:04:19,331 INFO END GET /api/status status=200 ms=281.4
+2026-12-10 17:04:29,045 INFO START GET /api/status
+2026-12-10 17:04:29,316 INFO END GET /api/status status=200 ms=270.6
+2026-12-10 17:04:39,049 INFO START GET /api/status
+2026-12-10 17:04:39,316 INFO END GET /api/status status=200 ms=267.0
+2026-12-10 17:04:39,318 INFO START GET /api/status
+2026-12-10 17:04:39,611 INFO END GET /api/status status=200 ms=293.3
+2026-12-10 17:04:49,047 INFO START GET /api/status
+2026-12-10 17:04:49,332 INFO END GET /api/status status=200 ms=285.0
+2026-12-10 17:04:59,050 INFO START GET /api/status
+2026-12-10 17:04:59,331 INFO END GET /api/status status=200 ms=281.0
+2026-12-10 17:05:09,046 INFO START GET /api/status
+2026-12-10 17:05:09,323 INFO END GET /api/status status=200 ms=277.0
+2026-12-10 17:05:19,050 INFO START GET /api/status
+2026-12-10 17:05:19,365 INFO END GET /api/status status=200 ms=315.1
+2026-12-10 17:05:29,062 INFO START GET /api/status
+2026-12-10 17:05:29,343 INFO END GET /api/status status=200 ms=281.6
+2026-12-10 17:05:39,042 INFO START GET /api/status
+2026-12-10 17:05:39,311 INFO END GET /api/status status=200 ms=268.5
+2026-12-10 17:05:39,312 INFO START GET /api/status
+2026-12-10 17:05:39,576 INFO END GET /api/status status=200 ms=262.9
+2026-12-10 17:05:49,064 INFO START GET /api/status
+2026-12-10 17:05:49,346 INFO END GET /api/status status=200 ms=282.0
+2026-12-10 17:05:59,050 INFO START GET /api/status
+2026-12-10 17:05:59,337 INFO END GET /api/status status=200 ms=287.0
+2026-12-10 17:06:09,057 INFO START GET /api/status
+2026-12-10 17:06:09,329 INFO END GET /api/status status=200 ms=273.2
+2026-12-10 17:06:19,059 INFO START GET /api/status
+2026-12-10 17:06:19,334 INFO END GET /api/status status=200 ms=273.9
+2026-12-10 17:06:29,047 INFO START GET /api/status
+2026-12-10 17:06:29,313 INFO END GET /api/status status=200 ms=266.3
+2026-12-10 17:06:39,050 INFO START GET /api/status
+2026-12-10 17:06:39,317 INFO END GET /api/status status=200 ms=266.6
+2026-12-10 17:06:39,318 INFO START GET /api/status
+2026-12-10 17:06:39,581 INFO END GET /api/status status=200 ms=261.9
+2026-12-10 17:06:49,054 INFO START GET /api/status
+2026-12-10 17:06:49,322 INFO END GET /api/status status=200 ms=268.3
+2026-12-10 17:06:59,042 INFO START GET /api/status
+2026-12-10 17:06:59,344 INFO END GET /api/status status=200 ms=302.1
+2026-12-10 17:07:09,051 INFO START GET /api/status
+2026-12-10 17:07:09,324 INFO END GET /api/status status=200 ms=272.7
+2026-12-10 17:07:19,045 INFO START GET /api/status
+2026-12-10 17:07:19,335 INFO END GET /api/status status=200 ms=289.9
+2026-12-10 17:07:29,051 INFO START GET /api/status
+2026-12-10 17:07:29,341 INFO END GET /api/status status=200 ms=289.1
+2026-12-10 17:07:39,049 INFO START GET /api/status
+2026-12-10 17:07:39,343 INFO END GET /api/status status=200 ms=293.1
+2026-12-10 17:07:39,345 INFO START GET /api/status
+2026-12-10 17:07:39,687 INFO END GET /api/status status=200 ms=341.9
+2026-12-10 17:07:49,047 INFO START GET /api/status
+2026-12-10 17:07:49,326 INFO END GET /api/status status=200 ms=278.4
+2026-12-10 17:07:59,043 INFO START GET /api/status
+2026-12-10 17:07:59,341 INFO END GET /api/status status=200 ms=297.8
+2026-12-10 17:08:09,053 INFO START GET /api/status
+2026-12-10 17:08:09,332 INFO END GET /api/status status=200 ms=278.4
+2026-12-10 17:08:19,052 INFO START GET /api/status
+2026-12-10 17:08:19,346 INFO END GET /api/status status=200 ms=293.6
+2026-12-10 17:08:29,042 INFO START GET /api/status
+2026-12-10 17:08:29,313 INFO END GET /api/status status=200 ms=270.7
+2026-12-10 17:08:39,050 INFO START GET /api/status
+2026-12-10 17:08:39,324 INFO END GET /api/status status=200 ms=274.1
+2026-12-10 17:08:39,325 INFO START GET /api/status
+2026-12-10 17:08:39,627 INFO END GET /api/status status=200 ms=301.9
+2026-12-10 17:08:49,044 INFO START GET /api/status
+2026-12-10 17:08:49,313 INFO END GET /api/status status=200 ms=269.4
+2026-12-10 17:08:59,042 INFO START GET /api/status
+2026-12-10 17:08:59,311 INFO END GET /api/status status=200 ms=269.1
+2026-12-10 17:09:09,058 INFO START GET /api/status
+2026-12-10 17:09:09,324 INFO END GET /api/status status=200 ms=265.7
+2026-12-10 17:09:19,058 INFO START GET /api/status
+2026-12-10 17:09:19,371 INFO END GET /api/status status=200 ms=313.4
+2026-12-10 17:09:29,042 INFO START GET /api/status
+2026-12-10 17:09:29,299 INFO END GET /api/status status=200 ms=257.7
+2026-12-10 17:09:39,045 INFO START GET /api/status
+2026-12-10 17:09:39,339 INFO END GET /api/status status=200 ms=294.6
+2026-12-10 17:09:39,342 INFO START GET /api/status
+2026-12-10 17:09:39,630 INFO END GET /api/status status=200 ms=287.6
+2026-12-10 17:09:49,043 INFO START GET /api/status
+2026-12-10 17:09:49,317 INFO END GET /api/status status=200 ms=274.6
+2026-12-10 17:09:59,043 INFO START GET /api/status
+2026-12-10 17:09:59,324 INFO END GET /api/status status=200 ms=281.2
+2026-12-10 17:10:09,050 INFO START GET /api/status
+2026-12-10 17:10:09,314 INFO END GET /api/status status=200 ms=264.2
+2026-12-10 17:10:19,042 INFO START GET /api/status
+2026-12-10 17:10:19,302 INFO END GET /api/status status=200 ms=260.4
+2026-12-10 17:10:29,056 INFO START GET /api/status
+2026-12-10 17:10:29,324 INFO END GET /api/status status=200 ms=267.7
+2026-12-10 17:10:39,041 INFO START GET /api/status
+2026-12-10 17:10:39,311 INFO END GET /api/status status=200 ms=269.6
+2026-12-10 17:10:39,313 INFO START GET /api/status
+2026-12-10 17:10:39,578 INFO END GET /api/status status=200 ms=264.3
+2026-12-10 17:10:49,057 INFO START GET /api/status
+2026-12-10 17:10:49,327 INFO END GET /api/status status=200 ms=269.7
+2026-12-10 17:10:59,048 INFO START GET /api/status
+2026-12-10 17:10:59,331 INFO END GET /api/status status=200 ms=282.7
+2026-12-10 17:11:09,057 INFO START GET /api/status
+2026-12-10 17:11:09,371 INFO END GET /api/status status=200 ms=313.8
+2026-12-10 17:11:19,048 INFO START GET /api/status
+2026-12-10 17:11:19,343 INFO END GET /api/status status=200 ms=294.4
+2026-12-10 17:11:29,051 INFO START GET /api/status
+2026-12-10 17:11:29,403 INFO END GET /api/status status=200 ms=351.2
+2026-12-10 17:11:39,042 INFO START GET /api/status
+2026-12-10 17:11:39,311 INFO END GET /api/status status=200 ms=268.8
+2026-12-10 17:11:39,312 INFO START GET /api/status
+2026-12-10 17:11:39,577 INFO END GET /api/status status=200 ms=264.7
+2026-12-10 17:11:49,043 INFO START GET /api/status
+2026-12-10 17:11:49,305 INFO END GET /api/status status=200 ms=261.2
+2026-12-10 17:11:59,042 INFO START GET /api/status
+2026-12-10 17:11:59,318 INFO END GET /api/status status=200 ms=275.1
+2026-12-10 17:12:07,338 INFO START GET /api/bench/status
+2026-12-10 17:12:07,342 INFO END GET /api/bench/status status=200 ms=4.2
+2026-12-10 17:12:09,055 INFO START GET /api/status
+2026-12-10 17:12:09,340 INFO END GET /api/status status=200 ms=285.2
+2026-12-10 17:12:19,049 INFO START GET /api/status
+2026-12-10 17:12:19,325 INFO END GET /api/status status=200 ms=275.4
+2026-12-10 17:12:29,060 INFO START GET /api/status
+2026-12-10 17:12:29,343 INFO END GET /api/status status=200 ms=282.5
+2026-12-10 17:12:39,048 INFO START GET /api/status
+2026-12-10 17:12:39,358 INFO END GET /api/status status=200 ms=309.4
+2026-12-10 17:12:39,361 INFO START GET /api/status
+2026-12-10 17:12:39,654 INFO END GET /api/status status=200 ms=293.8
+2026-12-10 17:12:49,047 INFO START GET /api/status
+2026-12-10 17:12:49,315 INFO END GET /api/status status=200 ms=268.4
+2026-12-10 17:12:59,043 INFO START GET /api/status
+2026-12-10 17:12:59,359 INFO END GET /api/status status=200 ms=314.8
+2026-12-10 17:13:09,046 INFO START GET /api/status
+2026-12-10 17:13:09,332 INFO END GET /api/status status=200 ms=286.2
+2026-12-10 17:13:19,048 INFO START GET /api/status
+2026-12-10 17:13:19,317 INFO END GET /api/status status=200 ms=269.2
+2026-12-10 17:13:29,042 INFO START GET /api/status
+2026-12-10 17:13:29,316 INFO END GET /api/status status=200 ms=273.5
+2026-12-10 17:13:39,049 INFO START GET /api/status
+2026-12-10 17:13:39,326 INFO END GET /api/status status=200 ms=276.8
+2026-12-10 17:13:39,327 INFO START GET /api/status
+2026-12-10 17:13:39,629 INFO END GET /api/status status=200 ms=301.4
+2026-12-10 17:13:49,043 INFO START GET /api/status
+2026-12-10 17:13:49,345 INFO END GET /api/status status=200 ms=301.5
+2026-12-10 17:13:59,046 INFO START GET /api/status
+2026-12-10 17:13:59,324 INFO END GET /api/status status=200 ms=278.2
+2026-12-10 17:14:09,045 INFO START GET /api/status
+2026-12-10 17:14:09,328 INFO END GET /api/status status=200 ms=283.0
+2026-12-10 17:14:19,048 INFO START GET /api/status
+2026-12-10 17:14:19,320 INFO END GET /api/status status=200 ms=271.8
+2026-12-10 17:14:29,055 INFO START GET /api/status
+2026-12-10 17:14:29,380 INFO END GET /api/status status=200 ms=324.9
+2026-12-10 17:14:30,241 INFO START GET /api/bench/status
+2026-12-10 17:14:30,244 INFO END GET /api/bench/status status=200 ms=3.1
+2026-12-10 17:15:06,419 INFO START GET /api/status
+2026-12-10 17:15:06,746 INFO END GET /api/status status=200 ms=326.3
+2026-12-10 17:15:09,047 INFO START GET /api/status
+2026-12-10 17:15:09,324 INFO END GET /api/status status=200 ms=276.9
+2026-12-10 17:15:13,295 INFO START POST /api/bench/start
+2026-12-10 17:15:13,586 INFO END POST /api/bench/start status=200 ms=291.3
+2026-12-10 17:15:19,051 INFO START GET /api/status
+2026-12-10 17:15:19,355 INFO END GET /api/status status=200 ms=302.9
+2026-12-10 17:15:29,054 INFO START GET /api/status
+2026-12-10 17:15:29,338 INFO END GET /api/status status=200 ms=284.1
+2026-12-10 17:15:39,052 INFO START GET /api/status
+2026-12-10 17:15:39,339 INFO END GET /api/status status=200 ms=286.6
+2026-12-10 17:15:39,341 INFO START GET /api/status
+2026-12-10 17:15:39,621 INFO END GET /api/status status=200 ms=280.6
+2026-12-10 17:15:49,043 INFO START GET /api/status
+2026-12-10 17:15:49,412 INFO END GET /api/status status=200 ms=368.3
+2026-12-10 17:15:59,053 INFO START GET /api/status
+2026-12-10 17:15:59,336 INFO END GET /api/status status=200 ms=282.2
+2026-12-10 17:16:09,051 INFO START GET /api/status
+2026-12-10 17:16:09,391 INFO END GET /api/status status=200 ms=338.6
+2026-12-10 17:16:13,612 INFO START GET /api/bench/status
+2026-12-10 17:16:13,629 INFO END GET /api/bench/status status=200 ms=16.3
+2026-12-10 17:16:19,042 INFO START GET /api/status
+2026-12-10 17:16:19,408 INFO END GET /api/status status=200 ms=365.8
+2026-12-10 17:16:29,052 INFO START GET /api/status
+2026-12-10 17:16:29,335 INFO END GET /api/status status=200 ms=282.7
+2026-12-10 17:16:39,058 INFO START GET /api/status
+2026-12-10 17:16:39,351 INFO END GET /api/status status=200 ms=293.6
+2026-12-10 17:16:39,353 INFO START GET /api/status
+2026-12-10 17:16:39,635 INFO END GET /api/status status=200 ms=282.1
+2026-12-10 17:16:49,050 INFO START GET /api/status
+2026-12-10 17:16:49,337 INFO END GET /api/status status=200 ms=287.2
+2026-12-10 17:16:59,055 INFO START GET /api/status
+2026-12-10 17:16:59,340 INFO END GET /api/status status=200 ms=284.1
+2026-12-10 17:17:09,056 INFO START GET /api/status
+2026-12-10 17:17:09,369 INFO END GET /api/status status=200 ms=312.5
+2026-12-10 17:17:19,046 INFO START GET /api/status
+2026-12-10 17:17:19,324 INFO END GET /api/status status=200 ms=277.6
+2026-12-10 17:17:29,050 INFO START GET /api/status
+2026-12-10 17:17:29,344 INFO END GET /api/status status=200 ms=292.8
+2026-12-10 17:17:39,045 INFO START GET /api/status
+2026-12-10 17:17:39,344 INFO END GET /api/status status=200 ms=298.8
+2026-12-10 17:17:39,346 INFO START GET /api/status
+2026-12-10 17:17:39,709 INFO END GET /api/status status=200 ms=363.8
+2026-12-10 17:17:49,065 INFO START GET /api/status
+2026-12-10 17:17:49,363 INFO END GET /api/status status=200 ms=298.0
+2026-12-10 17:17:59,053 INFO START GET /api/status
+2026-12-10 17:17:59,341 INFO END GET /api/status status=200 ms=287.8
+2026-12-10 17:18:09,053 INFO START GET /api/status
+2026-12-10 17:18:09,381 INFO END GET /api/status status=200 ms=328.4
+2026-12-10 17:18:19,052 INFO START GET /api/status
+2026-12-10 17:18:19,445 INFO END GET /api/status status=200 ms=393.0
+2026-12-10 17:18:25,491 INFO START GET /api/bench/status
+2026-12-10 17:18:25,493 INFO END GET /api/bench/status status=200 ms=2.2
+2026-12-10 17:18:29,053 INFO START GET /api/status
+2026-12-10 17:18:29,334 INFO END GET /api/status status=200 ms=280.7
+2026-12-10 17:18:39,046 INFO START GET /api/status
+2026-12-10 17:18:39,352 INFO END GET /api/status status=200 ms=305.3
+2026-12-10 17:18:39,354 INFO START GET /api/status
+2026-12-10 17:18:39,736 INFO END GET /api/status status=200 ms=382.6
+2026-12-10 17:18:49,049 INFO START GET /api/status
+2026-12-10 17:18:49,332 INFO END GET /api/status status=200 ms=282.9
+2026-12-10 17:18:59,055 INFO START GET /api/status
+2026-12-10 17:18:59,375 INFO END GET /api/status status=200 ms=320.3
+2026-12-10 17:19:09,043 INFO START GET /api/status
+2026-12-10 17:19:09,330 INFO END GET /api/status status=200 ms=286.8
+2026-12-10 17:19:19,050 INFO START GET /api/status
+2026-12-10 17:19:19,342 INFO END GET /api/status status=200 ms=291.6
+2026-12-10 17:19:29,043 INFO START GET /api/status
+2026-12-10 17:19:29,339 INFO END GET /api/status status=200 ms=295.3
+2026-12-10 17:19:39,050 INFO START GET /api/status
+2026-12-10 17:19:39,501 INFO END GET /api/status status=200 ms=450.2
+2026-12-10 17:19:39,503 INFO START GET /api/status
+2026-12-10 17:19:39,944 INFO END GET /api/status status=200 ms=441.5
+2026-12-10 17:19:49,049 INFO START GET /api/status
+2026-12-10 17:19:49,437 INFO END GET /api/status status=200 ms=387.9
+2026-12-10 17:19:59,051 INFO START GET /api/status
+2026-12-10 17:19:59,370 INFO END GET /api/status status=200 ms=318.3
+2026-12-10 17:20:09,050 INFO START GET /api/status
+2026-12-10 17:20:09,439 INFO END GET /api/status status=200 ms=389.2
+2026-12-10 17:20:19,048 INFO START GET /api/status
+2026-12-10 17:20:19,464 INFO END GET /api/status status=200 ms=415.6
+2026-12-10 17:20:29,063 INFO START GET /api/status
+2026-12-10 17:20:29,382 INFO END GET /api/status status=200 ms=320.6
+2026-12-10 17:20:39,050 INFO START GET /api/status
+2026-12-10 17:20:39,446 INFO END GET /api/status status=200 ms=395.1
+2026-12-10 17:20:39,449 INFO START GET /api/status
+2026-12-10 17:20:39,851 INFO END GET /api/status status=200 ms=402.2
+2026-12-10 17:20:49,053 INFO START GET /api/status
+2026-12-10 17:20:49,368 INFO END GET /api/status status=200 ms=314.9
+2026-12-10 17:20:59,058 INFO START GET /api/status
+2026-12-10 17:20:59,348 INFO END GET /api/status status=200 ms=290.4
+2026-12-10 17:21:01,900 INFO START GET /api/bench/status
+2026-12-10 17:21:01,908 INFO END GET /api/bench/status status=200 ms=7.3
+2026-12-10 17:21:09,053 INFO START GET /api/status
+2026-12-10 17:21:09,540 INFO END GET /api/status status=200 ms=486.4
+2026-12-10 17:21:19,098 INFO START GET /api/status
+2026-12-10 17:21:19,776 INFO END GET /api/status status=200 ms=679.3
+2026-12-10 17:21:29,095 INFO START GET /api/status
+2026-12-10 17:21:29,421 INFO END GET /api/status status=200 ms=325.5
+2026-12-10 17:21:39,116 INFO START GET /api/status
+2026-12-10 17:21:39,690 INFO END GET /api/status status=200 ms=574.4
+2026-12-10 17:21:39,692 INFO START GET /api/status
+2026-12-10 17:21:40,066 INFO END GET /api/status status=200 ms=374.4
+2026-12-10 17:21:49,098 INFO START GET /api/status
+2026-12-10 17:21:49,396 INFO END GET /api/status status=200 ms=296.2
+2026-12-10 17:21:59,103 INFO START GET /api/status
+2026-12-10 17:21:59,403 INFO END GET /api/status status=200 ms=299.3
+2026-12-10 17:22:09,094 INFO START GET /api/status
+2026-12-10 17:22:09,528 INFO END GET /api/status status=200 ms=434.3
+2026-12-10 17:22:39,102 INFO START GET /api/status
+2026-12-10 17:22:39,436 INFO END GET /api/status status=200 ms=333.8
+2026-12-10 17:22:39,438 INFO START GET /api/status
+2026-12-10 17:22:39,752 INFO END GET /api/status status=200 ms=313.9
+2026-12-10 17:23:39,101 INFO START GET /api/status
+2026-12-10 17:23:39,382 INFO START GET /api/bench/status
+2026-12-10 17:23:39,385 INFO END GET /api/bench/status status=200 ms=4.1
+2026-12-10 17:23:39,418 INFO END GET /api/status status=200 ms=317.0
+2026-12-10 17:23:39,420 INFO START GET /api/status
+2026-12-10 17:23:39,819 INFO END GET /api/status status=200 ms=398.9
+2026-12-10 17:24:11,424 INFO START GET /api/bench/status
+2026-12-10 17:24:11,442 INFO END GET /api/bench/status status=200 ms=17.5
+2026-12-10 17:24:39,101 INFO START GET /api/status
+2026-12-10 17:24:39,441 INFO END GET /api/status status=200 ms=339.4
+2026-12-10 17:24:39,443 INFO START GET /api/status
+2026-12-10 17:24:39,812 INFO END GET /api/status status=200 ms=368.5
+2026-12-10 17:24:47,051 INFO START GET /
+2026-12-10 17:24:47,073 INFO END GET / status=200 ms=21.6
+2026-12-10 17:24:47,111 INFO START GET /api/bench/status
+2026-12-10 17:24:47,131 INFO END GET /api/bench/status status=200 ms=19.2
+2026-12-10 17:24:47,133 INFO START GET /api/status
+2026-12-10 17:24:47,759 INFO START GET /api/history
+2026-12-10 17:24:47,768 INFO START GET /favicon.ico
+2026-12-10 17:24:47,768 INFO END GET /api/history status=200 ms=9.9
+2026-12-10 17:24:47,769 INFO START GET /api/bench/status
+2026-12-10 17:24:47,781 INFO END GET /favicon.ico status=404 ms=13.7
+2026-12-10 17:24:47,782 INFO END GET /api/bench/status status=200 ms=12.7
+2026-12-10 17:24:47,815 INFO END GET /api/status status=200 ms=682.8
+2026-12-10 17:25:39,107 INFO START GET /api/status
+2026-12-10 17:25:39,414 INFO END GET /api/status status=200 ms=306.8
+2026-12-10 17:25:39,415 INFO START GET /api/status
+2026-12-10 17:25:39,705 INFO END GET /api/status status=200 ms=288.9
+2026-12-10 17:26:39,095 INFO START GET /api/status
+2026-12-10 17:26:39,362 INFO END GET /api/status status=200 ms=266.9
+2026-12-10 17:26:39,364 INFO START GET /api/status
+2026-12-10 17:26:39,633 INFO END GET /api/status status=200 ms=268.9
+2026-12-10 17:27:39,112 INFO START GET /api/status
+2026-12-10 17:27:39,388 INFO END GET /api/status status=200 ms=275.7
+2026-12-10 17:27:39,389 INFO START GET /api/status
+2026-12-10 17:27:39,653 INFO END GET /api/status status=200 ms=264.2
+2026-12-10 17:28:39,104 INFO START GET /api/status
+2026-12-10 17:28:39,391 INFO END GET /api/status status=200 ms=285.9
+2026-12-10 17:28:39,393 INFO START GET /api/status
+2026-12-10 17:28:39,677 INFO END GET /api/status status=200 ms=284.9
+2026-12-10 17:29:39,099 INFO START GET /api/status
+2026-12-10 17:29:39,384 INFO END GET /api/status status=200 ms=284.8
+2026-12-10 17:29:39,385 INFO START GET /api/status
+2026-12-10 17:29:39,685 INFO END GET /api/status status=200 ms=299.0
+2026-12-10 17:30:39,109 INFO START GET /api/status
+2026-12-10 17:30:39,374 INFO END GET /api/status status=200 ms=264.8
+2026-12-10 17:30:39,375 INFO START GET /api/status
+2026-12-10 17:30:39,641 INFO END GET /api/status status=200 ms=265.7
+2026-12-10 17:31:39,104 INFO START GET /api/status
+2026-12-10 17:31:39,408 INFO END GET /api/status status=200 ms=304.2
+2026-12-10 17:31:39,410 INFO START GET /api/status
+2026-12-10 17:31:39,678 INFO END GET /api/status status=200 ms=268.0
+2026-12-10 17:32:39,128 INFO START GET /api/status
+2026-12-10 17:32:39,475 INFO END GET /api/status status=200 ms=347.4
+2026-12-10 17:32:39,477 INFO START GET /api/status
+2026-12-10 17:32:39,761 INFO END GET /api/status status=200 ms=283.6
+2026-12-10 17:33:14,924 INFO START GET /api/status
+2026-12-10 17:33:15,204 INFO END GET /api/status status=200 ms=279.3
+2026-12-10 17:33:15,278 INFO START GET /api/bench/status
+2026-12-10 17:33:15,290 INFO END GET /api/bench/status status=200 ms=11.6
+2026-12-10 17:33:35,973 INFO START GET /api/status
+2026-12-10 17:33:36,242 INFO END GET /api/status status=200 ms=270.0
+2026-12-10 17:33:37,318 INFO START GET /
+2026-12-10 17:33:37,319 INFO END GET / status=200 ms=1.2
+2026-12-10 17:33:37,433 INFO START GET /api/history
+2026-12-10 17:33:37,435 INFO END GET /api/history status=200 ms=1.8
+2026-12-10 17:33:37,436 INFO START GET /api/status
+2026-12-10 17:33:37,718 INFO START GET /api/bench/status
+2026-12-10 17:33:37,728 INFO END GET /api/bench/status status=200 ms=10.7
+2026-12-10 17:33:37,799 INFO END GET /api/status status=200 ms=362.6
+2026-12-10 17:33:39,099 INFO START GET /api/status
+2026-12-10 17:33:39,362 INFO END GET /api/status status=200 ms=262.9
+2026-12-10 17:33:40,063 INFO START GET /api/bench/status
+2026-12-10 17:33:40,081 INFO END GET /api/bench/status status=200 ms=18.3
+2026-12-10 17:33:47,450 INFO START GET /api/status
+2026-12-10 17:33:47,713 INFO END GET /api/status status=200 ms=262.4
+2026-12-10 17:33:57,435 INFO START GET /api/status
+2026-12-10 17:33:57,735 INFO END GET /api/status status=200 ms=300.2
+2026-12-10 17:34:07,460 INFO START GET /api/status
+2026-12-10 17:34:07,726 INFO END GET /api/status status=200 ms=265.9
+2026-12-10 17:34:17,442 INFO START GET /api/status
+2026-12-10 17:34:17,766 INFO END GET /api/status status=200 ms=323.6
+2026-12-10 17:34:27,432 INFO START GET /api/status
+2026-12-10 17:34:27,710 INFO END GET /api/status status=200 ms=277.3
+2026-12-10 17:34:37,444 INFO START GET /api/status
+2026-12-10 17:34:37,723 INFO END GET /api/status status=200 ms=279.4
+2026-12-10 17:34:39,100 INFO START GET /api/status
+2026-12-10 17:34:39,382 INFO END GET /api/status status=200 ms=281.7
+2026-12-10 17:34:48,093 INFO START GET /api/status
+2026-12-10 17:34:48,400 INFO END GET /api/status status=200 ms=307.4
+2026-12-10 17:34:58,109 INFO START GET /api/status
+2026-12-10 17:34:58,387 INFO END GET /api/status status=200 ms=277.8
+2026-12-10 17:35:08,095 INFO START GET /api/status
+2026-12-10 17:35:08,369 INFO END GET /api/status status=200 ms=275.0
+2026-12-10 17:35:18,092 INFO START GET /api/status
+2026-12-10 17:35:18,370 INFO END GET /api/status status=200 ms=277.9
+2026-12-10 17:35:28,097 INFO START GET /api/status
+2026-12-10 17:35:28,361 INFO END GET /api/status status=200 ms=264.4
+2026-12-10 17:35:38,099 INFO START GET /api/status
+2026-12-10 17:35:38,371 INFO END GET /api/status status=200 ms=270.9
+2026-12-10 17:35:39,106 INFO START GET /api/status
+2026-12-10 17:35:39,379 INFO END GET /api/status status=200 ms=272.6
+2026-12-10 17:36:39,103 INFO START GET /api/status
+2026-12-10 17:36:39,371 INFO END GET /api/status status=200 ms=267.8
+2026-12-10 17:36:39,372 INFO START GET /api/status
+2026-12-10 17:36:39,638 INFO END GET /api/status status=200 ms=265.4
+2026-12-10 17:37:39,095 INFO START GET /api/status
+2026-12-10 17:37:39,362 INFO END GET /api/status status=200 ms=267.4
+2026-12-10 17:37:39,364 INFO START GET /api/status
+2026-12-10 17:37:39,631 INFO END GET /api/status status=200 ms=267.2
+2026-12-10 17:37:44,695 INFO START GET /api/bench/status
+2026-12-10 17:37:44,710 INFO END GET /api/bench/status status=200 ms=15.5
+2026-12-10 17:37:46,434 INFO START GET /api/status
+2026-12-10 17:37:46,715 INFO END GET /api/status status=200 ms=280.1
+2026-12-10 17:37:56,432 INFO START GET /api/status
+2026-12-10 17:37:56,693 INFO END GET /api/status status=200 ms=261.3
+2026-12-10 17:38:06,423 INFO START GET /api/status
+2026-12-10 17:38:06,687 INFO END GET /api/status status=200 ms=263.1
+2026-12-10 17:38:16,421 INFO START GET /api/status
+2026-12-10 17:38:16,686 INFO END GET /api/status status=200 ms=264.4
+2026-12-10 17:38:26,420 INFO START GET /api/status
+2026-12-10 17:38:26,697 INFO END GET /api/status status=200 ms=276.0
+2026-12-10 17:38:36,431 INFO START GET /api/status
+2026-12-10 17:38:36,710 INFO END GET /api/status status=200 ms=280.0
+2026-12-10 17:38:39,101 INFO START GET /api/status
+2026-12-10 17:38:39,393 INFO END GET /api/status status=200 ms=291.7
+2026-12-10 17:38:46,424 INFO START GET /api/status
+2026-12-10 17:38:46,701 INFO END GET /api/status status=200 ms=277.6
+2026-12-10 17:38:56,422 INFO START GET /api/status
+2026-12-10 17:38:56,684 INFO END GET /api/status status=200 ms=260.7
+2026-12-10 17:39:06,431 INFO START GET /api/status
+2026-12-10 17:39:06,708 INFO END GET /api/status status=200 ms=277.0
+2026-12-10 17:39:16,423 INFO START GET /api/status
+2026-12-10 17:39:16,688 INFO END GET /api/status status=200 ms=264.7
+2026-12-10 17:39:26,439 INFO START GET /api/status
+2026-12-10 17:39:26,722 INFO END GET /api/status status=200 ms=283.3
+2026-12-10 17:39:36,431 INFO START GET /api/status
+2026-12-10 17:39:36,704 INFO END GET /api/status status=200 ms=272.8
+2026-12-10 17:39:39,109 INFO START GET /api/status
+2026-12-10 17:39:39,381 INFO END GET /api/status status=200 ms=272.6
+2026-12-10 17:39:46,434 INFO START GET /api/status
+2026-12-10 17:39:46,690 INFO END GET /api/status status=200 ms=256.1
+2026-12-10 17:39:57,106 INFO START GET /api/status
+2026-12-10 17:39:57,374 INFO END GET /api/status status=200 ms=267.8
+2026-12-10 17:40:07,098 INFO START GET /api/status
+2026-12-10 17:40:07,366 INFO END GET /api/status status=200 ms=268.2
+2026-12-10 17:40:17,102 INFO START GET /api/status
+2026-12-10 17:40:17,399 INFO END GET /api/status status=200 ms=297.0
+2026-12-10 17:40:27,096 INFO START GET /api/status
+2026-12-10 17:40:27,366 INFO END GET /api/status status=200 ms=270.9
+2026-12-10 17:40:37,097 INFO START GET /api/status
+2026-12-10 17:40:37,372 INFO END GET /api/status status=200 ms=275.3
+2026-12-10 17:40:39,104 INFO START GET /api/status
+2026-12-10 17:40:39,382 INFO END GET /api/status status=200 ms=277.3
+2026-12-10 17:40:47,102 INFO START GET /api/status
+2026-12-10 17:40:47,372 INFO END GET /api/status status=200 ms=270.7
+2026-12-10 17:40:47,819 INFO START GET /api/status
+2026-12-10 17:40:48,080 INFO END GET /api/status status=200 ms=261.7
+2026-12-10 17:40:57,439 INFO START GET /api/status
+2026-12-10 17:40:57,727 INFO END GET /api/status status=200 ms=287.4
+2026-12-10 17:40:58,935 INFO START GET /api/bench/status
+2026-12-10 17:40:58,945 INFO END GET /api/bench/status status=200 ms=10.4
+2026-12-10 17:41:00,014 INFO START GET /api/bench/status
+2026-12-10 17:41:00,025 INFO END GET /api/bench/status status=200 ms=10.5
+2026-12-10 17:41:07,433 INFO START GET /api/status
+2026-12-10 17:41:07,694 INFO END GET /api/status status=200 ms=261.5
+2026-12-10 17:41:13,905 INFO START POST /api/clear
+2026-12-10 17:41:13,908 INFO END POST /api/clear status=200 ms=3.0
+2026-12-10 17:41:13,915 INFO START GET /api/status
+2026-12-10 17:41:14,189 INFO END GET /api/status status=200 ms=273.9
+2026-12-10 17:41:15,685 INFO START GET /api/bench/status
+2026-12-10 17:41:15,685 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:41:17,433 INFO START GET /api/status
+2026-12-10 17:41:17,858 INFO END GET /api/status status=200 ms=425.1
+2026-12-10 17:41:26,811 INFO START GET /api/bench/status
+2026-12-10 17:41:26,812 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:27,438 INFO START GET /api/status
+2026-12-10 17:41:27,724 INFO END GET /api/status status=200 ms=285.4
+2026-12-10 17:41:28,876 INFO START POST /api/bench/start
+2026-12-10 17:41:29,159 INFO END POST /api/bench/start status=200 ms=284.2
+2026-12-10 17:41:29,171 INFO START GET /api/bench/status
+2026-12-10 17:41:29,172 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:41:30,671 INFO START GET /api/bench/status
+2026-12-10 17:41:30,671 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:41:32,170 INFO START GET /api/bench/status
+2026-12-10 17:41:32,171 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:33,668 INFO START GET /api/bench/status
+2026-12-10 17:41:33,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:41:35,169 INFO START GET /api/bench/status
+2026-12-10 17:41:35,170 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:36,669 INFO START GET /api/bench/status
+2026-12-10 17:41:36,669 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:37,434 INFO START GET /api/status
+2026-12-10 17:41:37,726 INFO END GET /api/status status=200 ms=292.0
+2026-12-10 17:41:38,168 INFO START GET /api/bench/status
+2026-12-10 17:41:38,169 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:41:39,107 INFO START GET /api/status
+2026-12-10 17:41:39,503 INFO END GET /api/status status=200 ms=395.4
+2026-12-10 17:41:39,666 INFO START GET /api/bench/status
+2026-12-10 17:41:39,667 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:41,167 INFO START GET /api/bench/status
+2026-12-10 17:41:41,167 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:42,665 INFO START GET /api/bench/status
+2026-12-10 17:41:42,666 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:41:44,178 INFO START GET /api/bench/status
+2026-12-10 17:41:44,178 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:45,680 INFO START GET /api/bench/status
+2026-12-10 17:41:45,680 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:41:47,167 INFO START GET /api/bench/status
+2026-12-10 17:41:47,168 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:41:47,433 INFO START GET /api/status
+2026-12-10 17:41:47,745 INFO END GET /api/status status=200 ms=311.3
+2026-12-10 17:41:48,682 INFO START GET /api/bench/status
+2026-12-10 17:41:48,683 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:41:50,176 INFO START GET /api/bench/status
+2026-12-10 17:41:50,177 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:41:51,667 INFO START GET /api/bench/status
+2026-12-10 17:41:51,668 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:41:53,174 INFO START GET /api/bench/status
+2026-12-10 17:41:53,174 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:41:54,677 INFO START GET /api/bench/status
+2026-12-10 17:41:54,678 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:41:56,169 INFO START GET /api/bench/status
+2026-12-10 17:41:56,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:41:57,433 INFO START GET /api/status
+2026-12-10 17:41:57,701 INFO START GET /api/bench/status
+2026-12-10 17:41:57,702 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:41:57,731 INFO END GET /api/status status=200 ms=296.2
+2026-12-10 17:41:59,176 INFO START GET /api/bench/status
+2026-12-10 17:41:59,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:00,675 INFO START GET /api/bench/status
+2026-12-10 17:42:00,676 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:02,171 INFO START GET /api/bench/status
+2026-12-10 17:42:02,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:03,673 INFO START GET /api/bench/status
+2026-12-10 17:42:03,674 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:05,168 INFO START GET /api/bench/status
+2026-12-10 17:42:05,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:06,671 INFO START GET /api/bench/status
+2026-12-10 17:42:06,672 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:07,436 INFO START GET /api/status
+2026-12-10 17:42:07,747 INFO END GET /api/status status=200 ms=310.5
+2026-12-10 17:42:08,169 INFO START GET /api/bench/status
+2026-12-10 17:42:08,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:09,671 INFO START GET /api/bench/status
+2026-12-10 17:42:09,671 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:11,170 INFO START GET /api/bench/status
+2026-12-10 17:42:11,170 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:12,668 INFO START GET /api/bench/status
+2026-12-10 17:42:12,669 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:14,167 INFO START GET /api/bench/status
+2026-12-10 17:42:14,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:15,667 INFO START GET /api/bench/status
+2026-12-10 17:42:15,667 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:17,175 INFO START GET /api/bench/status
+2026-12-10 17:42:17,177 INFO END GET /api/bench/status status=200 ms=1.9
+2026-12-10 17:42:17,434 INFO START GET /api/status
+2026-12-10 17:42:17,741 INFO END GET /api/status status=200 ms=307.3
+2026-12-10 17:42:18,667 INFO START GET /api/bench/status
+2026-12-10 17:42:18,668 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:20,166 INFO START GET /api/bench/status
+2026-12-10 17:42:20,166 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:21,674 INFO START GET /api/bench/status
+2026-12-10 17:42:21,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:23,183 INFO START GET /api/bench/status
+2026-12-10 17:42:23,185 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:42:24,668 INFO START GET /api/bench/status
+2026-12-10 17:42:24,668 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:26,168 INFO START GET /api/bench/status
+2026-12-10 17:42:26,169 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:27,437 INFO START GET /api/status
+2026-12-10 17:42:27,747 INFO START GET /api/bench/status
+2026-12-10 17:42:27,750 INFO END GET /api/bench/status status=200 ms=2.9
+2026-12-10 17:42:27,777 INFO END GET /api/status status=200 ms=339.3
+2026-12-10 17:42:29,180 INFO START GET /api/bench/status
+2026-12-10 17:42:29,180 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:42:30,671 INFO START GET /api/bench/status
+2026-12-10 17:42:30,672 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:42:32,176 INFO START GET /api/bench/status
+2026-12-10 17:42:32,177 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:42:33,676 INFO START GET /api/bench/status
+2026-12-10 17:42:33,676 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:42:35,176 INFO START GET /api/bench/status
+2026-12-10 17:42:35,177 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:36,671 INFO START GET /api/bench/status
+2026-12-10 17:42:36,672 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:42:37,434 INFO START GET /api/status
+2026-12-10 17:42:37,749 INFO END GET /api/status status=200 ms=313.7
+2026-12-10 17:42:38,172 INFO START GET /api/bench/status
+2026-12-10 17:42:38,173 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:39,116 INFO START GET /api/status
+2026-12-10 17:42:39,572 INFO END GET /api/status status=200 ms=455.1
+2026-12-10 17:42:39,672 INFO START GET /api/bench/status
+2026-12-10 17:42:39,672 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:42:41,173 INFO START GET /api/bench/status
+2026-12-10 17:42:41,174 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:42,672 INFO START GET /api/bench/status
+2026-12-10 17:42:42,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:44,170 INFO START GET /api/bench/status
+2026-12-10 17:42:44,170 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:42:45,666 INFO START GET /api/bench/status
+2026-12-10 17:42:45,667 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:47,170 INFO START GET /api/bench/status
+2026-12-10 17:42:47,171 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:47,437 INFO START GET /api/status
+2026-12-10 17:42:47,744 INFO END GET /api/status status=200 ms=306.5
+2026-12-10 17:42:48,670 INFO START GET /api/bench/status
+2026-12-10 17:42:48,670 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:50,170 INFO START GET /api/bench/status
+2026-12-10 17:42:50,172 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:42:51,669 INFO START GET /api/bench/status
+2026-12-10 17:42:51,669 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:53,166 INFO START GET /api/bench/status
+2026-12-10 17:42:53,167 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:54,667 INFO START GET /api/bench/status
+2026-12-10 17:42:54,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:42:56,166 INFO START GET /api/bench/status
+2026-12-10 17:42:56,168 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:42:57,432 INFO START GET /api/status
+2026-12-10 17:42:57,738 INFO START GET /api/bench/status
+2026-12-10 17:42:57,738 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:42:57,779 INFO END GET /api/status status=200 ms=346.5
+2026-12-10 17:42:59,175 INFO START GET /api/bench/status
+2026-12-10 17:42:59,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:00,669 INFO START GET /api/bench/status
+2026-12-10 17:43:00,669 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:02,178 INFO START GET /api/bench/status
+2026-12-10 17:43:02,179 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:03,666 INFO START GET /api/bench/status
+2026-12-10 17:43:03,666 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:05,174 INFO START GET /api/bench/status
+2026-12-10 17:43:05,174 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:06,677 INFO START GET /api/bench/status
+2026-12-10 17:43:06,678 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:43:07,440 INFO START GET /api/status
+2026-12-10 17:43:07,884 INFO END GET /api/status status=200 ms=443.8
+2026-12-10 17:43:08,169 INFO START GET /api/bench/status
+2026-12-10 17:43:08,170 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:43:09,676 INFO START GET /api/bench/status
+2026-12-10 17:43:09,677 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:11,176 INFO START GET /api/bench/status
+2026-12-10 17:43:11,177 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:12,675 INFO START GET /api/bench/status
+2026-12-10 17:43:12,675 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:14,176 INFO START GET /api/bench/status
+2026-12-10 17:43:14,176 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:15,676 INFO START GET /api/bench/status
+2026-12-10 17:43:15,676 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:17,171 INFO START GET /api/bench/status
+2026-12-10 17:43:17,171 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:43:17,438 INFO START GET /api/status
+2026-12-10 17:43:17,823 INFO END GET /api/status status=200 ms=385.1
+2026-12-10 17:43:18,667 INFO START GET /api/bench/status
+2026-12-10 17:43:18,668 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:20,172 INFO START GET /api/bench/status
+2026-12-10 17:43:20,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:21,671 INFO START GET /api/bench/status
+2026-12-10 17:43:21,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:23,170 INFO START GET /api/bench/status
+2026-12-10 17:43:23,171 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:24,676 INFO START GET /api/bench/status
+2026-12-10 17:43:24,677 INFO END GET /api/bench/status status=200 ms=1.4
+2026-12-10 17:43:26,170 INFO START GET /api/bench/status
+2026-12-10 17:43:26,171 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:27,435 INFO START GET /api/status
+2026-12-10 17:43:27,721 INFO START GET /api/bench/status
+2026-12-10 17:43:27,723 INFO END GET /api/bench/status status=200 ms=2.9
+2026-12-10 17:43:27,756 INFO END GET /api/status status=200 ms=319.9
+2026-12-10 17:43:29,168 INFO START GET /api/bench/status
+2026-12-10 17:43:29,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:30,668 INFO START GET /api/bench/status
+2026-12-10 17:43:30,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:32,166 INFO START GET /api/bench/status
+2026-12-10 17:43:32,166 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:33,666 INFO START GET /api/bench/status
+2026-12-10 17:43:33,667 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:35,166 INFO START GET /api/bench/status
+2026-12-10 17:43:35,166 INFO END GET /api/bench/status status=200 ms=0.5
+2026-12-10 17:43:36,678 INFO START GET /api/bench/status
+2026-12-10 17:43:36,678 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:37,437 INFO START GET /api/status
+2026-12-10 17:43:37,746 INFO END GET /api/status status=200 ms=308.2
+2026-12-10 17:43:38,168 INFO START GET /api/bench/status
+2026-12-10 17:43:38,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:39,108 INFO START GET /api/status
+2026-12-10 17:43:39,475 INFO END GET /api/status status=200 ms=365.5
+2026-12-10 17:43:39,673 INFO START GET /api/bench/status
+2026-12-10 17:43:39,674 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:41,166 INFO START GET /api/bench/status
+2026-12-10 17:43:41,167 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:42,679 INFO START GET /api/bench/status
+2026-12-10 17:43:42,680 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:44,173 INFO START GET /api/bench/status
+2026-12-10 17:43:44,174 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:45,677 INFO START GET /api/bench/status
+2026-12-10 17:43:45,678 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:47,174 INFO START GET /api/bench/status
+2026-12-10 17:43:47,175 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:47,439 INFO START GET /api/status
+2026-12-10 17:43:47,801 INFO END GET /api/status status=200 ms=361.7
+2026-12-10 17:43:48,667 INFO START GET /api/bench/status
+2026-12-10 17:43:48,667 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:50,183 INFO START GET /api/bench/status
+2026-12-10 17:43:50,184 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:43:51,668 INFO START GET /api/bench/status
+2026-12-10 17:43:51,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:53,174 INFO START GET /api/bench/status
+2026-12-10 17:43:53,174 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:43:54,673 INFO START GET /api/bench/status
+2026-12-10 17:43:54,674 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:43:56,173 INFO START GET /api/bench/status
+2026-12-10 17:43:56,174 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:43:57,434 INFO START GET /api/status
+2026-12-10 17:43:57,758 INFO START GET /api/bench/status
+2026-12-10 17:43:57,758 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:43:57,786 INFO END GET /api/status status=200 ms=352.8
+2026-12-10 17:43:59,172 INFO START GET /api/bench/status
+2026-12-10 17:43:59,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:00,671 INFO START GET /api/bench/status
+2026-12-10 17:44:00,672 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:44:02,170 INFO START GET /api/bench/status
+2026-12-10 17:44:02,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:03,669 INFO START GET /api/bench/status
+2026-12-10 17:44:03,670 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:05,169 INFO START GET /api/bench/status
+2026-12-10 17:44:05,170 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:44:06,668 INFO START GET /api/bench/status
+2026-12-10 17:44:06,669 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:07,435 INFO START GET /api/status
+2026-12-10 17:44:07,864 INFO END GET /api/status status=200 ms=429.4
+2026-12-10 17:44:08,167 INFO START GET /api/bench/status
+2026-12-10 17:44:08,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:09,667 INFO START GET /api/bench/status
+2026-12-10 17:44:09,668 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:44:11,166 INFO START GET /api/bench/status
+2026-12-10 17:44:11,167 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:12,669 INFO START GET /api/bench/status
+2026-12-10 17:44:12,670 INFO END GET /api/bench/status status=200 ms=1.3
+2026-12-10 17:44:14,168 INFO START GET /api/bench/status
+2026-12-10 17:44:14,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:15,678 INFO START GET /api/bench/status
+2026-12-10 17:44:15,679 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:44:17,180 INFO START GET /api/bench/status
+2026-12-10 17:44:17,180 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:17,445 INFO START GET /api/status
+2026-12-10 17:44:17,757 INFO END GET /api/status status=200 ms=311.9
+2026-12-10 17:44:18,668 INFO START GET /api/bench/status
+2026-12-10 17:44:18,669 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:44:20,175 INFO START GET /api/bench/status
+2026-12-10 17:44:20,176 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:21,671 INFO START GET /api/bench/status
+2026-12-10 17:44:21,671 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:23,179 INFO START GET /api/bench/status
+2026-12-10 17:44:23,180 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:44:24,674 INFO START GET /api/bench/status
+2026-12-10 17:44:24,675 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:26,176 INFO START GET /api/bench/status
+2026-12-10 17:44:26,177 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:44:27,443 INFO START GET /api/status
+2026-12-10 17:44:27,800 INFO START GET /api/bench/status
+2026-12-10 17:44:27,804 INFO END GET /api/bench/status status=200 ms=3.3
+2026-12-10 17:44:27,834 INFO END GET /api/status status=200 ms=391.0
+2026-12-10 17:44:29,176 INFO START GET /api/bench/status
+2026-12-10 17:44:29,176 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:44:30,680 INFO START GET /api/bench/status
+2026-12-10 17:44:30,681 INFO END GET /api/bench/status status=200 ms=1.3
+2026-12-10 17:44:32,166 INFO START GET /api/bench/status
+2026-12-10 17:44:32,167 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:44:33,672 INFO START GET /api/bench/status
+2026-12-10 17:44:33,673 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:35,172 INFO START GET /api/bench/status
+2026-12-10 17:44:35,173 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:36,674 INFO START GET /api/bench/status
+2026-12-10 17:44:36,676 INFO END GET /api/bench/status status=200 ms=1.6
+2026-12-10 17:44:37,433 INFO START GET /api/status
+2026-12-10 17:44:37,750 INFO END GET /api/status status=200 ms=316.3
+2026-12-10 17:44:38,171 INFO START GET /api/bench/status
+2026-12-10 17:44:38,171 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:39,106 INFO START GET /api/status
+2026-12-10 17:44:39,503 INFO END GET /api/status status=200 ms=396.6
+2026-12-10 17:44:39,671 INFO START GET /api/bench/status
+2026-12-10 17:44:39,671 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:41,169 INFO START GET /api/bench/status
+2026-12-10 17:44:41,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:42,669 INFO START GET /api/bench/status
+2026-12-10 17:44:42,670 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:44:44,168 INFO START GET /api/bench/status
+2026-12-10 17:44:44,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:45,668 INFO START GET /api/bench/status
+2026-12-10 17:44:45,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:47,167 INFO START GET /api/bench/status
+2026-12-10 17:44:47,168 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:44:47,433 INFO START GET /api/status
+2026-12-10 17:44:47,887 INFO END GET /api/status status=200 ms=454.1
+2026-12-10 17:44:48,666 INFO START GET /api/bench/status
+2026-12-10 17:44:48,667 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:50,166 INFO START GET /api/bench/status
+2026-12-10 17:44:50,167 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:51,673 INFO START GET /api/bench/status
+2026-12-10 17:44:51,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:44:53,176 INFO START GET /api/bench/status
+2026-12-10 17:44:53,177 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:54,676 INFO START GET /api/bench/status
+2026-12-10 17:44:54,678 INFO END GET /api/bench/status status=200 ms=1.9
+2026-12-10 17:44:56,169 INFO START GET /api/bench/status
+2026-12-10 17:44:56,170 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:57,439 INFO START GET /api/status
+2026-12-10 17:44:57,722 INFO START GET /api/bench/status
+2026-12-10 17:44:57,722 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:44:57,754 INFO END GET /api/status status=200 ms=314.6
+2026-12-10 17:44:59,184 INFO START GET /api/bench/status
+2026-12-10 17:44:59,185 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:45:00,674 INFO START GET /api/bench/status
+2026-12-10 17:45:00,675 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:45:02,177 INFO START GET /api/bench/status
+2026-12-10 17:45:02,178 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:03,677 INFO START GET /api/bench/status
+2026-12-10 17:45:03,677 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:05,175 INFO START GET /api/bench/status
+2026-12-10 17:45:05,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:06,670 INFO START GET /api/bench/status
+2026-12-10 17:45:06,671 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:45:07,441 INFO START GET /api/status
+2026-12-10 17:45:07,758 INFO END GET /api/status status=200 ms=317.0
+2026-12-10 17:45:08,175 INFO START GET /api/bench/status
+2026-12-10 17:45:08,175 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:09,673 INFO START GET /api/bench/status
+2026-12-10 17:45:09,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:11,173 INFO START GET /api/bench/status
+2026-12-10 17:45:11,173 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:12,672 INFO START GET /api/bench/status
+2026-12-10 17:45:12,673 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:14,171 INFO START GET /api/bench/status
+2026-12-10 17:45:14,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:15,668 INFO START GET /api/bench/status
+2026-12-10 17:45:15,669 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:45:17,170 INFO START GET /api/bench/status
+2026-12-10 17:45:17,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:17,437 INFO START GET /api/status
+2026-12-10 17:45:17,756 INFO END GET /api/status status=200 ms=318.0
+2026-12-10 17:45:18,670 INFO START GET /api/bench/status
+2026-12-10 17:45:18,670 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:20,168 INFO START GET /api/bench/status
+2026-12-10 17:45:20,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:21,668 INFO START GET /api/bench/status
+2026-12-10 17:45:21,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:23,167 INFO START GET /api/bench/status
+2026-12-10 17:45:23,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:24,666 INFO START GET /api/bench/status
+2026-12-10 17:45:24,667 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:26,165 INFO START GET /api/bench/status
+2026-12-10 17:45:26,166 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:27,432 INFO START GET /api/status
+2026-12-10 17:45:27,735 INFO START GET /api/bench/status
+2026-12-10 17:45:27,739 INFO END GET /api/bench/status status=200 ms=4.1
+2026-12-10 17:45:27,774 INFO END GET /api/status status=200 ms=340.9
+2026-12-10 17:45:29,173 INFO START GET /api/bench/status
+2026-12-10 17:45:29,174 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:30,666 INFO START GET /api/bench/status
+2026-12-10 17:45:30,667 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:45:32,174 INFO START GET /api/bench/status
+2026-12-10 17:45:32,175 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:45:33,673 INFO START GET /api/bench/status
+2026-12-10 17:45:33,673 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:35,169 INFO START GET /api/bench/status
+2026-12-10 17:45:35,169 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:45:36,678 INFO START GET /api/bench/status
+2026-12-10 17:45:36,678 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:45:37,438 INFO START GET /api/status
+2026-12-10 17:45:37,799 INFO END GET /api/status status=200 ms=360.6
+2026-12-10 17:45:38,173 INFO START GET /api/bench/status
+2026-12-10 17:45:38,174 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:39,113 INFO START GET /api/status
+2026-12-10 17:45:39,508 INFO END GET /api/status status=200 ms=395.7
+2026-12-10 17:45:39,665 INFO START GET /api/bench/status
+2026-12-10 17:45:39,666 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:41,178 INFO START GET /api/bench/status
+2026-12-10 17:45:41,179 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:45:42,669 INFO START GET /api/bench/status
+2026-12-10 17:45:42,670 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:44,171 INFO START GET /api/bench/status
+2026-12-10 17:45:44,172 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:45:45,674 INFO START GET /api/bench/status
+2026-12-10 17:45:45,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:47,173 INFO START GET /api/bench/status
+2026-12-10 17:45:47,174 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:47,440 INFO START GET /api/status
+2026-12-10 17:45:47,769 INFO END GET /api/status status=200 ms=328.8
+2026-12-10 17:45:48,671 INFO START GET /api/bench/status
+2026-12-10 17:45:48,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:50,173 INFO START GET /api/bench/status
+2026-12-10 17:45:50,174 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:45:51,670 INFO START GET /api/bench/status
+2026-12-10 17:45:51,671 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:45:53,171 INFO START GET /api/bench/status
+2026-12-10 17:45:53,171 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:54,671 INFO START GET /api/bench/status
+2026-12-10 17:45:54,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:56,171 INFO START GET /api/bench/status
+2026-12-10 17:45:56,171 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:45:57,437 INFO START GET /api/status
+2026-12-10 17:45:57,778 INFO START GET /api/bench/status
+2026-12-10 17:45:57,778 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:45:57,845 INFO END GET /api/status status=200 ms=407.6
+2026-12-10 17:45:59,167 INFO START GET /api/bench/status
+2026-12-10 17:45:59,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:00,668 INFO START GET /api/bench/status
+2026-12-10 17:46:00,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:02,168 INFO START GET /api/bench/status
+2026-12-10 17:46:02,169 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:03,670 INFO START GET /api/bench/status
+2026-12-10 17:46:03,670 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:05,175 INFO START GET /api/bench/status
+2026-12-10 17:46:05,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:06,669 INFO START GET /api/bench/status
+2026-12-10 17:46:06,670 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:07,445 INFO START GET /api/status
+2026-12-10 17:46:07,892 INFO END GET /api/status status=200 ms=445.6
+2026-12-10 17:46:08,176 INFO START GET /api/bench/status
+2026-12-10 17:46:08,177 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:09,676 INFO START GET /api/bench/status
+2026-12-10 17:46:09,676 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:11,170 INFO START GET /api/bench/status
+2026-12-10 17:46:11,171 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:12,668 INFO START GET /api/bench/status
+2026-12-10 17:46:12,668 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:14,176 INFO START GET /api/bench/status
+2026-12-10 17:46:14,177 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:46:15,677 INFO START GET /api/bench/status
+2026-12-10 17:46:15,678 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:17,172 INFO START GET /api/bench/status
+2026-12-10 17:46:17,173 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:46:17,438 INFO START GET /api/status
+2026-12-10 17:46:17,899 INFO END GET /api/status status=200 ms=460.7
+2026-12-10 17:46:18,666 INFO START GET /api/bench/status
+2026-12-10 17:46:18,667 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:20,187 INFO START GET /api/bench/status
+2026-12-10 17:46:20,188 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:21,668 INFO START GET /api/bench/status
+2026-12-10 17:46:21,669 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:46:23,174 INFO START GET /api/bench/status
+2026-12-10 17:46:23,175 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:24,672 INFO START GET /api/bench/status
+2026-12-10 17:46:24,672 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:46:26,174 INFO START GET /api/bench/status
+2026-12-10 17:46:26,175 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:46:27,439 INFO START GET /api/status
+2026-12-10 17:46:27,724 INFO START GET /api/bench/status
+2026-12-10 17:46:27,724 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:27,765 INFO END GET /api/status status=200 ms=325.5
+2026-12-10 17:46:29,171 INFO START GET /api/bench/status
+2026-12-10 17:46:29,171 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:30,672 INFO START GET /api/bench/status
+2026-12-10 17:46:30,673 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:32,171 INFO START GET /api/bench/status
+2026-12-10 17:46:32,172 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:33,669 INFO START GET /api/bench/status
+2026-12-10 17:46:33,670 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:35,169 INFO START GET /api/bench/status
+2026-12-10 17:46:35,170 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:36,668 INFO START GET /api/bench/status
+2026-12-10 17:46:36,669 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:37,434 INFO START GET /api/status
+2026-12-10 17:46:37,771 INFO END GET /api/status status=200 ms=336.1
+2026-12-10 17:46:38,167 INFO START GET /api/bench/status
+2026-12-10 17:46:38,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:39,123 INFO START GET /api/status
+2026-12-10 17:46:39,641 INFO END GET /api/status status=200 ms=517.5
+2026-12-10 17:46:39,667 INFO START GET /api/bench/status
+2026-12-10 17:46:39,668 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:41,166 INFO START GET /api/bench/status
+2026-12-10 17:46:41,167 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:42,675 INFO START GET /api/bench/status
+2026-12-10 17:46:42,676 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:44,178 INFO START GET /api/bench/status
+2026-12-10 17:46:44,179 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:45,672 INFO START GET /api/bench/status
+2026-12-10 17:46:45,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:47,182 INFO START GET /api/bench/status
+2026-12-10 17:46:47,184 INFO END GET /api/bench/status status=200 ms=1.7
+2026-12-10 17:46:47,447 INFO START GET /api/status
+2026-12-10 17:46:47,746 INFO END GET /api/status status=200 ms=299.0
+2026-12-10 17:46:48,675 INFO START GET /api/bench/status
+2026-12-10 17:46:48,676 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:46:50,171 INFO START GET /api/bench/status
+2026-12-10 17:46:50,172 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:51,677 INFO START GET /api/bench/status
+2026-12-10 17:46:51,678 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:53,170 INFO START GET /api/bench/status
+2026-12-10 17:46:53,171 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:46:54,677 INFO START GET /api/bench/status
+2026-12-10 17:46:54,678 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:56,174 INFO START GET /api/bench/status
+2026-12-10 17:46:56,175 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:46:57,439 INFO START GET /api/status
+2026-12-10 17:46:57,810 INFO START GET /api/bench/status
+2026-12-10 17:46:57,811 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:46:57,839 INFO END GET /api/status status=200 ms=399.2
+2026-12-10 17:46:59,165 INFO START GET /api/bench/status
+2026-12-10 17:46:59,166 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:47:00,674 INFO START GET /api/bench/status
+2026-12-10 17:47:00,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:47:02,173 INFO START GET /api/bench/status
+2026-12-10 17:47:02,173 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:47:03,675 INFO START GET /api/bench/status
+2026-12-10 17:47:03,676 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:05,167 INFO START GET /api/bench/status
+2026-12-10 17:47:05,168 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:47:06,674 INFO START GET /api/bench/status
+2026-12-10 17:47:06,676 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:47:07,439 INFO START GET /api/status
+2026-12-10 17:47:07,897 INFO END GET /api/status status=200 ms=458.3
+2026-12-10 17:47:08,171 INFO START GET /api/bench/status
+2026-12-10 17:47:08,172 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:47:09,670 INFO START GET /api/bench/status
+2026-12-10 17:47:09,671 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:11,170 INFO START GET /api/bench/status
+2026-12-10 17:47:11,170 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:12,670 INFO START GET /api/bench/status
+2026-12-10 17:47:12,671 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:14,169 INFO START GET /api/bench/status
+2026-12-10 17:47:14,170 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:15,669 INFO START GET /api/bench/status
+2026-12-10 17:47:15,670 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:47:17,167 INFO START GET /api/bench/status
+2026-12-10 17:47:17,168 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:17,435 INFO START GET /api/status
+2026-12-10 17:47:17,911 INFO END GET /api/status status=200 ms=476.8
+2026-12-10 17:47:18,667 INFO START GET /api/bench/status
+2026-12-10 17:47:18,668 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:47:20,166 INFO START GET /api/bench/status
+2026-12-10 17:47:20,167 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:47:21,682 INFO START GET /api/bench/status
+2026-12-10 17:47:21,682 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:47:23,174 INFO START GET /api/bench/status
+2026-12-10 17:47:23,176 INFO END GET /api/bench/status status=200 ms=1.9
+2026-12-10 17:47:24,666 INFO START GET /api/bench/status
+2026-12-10 17:47:24,666 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:26,179 INFO START GET /api/bench/status
+2026-12-10 17:47:26,180 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:27,438 INFO START GET /api/status
+2026-12-10 17:47:27,856 INFO START GET /api/bench/status
+2026-12-10 17:47:27,857 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:27,908 INFO END GET /api/status status=200 ms=470.0
+2026-12-10 17:47:29,176 INFO START GET /api/bench/status
+2026-12-10 17:47:29,177 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:47:30,677 INFO START GET /api/bench/status
+2026-12-10 17:47:30,678 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:47:32,171 INFO START GET /api/bench/status
+2026-12-10 17:47:32,172 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:33,680 INFO START GET /api/bench/status
+2026-12-10 17:47:33,681 INFO END GET /api/bench/status status=200 ms=1.3
+2026-12-10 17:47:35,175 INFO START GET /api/bench/status
+2026-12-10 17:47:35,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:47:36,687 INFO START GET /api/bench/status
+2026-12-10 17:47:36,688 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:37,433 INFO START GET /api/status
+2026-12-10 17:47:37,916 INFO END GET /api/status status=200 ms=483.5
+2026-12-10 17:47:38,174 INFO START GET /api/bench/status
+2026-12-10 17:47:38,176 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:47:39,108 INFO START GET /api/status
+2026-12-10 17:47:39,604 INFO END GET /api/status status=200 ms=496.0
+2026-12-10 17:47:39,669 INFO START GET /api/bench/status
+2026-12-10 17:47:39,670 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:41,170 INFO START GET /api/bench/status
+2026-12-10 17:47:41,171 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:47:42,672 INFO START GET /api/bench/status
+2026-12-10 17:47:42,672 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:44,169 INFO START GET /api/bench/status
+2026-12-10 17:47:44,170 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:47:45,675 INFO START GET /api/bench/status
+2026-12-10 17:47:45,676 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:47,170 INFO START GET /api/bench/status
+2026-12-10 17:47:47,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:47:47,437 INFO START GET /api/status
+2026-12-10 17:47:47,905 INFO END GET /api/status status=200 ms=467.4
+2026-12-10 17:47:48,670 INFO START GET /api/bench/status
+2026-12-10 17:47:48,670 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:47:50,169 INFO START GET /api/bench/status
+2026-12-10 17:47:50,169 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:51,668 INFO START GET /api/bench/status
+2026-12-10 17:47:51,669 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:47:53,167 INFO START GET /api/bench/status
+2026-12-10 17:47:53,168 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:47:54,669 INFO START GET /api/bench/status
+2026-12-10 17:47:54,670 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:47:56,168 INFO START GET /api/bench/status
+2026-12-10 17:47:56,169 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:47:57,448 INFO START GET /api/status
+2026-12-10 17:47:57,834 INFO START GET /api/bench/status
+2026-12-10 17:47:57,838 INFO END GET /api/bench/status status=200 ms=3.7
+2026-12-10 17:47:57,868 INFO END GET /api/status status=200 ms=419.9
+2026-12-10 17:47:59,171 INFO START GET /api/bench/status
+2026-12-10 17:47:59,172 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:00,680 INFO START GET /api/bench/status
+2026-12-10 17:48:00,680 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:02,171 INFO START GET /api/bench/status
+2026-12-10 17:48:02,172 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:03,676 INFO START GET /api/bench/status
+2026-12-10 17:48:03,677 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:05,168 INFO START GET /api/bench/status
+2026-12-10 17:48:05,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:06,679 INFO START GET /api/bench/status
+2026-12-10 17:48:06,679 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:07,444 INFO START GET /api/status
+2026-12-10 17:48:07,785 INFO END GET /api/status status=200 ms=340.9
+2026-12-10 17:48:08,165 INFO START GET /api/bench/status
+2026-12-10 17:48:08,166 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:09,675 INFO START GET /api/bench/status
+2026-12-10 17:48:09,676 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:11,167 INFO START GET /api/bench/status
+2026-12-10 17:48:11,167 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:12,665 INFO START GET /api/bench/status
+2026-12-10 17:48:12,666 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:14,170 INFO START GET /api/bench/status
+2026-12-10 17:48:14,171 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:48:15,674 INFO START GET /api/bench/status
+2026-12-10 17:48:15,675 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:48:17,172 INFO START GET /api/bench/status
+2026-12-10 17:48:17,173 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:48:17,439 INFO START GET /api/status
+2026-12-10 17:48:17,763 INFO END GET /api/status status=200 ms=322.9
+2026-12-10 17:48:18,675 INFO START GET /api/bench/status
+2026-12-10 17:48:18,675 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:20,168 INFO START GET /api/bench/status
+2026-12-10 17:48:20,169 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:21,671 INFO START GET /api/bench/status
+2026-12-10 17:48:21,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:23,170 INFO START GET /api/bench/status
+2026-12-10 17:48:23,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:24,674 INFO START GET /api/bench/status
+2026-12-10 17:48:24,676 INFO END GET /api/bench/status status=200 ms=1.7
+2026-12-10 17:48:26,169 INFO START GET /api/bench/status
+2026-12-10 17:48:26,170 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:27,435 INFO START GET /api/status
+2026-12-10 17:48:27,750 INFO START GET /api/bench/status
+2026-12-10 17:48:27,751 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:27,780 INFO END GET /api/status status=200 ms=344.8
+2026-12-10 17:48:29,168 INFO START GET /api/bench/status
+2026-12-10 17:48:29,169 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:30,667 INFO START GET /api/bench/status
+2026-12-10 17:48:30,668 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:32,172 INFO START GET /api/bench/status
+2026-12-10 17:48:32,174 INFO END GET /api/bench/status status=200 ms=2.5
+2026-12-10 17:48:33,668 INFO START GET /api/bench/status
+2026-12-10 17:48:33,669 INFO END GET /api/bench/status status=200 ms=1.3
+2026-12-10 17:48:35,176 INFO START GET /api/bench/status
+2026-12-10 17:48:35,177 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:48:36,681 INFO START GET /api/bench/status
+2026-12-10 17:48:36,681 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:48:37,441 INFO START GET /api/status
+2026-12-10 17:48:37,812 INFO END GET /api/status status=200 ms=371.8
+2026-12-10 17:48:38,173 INFO START GET /api/bench/status
+2026-12-10 17:48:38,173 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:39,095 INFO START GET /api/status
+2026-12-10 17:48:39,470 INFO END GET /api/status status=200 ms=373.9
+2026-12-10 17:48:39,680 INFO START GET /api/bench/status
+2026-12-10 17:48:39,680 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:48:41,168 INFO START GET /api/bench/status
+2026-12-10 17:48:41,169 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:48:42,679 INFO START GET /api/bench/status
+2026-12-10 17:48:42,679 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:44,176 INFO START GET /api/bench/status
+2026-12-10 17:48:44,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:45,673 INFO START GET /api/bench/status
+2026-12-10 17:48:45,674 INFO END GET /api/bench/status status=200 ms=1.1
+2026-12-10 17:48:47,166 INFO START GET /api/bench/status
+2026-12-10 17:48:47,167 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:47,439 INFO START GET /api/status
+2026-12-10 17:48:47,841 INFO END GET /api/status status=200 ms=401.6
+2026-12-10 17:48:48,676 INFO START GET /api/bench/status
+2026-12-10 17:48:48,677 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:50,167 INFO START GET /api/bench/status
+2026-12-10 17:48:50,168 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:48:51,674 INFO START GET /api/bench/status
+2026-12-10 17:48:51,675 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:53,171 INFO START GET /api/bench/status
+2026-12-10 17:48:53,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:54,672 INFO START GET /api/bench/status
+2026-12-10 17:48:54,673 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:48:56,172 INFO START GET /api/bench/status
+2026-12-10 17:48:56,173 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:48:57,439 INFO START GET /api/status
+2026-12-10 17:48:57,753 INFO START GET /api/bench/status
+2026-12-10 17:48:57,754 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:48:57,784 INFO END GET /api/status status=200 ms=345.3
+2026-12-10 17:48:59,172 INFO START GET /api/bench/status
+2026-12-10 17:48:59,173 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:49:00,670 INFO START GET /api/bench/status
+2026-12-10 17:49:00,670 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:02,169 INFO START GET /api/bench/status
+2026-12-10 17:49:02,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:03,670 INFO START GET /api/bench/status
+2026-12-10 17:49:03,671 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:05,168 INFO START GET /api/bench/status
+2026-12-10 17:49:05,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:06,669 INFO START GET /api/bench/status
+2026-12-10 17:49:06,670 INFO END GET /api/bench/status status=200 ms=1.3
+2026-12-10 17:49:07,434 INFO START GET /api/status
+2026-12-10 17:49:07,759 INFO END GET /api/status status=200 ms=325.0
+2026-12-10 17:49:08,168 INFO START GET /api/bench/status
+2026-12-10 17:49:08,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:09,666 INFO START GET /api/bench/status
+2026-12-10 17:49:09,666 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:11,165 INFO START GET /api/bench/status
+2026-12-10 17:49:11,166 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:12,677 INFO START GET /api/bench/status
+2026-12-10 17:49:12,677 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:14,166 INFO START GET /api/bench/status
+2026-12-10 17:49:14,167 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:49:15,668 INFO START GET /api/bench/status
+2026-12-10 17:49:15,669 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:17,167 INFO START GET /api/bench/status
+2026-12-10 17:49:17,168 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:49:17,446 INFO START GET /api/status
+2026-12-10 17:49:17,775 INFO END GET /api/status status=200 ms=329.2
+2026-12-10 17:49:18,672 INFO START GET /api/bench/status
+2026-12-10 17:49:18,673 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:20,171 INFO START GET /api/bench/status
+2026-12-10 17:49:20,172 INFO END GET /api/bench/status status=200 ms=1.3
+2026-12-10 17:49:21,678 INFO START GET /api/bench/status
+2026-12-10 17:49:21,678 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:23,177 INFO START GET /api/bench/status
+2026-12-10 17:49:23,179 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:24,668 INFO START GET /api/bench/status
+2026-12-10 17:49:24,669 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:49:26,175 INFO START GET /api/bench/status
+2026-12-10 17:49:26,176 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:49:27,437 INFO START GET /api/status
+2026-12-10 17:49:27,726 INFO START GET /api/bench/status
+2026-12-10 17:49:27,727 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:27,760 INFO END GET /api/status status=200 ms=322.4
+2026-12-10 17:49:29,174 INFO START GET /api/bench/status
+2026-12-10 17:49:29,175 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:30,671 INFO START GET /api/bench/status
+2026-12-10 17:49:30,672 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:32,173 INFO START GET /api/bench/status
+2026-12-10 17:49:32,174 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:49:33,672 INFO START GET /api/bench/status
+2026-12-10 17:49:33,672 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:35,172 INFO START GET /api/bench/status
+2026-12-10 17:49:35,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:36,671 INFO START GET /api/bench/status
+2026-12-10 17:49:36,672 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:49:37,433 INFO START GET /api/status
+2026-12-10 17:49:37,759 INFO END GET /api/status status=200 ms=326.8
+2026-12-10 17:49:38,169 INFO START GET /api/bench/status
+2026-12-10 17:49:38,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:39,113 INFO START GET /api/status
+2026-12-10 17:49:39,486 INFO END GET /api/status status=200 ms=372.7
+2026-12-10 17:49:39,669 INFO START GET /api/bench/status
+2026-12-10 17:49:39,670 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:41,168 INFO START GET /api/bench/status
+2026-12-10 17:49:41,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:42,668 INFO START GET /api/bench/status
+2026-12-10 17:49:42,669 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:49:44,167 INFO START GET /api/bench/status
+2026-12-10 17:49:44,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:45,668 INFO START GET /api/bench/status
+2026-12-10 17:49:45,668 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:47,167 INFO START GET /api/bench/status
+2026-12-10 17:49:47,167 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:47,433 INFO START GET /api/status
+2026-12-10 17:49:47,779 INFO END GET /api/status status=200 ms=345.7
+2026-12-10 17:49:48,666 INFO START GET /api/bench/status
+2026-12-10 17:49:48,667 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:50,178 INFO START GET /api/bench/status
+2026-12-10 17:49:50,179 INFO END GET /api/bench/status status=200 ms=1.2
+2026-12-10 17:49:51,674 INFO START GET /api/bench/status
+2026-12-10 17:49:51,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:53,168 INFO START GET /api/bench/status
+2026-12-10 17:49:53,168 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:49:54,672 INFO START GET /api/bench/status
+2026-12-10 17:49:54,673 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:56,167 INFO START GET /api/bench/status
+2026-12-10 17:49:56,168 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:49:57,441 INFO START GET /api/status
+2026-12-10 17:49:57,739 INFO START GET /api/bench/status
+2026-12-10 17:49:57,742 INFO END GET /api/bench/status status=200 ms=3.1
+2026-12-10 17:49:57,770 INFO END GET /api/status status=200 ms=329.5
+2026-12-10 17:49:59,171 INFO START GET /api/bench/status
+2026-12-10 17:49:59,173 INFO END GET /api/bench/status status=200 ms=1.5
+2026-12-10 17:50:00,675 INFO START GET /api/bench/status
+2026-12-10 17:50:00,676 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:50:02,166 INFO START GET /api/bench/status
+2026-12-10 17:50:02,166 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:03,676 INFO START GET /api/bench/status
+2026-12-10 17:50:03,677 INFO END GET /api/bench/status status=200 ms=1.0
+2026-12-10 17:50:05,169 INFO START GET /api/bench/status
+2026-12-10 17:50:05,170 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:06,673 INFO START GET /api/bench/status
+2026-12-10 17:50:06,674 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:07,435 INFO START GET /api/status
+2026-12-10 17:50:07,813 INFO END GET /api/status status=200 ms=378.2
+2026-12-10 17:50:08,175 INFO START GET /api/bench/status
+2026-12-10 17:50:08,176 INFO END GET /api/bench/status status=200 ms=2.0
+2026-12-10 17:50:09,673 INFO START GET /api/bench/status
+2026-12-10 17:50:09,673 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:11,173 INFO START GET /api/bench/status
+2026-12-10 17:50:11,174 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:50:12,671 INFO START GET /api/bench/status
+2026-12-10 17:50:12,673 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:50:14,171 INFO START GET /api/bench/status
+2026-12-10 17:50:14,172 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:15,670 INFO START GET /api/bench/status
+2026-12-10 17:50:15,671 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:17,169 INFO START GET /api/bench/status
+2026-12-10 17:50:17,169 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:17,437 INFO START GET /api/status
+2026-12-10 17:50:17,769 INFO END GET /api/status status=200 ms=331.6
+2026-12-10 17:50:18,669 INFO START GET /api/bench/status
+2026-12-10 17:50:18,670 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:20,168 INFO START GET /api/bench/status
+2026-12-10 17:50:20,169 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:21,667 INFO START GET /api/bench/status
+2026-12-10 17:50:21,668 INFO END GET /api/bench/status status=200 ms=0.8
+2026-12-10 17:50:23,167 INFO START GET /api/bench/status
+2026-12-10 17:50:23,168 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:24,666 INFO START GET /api/bench/status
+2026-12-10 17:50:24,666 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:26,166 INFO START GET /api/bench/status
+2026-12-10 17:50:26,167 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:27,439 INFO START GET /api/status
+2026-12-10 17:50:27,761 INFO START GET /api/bench/status
+2026-12-10 17:50:27,763 INFO END GET /api/bench/status status=200 ms=1.9
+2026-12-10 17:50:27,794 INFO END GET /api/status status=200 ms=354.1
+2026-12-10 17:50:29,176 INFO START GET /api/bench/status
+2026-12-10 17:50:29,176 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:30,669 INFO START GET /api/bench/status
+2026-12-10 17:50:30,670 INFO END GET /api/bench/status status=200 ms=0.9
+2026-12-10 17:50:32,179 INFO START GET /api/bench/status
+2026-12-10 17:50:32,180 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:33,674 INFO START GET /api/bench/status
+2026-12-10 17:50:33,674 INFO END GET /api/bench/status status=200 ms=0.6
+2026-12-10 17:50:35,177 INFO START GET /api/bench/status
+2026-12-10 17:50:35,178 INFO END GET /api/bench/status status=200 ms=0.7
+2026-12-10 17:50:36,671 INFO START GET /api/bench/status
+2026-12-10 17:50:36,683 INFO END GET /api/bench/status status=200 ms=13.0
+2026-12-10 17:50:37,435 INFO START GET /api/status
+2026-12-10 17:50:37,731 INFO END GET /api/status status=200 ms=296.6
+2026-12-10 17:50:39,122 INFO START GET /api/status
+2026-12-10 17:50:39,496 INFO END GET /api/status status=200 ms=373.3
+2026-12-10 17:50:47,435 INFO START GET /api/status
+2026-12-10 17:50:47,728 INFO END GET /api/status status=200 ms=292.5
+2026-12-10 17:50:57,433 INFO START GET /api/status
+2026-12-10 17:50:57,731 INFO END GET /api/status status=200 ms=298.3
+2026-12-10 17:51:07,449 INFO START GET /api/status
+2026-12-10 17:51:07,748 INFO END GET /api/status status=200 ms=299.3
+2026-12-10 17:51:17,446 INFO START GET /api/status
+2026-12-10 17:51:17,731 INFO END GET /api/status status=200 ms=284.6
+2026-12-10 17:51:27,438 INFO START GET /api/status
+2026-12-10 17:51:27,707 INFO END GET /api/status status=200 ms=268.5
+2026-12-10 17:51:37,438 INFO START GET /api/status
+2026-12-10 17:51:37,702 INFO END GET /api/status status=200 ms=262.9
+2026-12-10 17:51:39,111 INFO START GET /api/status
+2026-12-10 17:51:39,385 INFO END GET /api/status status=200 ms=274.6
+2026-12-10 17:51:47,446 INFO START GET /api/status
+2026-12-10 17:51:47,705 INFO END GET /api/status status=200 ms=259.7
+2026-12-10 17:51:57,452 INFO START GET /api/status
+2026-12-10 17:51:57,730 INFO END GET /api/status status=200 ms=277.0
+2026-12-10 17:52:07,449 INFO START GET /api/status
+2026-12-10 17:52:07,734 INFO END GET /api/status status=200 ms=285.3
+2026-12-10 17:52:17,441 INFO START GET /api/status
+2026-12-10 17:52:17,700 INFO END GET /api/status status=200 ms=258.7
+2026-12-10 17:52:28,100 INFO START GET /api/status
+2026-12-10 17:52:28,366 INFO END GET /api/status status=200 ms=265.6
+2026-12-10 17:52:38,103 INFO START GET /api/status
+2026-12-10 17:52:38,403 INFO END GET /api/status status=200 ms=299.1
+2026-12-10 17:52:39,171 INFO START GET /api/status
+2026-12-10 17:52:39,519 INFO END GET /api/status status=200 ms=348.0
+2026-12-10 17:52:48,104 INFO START GET /api/status
+2026-12-10 17:52:48,380 INFO END GET /api/status status=200 ms=275.9
+2026-12-10 17:52:58,108 INFO START GET /api/status
+2026-12-10 17:52:58,404 INFO END GET /api/status status=200 ms=296.5
+2026-12-10 17:53:08,104 INFO START GET /api/status
+2026-12-10 17:53:08,373 INFO END GET /api/status status=200 ms=268.1
+2026-12-10 17:53:18,103 INFO START GET /api/status
+2026-12-10 17:53:18,370 INFO END GET /api/status status=200 ms=267.2
+2026-12-10 17:53:39,127 INFO START GET /api/status
+2026-12-10 17:53:39,414 INFO END GET /api/status status=200 ms=287.1
+2026-12-10 17:53:39,416 INFO START GET /api/status
+2026-12-10 17:53:39,705 INFO END GET /api/status status=200 ms=289.0
+2026-12-10 17:54:39,094 INFO START GET /api/status
+2026-12-10 17:54:39,387 INFO END GET /api/status status=200 ms=292.4
+2026-12-10 17:54:39,388 INFO START GET /api/status
+2026-12-10 17:54:39,711 INFO END GET /api/status status=200 ms=323.0
+2026-12-10 17:55:39,110 INFO START GET /api/status
+2026-12-10 17:55:39,426 INFO END GET /api/status status=200 ms=315.9
+2026-12-10 17:55:39,427 INFO START GET /api/status
+2026-12-10 17:55:39,700 INFO END GET /api/status status=200 ms=271.9
+2026-12-10 17:56:39,105 INFO START GET /api/status
+2026-12-10 17:56:39,386 INFO END GET /api/status status=200 ms=281.2
+2026-12-10 17:56:39,388 INFO START GET /api/status
+2026-12-10 17:56:39,665 INFO END GET /api/status status=200 ms=277.7
+2026-12-10 17:57:39,117 INFO START GET /api/status
+2026-12-10 17:57:39,410 INFO END GET /api/status status=200 ms=293.4
+2026-12-10 17:57:39,412 INFO START GET /api/status
+2026-12-10 17:57:39,687 INFO END GET /api/status status=200 ms=274.8
+2026-12-10 17:58:39,117 INFO START GET /api/status
+2026-12-10 17:58:39,402 INFO END GET /api/status status=200 ms=285.3
+2026-12-10 17:58:39,404 INFO START GET /api/status
+2026-12-10 17:58:39,699 INFO END GET /api/status status=200 ms=294.7
+2026-12-10 17:59:39,110 INFO START GET /api/status
+2026-12-10 17:59:39,403 INFO END GET /api/status status=200 ms=293.9
+2026-12-10 17:59:39,405 INFO START GET /api/status
+2026-12-10 17:59:39,695 INFO END GET /api/status status=200 ms=290.4
+2026-12-10 18:00:39,119 INFO START GET /api/status
+2026-12-10 18:00:39,416 INFO END GET /api/status status=200 ms=296.1
+2026-12-10 18:00:39,417 INFO START GET /api/status
+2026-12-10 18:00:39,689 INFO END GET /api/status status=200 ms=272.2
+2026-12-10 18:01:39,102 INFO START GET /api/status
+2026-12-10 18:01:39,379 INFO END GET /api/status status=200 ms=276.8
+2026-12-10 18:01:39,380 INFO START GET /api/status
+2026-12-10 18:01:39,646 INFO END GET /api/status status=200 ms=265.7
+2026-12-10 18:02:39,107 INFO START GET /api/status
+2026-12-10 18:02:39,418 INFO END GET /api/status status=200 ms=311.3
+2026-12-10 18:02:39,420 INFO START GET /api/status
+2026-12-10 18:02:39,703 INFO END GET /api/status status=200 ms=282.1
+2026-12-10 18:03:39,132 INFO START GET /api/status
+2026-12-10 18:03:39,404 INFO END GET /api/status status=200 ms=272.1
+2026-12-10 18:03:39,406 INFO START GET /api/status
+2026-12-10 18:03:39,696 INFO END GET /api/status status=200 ms=289.1
+2026-12-10 18:04:39,125 INFO START GET /api/status
+2026-12-10 18:04:39,491 INFO END GET /api/status status=200 ms=366.0
+2026-12-10 18:04:39,493 INFO START GET /api/status
+2026-12-10 18:04:39,810 INFO END GET /api/status status=200 ms=317.7
+2026-12-10 18:05:39,134 INFO START GET /api/status
+2026-12-10 18:05:39,483 INFO END GET /api/status status=200 ms=348.4
+2026-12-10 18:05:39,485 INFO START GET /api/status
+2026-12-10 18:05:39,793 INFO END GET /api/status status=200 ms=308.3
+2026-12-10 18:06:39,117 INFO START GET /api/status
+2026-12-10 18:06:39,383 INFO END GET /api/status status=200 ms=265.7
+2026-12-10 18:06:39,384 INFO START GET /api/status
+2026-12-10 18:06:39,650 INFO END GET /api/status status=200 ms=265.0
+2026-12-10 18:07:39,122 INFO START GET /api/status
+2026-12-10 18:07:39,466 INFO END GET /api/status status=200 ms=343.9
+2026-12-10 18:07:39,468 INFO START GET /api/status
+2026-12-10 18:07:39,792 INFO END GET /api/status status=200 ms=322.8
+2026-12-10 18:08:39,110 INFO START GET /api/status
+2026-12-10 18:08:39,441 INFO END GET /api/status status=200 ms=330.7
+2026-12-10 18:08:39,443 INFO START GET /api/status
+2026-12-10 18:08:39,746 INFO END GET /api/status status=200 ms=302.2
+2026-12-10 18:09:39,101 INFO START GET /api/status
+2026-12-10 18:09:39,496 INFO END GET /api/status status=200 ms=395.8
+2026-12-10 18:09:39,498 INFO START GET /api/status
+2026-12-10 18:09:39,876 INFO END GET /api/status status=200 ms=376.9
+2026-12-10 18:10:39,107 INFO START GET /api/status
+2026-12-10 18:10:39,394 INFO END GET /api/status status=200 ms=287.0
+2026-12-10 18:10:39,396 INFO START GET /api/status
+2026-12-10 18:10:39,691 INFO END GET /api/status status=200 ms=295.3
+2026-12-10 18:11:39,112 INFO START GET /api/status
+2026-12-10 18:11:39,455 INFO END GET /api/status status=200 ms=343.0
+2026-12-10 18:11:39,457 INFO START GET /api/status
+2026-12-10 18:11:39,759 INFO END GET /api/status status=200 ms=302.1
+2026-12-10 18:12:39,096 INFO START GET /api/status
+2026-12-10 18:12:39,372 INFO END GET /api/status status=200 ms=276.1
+2026-12-10 18:12:39,373 INFO START GET /api/status
+2026-12-10 18:12:39,631 INFO END GET /api/status status=200 ms=257.5
+2026-12-10 18:13:39,138 INFO START GET /api/status
+2026-12-10 18:13:39,409 INFO END GET /api/status status=200 ms=271.5
+2026-12-10 18:13:39,411 INFO START GET /api/status
+2026-12-10 18:13:39,697 INFO END GET /api/status status=200 ms=286.5
+2026-12-10 18:14:39,125 INFO START GET /api/status
+2026-12-10 18:14:39,399 INFO END GET /api/status status=200 ms=273.9
+2026-12-10 18:14:39,400 INFO START GET /api/status
+2026-12-10 18:14:39,694 INFO END GET /api/status status=200 ms=294.2
+2026-12-10 18:15:39,124 INFO START GET /api/status
+2026-12-10 18:15:39,460 INFO END GET /api/status status=200 ms=336.4
+2026-12-10 18:15:39,461 INFO START GET /api/status
+2026-12-10 18:15:39,756 INFO END GET /api/status status=200 ms=293.9
+2026-12-10 18:16:39,103 INFO START GET /api/status
+2026-12-10 18:16:39,404 INFO END GET /api/status status=200 ms=302.2
+2026-12-10 18:16:39,407 INFO START GET /api/status
+2026-12-10 18:16:39,711 INFO END GET /api/status status=200 ms=304.5
+2026-12-10 18:17:39,110 INFO START GET /api/status
+2026-12-10 18:17:39,397 INFO END GET /api/status status=200 ms=286.5
+2026-12-10 18:17:39,398 INFO START GET /api/status
+2026-12-10 18:17:39,662 INFO END GET /api/status status=200 ms=263.1
+2026-12-10 18:18:39,117 INFO START GET /api/status
+2026-12-10 18:18:39,451 INFO END GET /api/status status=200 ms=333.8
+2026-12-10 18:18:39,454 INFO START GET /api/status
+2026-12-10 18:18:39,799 INFO END GET /api/status status=200 ms=344.8
+2026-12-10 18:19:39,103 INFO START GET /api/status
+2026-12-10 18:19:39,394 INFO END GET /api/status status=200 ms=291.0
+2026-12-10 18:19:39,397 INFO START GET /api/status
+2026-12-10 18:19:39,693 INFO END GET /api/status status=200 ms=296.2
+2026-12-10 18:20:39,130 INFO START GET /api/status
+2026-12-10 18:20:39,400 INFO END GET /api/status status=200 ms=269.8
+2026-12-10 18:20:39,401 INFO START GET /api/status
+2026-12-10 18:20:39,661 INFO END GET /api/status status=200 ms=259.5
+2026-12-10 18:21:39,129 INFO START GET /api/status
+2026-12-10 18:21:39,438 INFO END GET /api/status status=200 ms=308.0
+2026-12-10 18:21:39,440 INFO START GET /api/status
+2026-12-10 18:21:39,765 INFO END GET /api/status status=200 ms=324.6
+2026-12-10 18:22:39,118 INFO START GET /api/status
+2026-12-10 18:22:39,434 INFO END GET /api/status status=200 ms=315.8
+2026-12-10 18:22:39,435 INFO START GET /api/status
+2026-12-10 18:22:39,697 INFO END GET /api/status status=200 ms=262.0
+2026-12-10 18:23:39,110 INFO START GET /api/status
+2026-12-10 18:23:39,394 INFO END GET /api/status status=200 ms=283.7
+2026-12-10 18:23:39,395 INFO START GET /api/status
+2026-12-10 18:23:39,692 INFO END GET /api/status status=200 ms=296.3
+2026-12-10 18:24:39,111 INFO START GET /api/status
+2026-12-10 18:24:39,398 INFO END GET /api/status status=200 ms=286.6
+2026-12-10 18:24:39,400 INFO START GET /api/status
+2026-12-10 18:24:39,713 INFO END GET /api/status status=200 ms=312.6
+2026-12-10 18:25:39,120 INFO START GET /api/status
+2026-12-10 18:25:39,440 INFO END GET /api/status status=200 ms=320.8
+2026-12-10 18:25:39,442 INFO START GET /api/status
+2026-12-10 18:25:39,853 INFO END GET /api/status status=200 ms=410.2
+2026-12-10 18:26:39,120 INFO START GET /api/status
+2026-12-10 18:26:39,406 INFO END GET /api/status status=200 ms=285.8
+2026-12-10 18:26:39,408 INFO START GET /api/status
+2026-12-10 18:26:39,696 INFO END GET /api/status status=200 ms=288.2
+2026-12-10 18:27:39,110 INFO START GET /api/status
+2026-12-10 18:27:39,392 INFO END GET /api/status status=200 ms=282.4
+2026-12-10 18:27:39,395 INFO START GET /api/status
+2026-12-10 18:27:39,667 INFO END GET /api/status status=200 ms=272.4
+2026-12-10 18:28:39,090 INFO START GET /api/status
+2026-12-10 18:28:39,375 INFO END GET /api/status status=200 ms=284.7
+2026-12-10 18:28:39,377 INFO START GET /api/status
+2026-12-10 18:28:39,676 INFO END GET /api/status status=200 ms=299.7
+2026-12-10 18:29:39,111 INFO START GET /api/status
+2026-12-10 18:29:39,391 INFO END GET /api/status status=200 ms=280.1
+2026-12-10 18:29:39,393 INFO START GET /api/status
+2026-12-10 18:29:39,667 INFO END GET /api/status status=200 ms=274.7
+2026-12-10 18:30:39,123 INFO START GET /api/status
+2026-12-10 18:30:39,415 INFO END GET /api/status status=200 ms=291.6
+2026-12-10 18:30:39,416 INFO START GET /api/status
+2026-12-10 18:30:39,675 INFO END GET /api/status status=200 ms=258.6
+2026-12-10 18:31:39,098 INFO START GET /api/status
+2026-12-10 18:31:39,460 INFO END GET /api/status status=200 ms=361.8
+2026-12-10 18:31:39,462 INFO START GET /api/status
+2026-12-10 18:31:39,757 INFO END GET /api/status status=200 ms=295.2
+2026-12-10 18:32:39,101 INFO START GET /api/status
+2026-12-10 18:32:39,383 INFO END GET /api/status status=200 ms=281.8
+2026-12-10 18:32:39,385 INFO START GET /api/status
+2026-12-10 18:32:39,653 INFO END GET /api/status status=200 ms=267.9
+2026-12-10 18:33:39,109 INFO START GET /api/status
+2026-12-10 18:33:39,423 INFO END GET /api/status status=200 ms=313.2
+2026-12-10 18:33:39,425 INFO START GET /api/status
+2026-12-10 18:33:39,792 INFO END GET /api/status status=200 ms=367.3
+2026-12-10 18:34:39,102 INFO START GET /api/status
+2026-12-10 18:34:39,388 INFO END GET /api/status status=200 ms=286.6
+2026-12-10 18:34:39,390 INFO START GET /api/status
+2026-12-10 18:34:39,713 INFO END GET /api/status status=200 ms=323.1
+2026-12-10 18:35:39,111 INFO START GET /api/status
+2026-12-10 18:35:39,476 INFO END GET /api/status status=200 ms=364.8
+2026-12-10 18:35:39,478 INFO START GET /api/status
+2026-12-10 18:35:39,785 INFO END GET /api/status status=200 ms=307.2
+2026-12-10 18:36:39,109 INFO START GET /api/status
+2026-12-10 18:36:39,397 INFO END GET /api/status status=200 ms=287.5
+2026-12-10 18:36:39,398 INFO START GET /api/status
+2026-12-10 18:36:39,674 INFO END GET /api/status status=200 ms=276.0
+2026-12-10 18:37:39,117 INFO START GET /api/status
+2026-12-10 18:37:39,466 INFO END GET /api/status status=200 ms=348.3
+2026-12-10 18:37:39,468 INFO START GET /api/status
+2026-12-10 18:37:39,777 INFO END GET /api/status status=200 ms=309.6
+2026-12-10 18:38:39,109 INFO START GET /api/status
+2026-12-10 18:38:39,389 INFO END GET /api/status status=200 ms=279.8
+2026-12-10 18:38:39,391 INFO START GET /api/status
+2026-12-10 18:38:39,691 INFO END GET /api/status status=200 ms=299.7
+2026-12-10 18:39:39,112 INFO START GET /api/status
+2026-12-10 18:39:39,478 INFO END GET /api/status status=200 ms=366.4
+2026-12-10 18:39:39,479 INFO START GET /api/status
+2026-12-10 18:39:39,822 INFO END GET /api/status status=200 ms=341.9
+2026-12-10 18:40:39,106 INFO START GET /api/status
+2026-12-10 18:40:39,415 INFO END GET /api/status status=200 ms=309.4
+2026-12-10 18:40:39,417 INFO START GET /api/status
+2026-12-10 18:40:39,684 INFO END GET /api/status status=200 ms=266.6
+2026-12-10 18:41:39,129 INFO START GET /api/status
+2026-12-10 18:41:39,486 INFO END GET /api/status status=200 ms=357.0
+2026-12-10 18:41:39,488 INFO START GET /api/status
+2026-12-10 18:41:39,787 INFO END GET /api/status status=200 ms=300.0
+2026-12-10 18:42:39,125 INFO START GET /api/status
+2026-12-10 18:42:39,412 INFO END GET /api/status status=200 ms=287.1
+2026-12-10 18:42:39,414 INFO START GET /api/status
+2026-12-10 18:42:39,715 INFO END GET /api/status status=200 ms=301.0
+2026-12-10 18:43:39,110 INFO START GET /api/status
+2026-12-10 18:43:39,432 INFO END GET /api/status status=200 ms=322.0
+2026-12-10 18:43:39,433 INFO START GET /api/status
+2026-12-10 18:43:39,745 INFO END GET /api/status status=200 ms=311.3
+2026-12-10 18:44:39,114 INFO START GET /api/status
+2026-12-10 18:44:39,409 INFO END GET /api/status status=200 ms=294.8
+2026-12-10 18:44:39,411 INFO START GET /api/status
+2026-12-10 18:44:39,718 INFO END GET /api/status status=200 ms=307.3
+2026-12-10 18:45:39,096 INFO START GET /api/status
+2026-12-10 18:45:39,467 INFO END GET /api/status status=200 ms=370.0
+2026-12-10 18:45:39,468 INFO START GET /api/status
+2026-12-10 18:45:39,776 INFO END GET /api/status status=200 ms=307.8
+2026-12-10 18:46:39,100 INFO START GET /api/status
+2026-12-10 18:46:39,383 INFO END GET /api/status status=200 ms=282.9
+2026-12-10 18:46:39,384 INFO START GET /api/status
+2026-12-10 18:46:39,654 INFO END GET /api/status status=200 ms=269.3
+2026-12-10 18:47:39,113 INFO START GET /api/status
+2026-12-10 18:47:39,504 INFO END GET /api/status status=200 ms=390.3
+2026-12-10 18:47:39,506 INFO START GET /api/status
+2026-12-10 18:47:39,811 INFO END GET /api/status status=200 ms=305.4
+2026-12-10 18:48:39,130 INFO START GET /api/status
+2026-12-10 18:48:39,471 INFO END GET /api/status status=200 ms=341.0
+2026-12-10 18:48:39,473 INFO START GET /api/status
+2026-12-10 18:48:39,775 INFO END GET /api/status status=200 ms=301.7
+2026-12-10 18:49:39,121 INFO START GET /api/status
+2026-12-10 18:49:39,503 INFO END GET /api/status status=200 ms=381.8
+2026-12-10 18:49:39,505 INFO START GET /api/status
+2026-12-10 18:49:39,841 INFO END GET /api/status status=200 ms=335.3
+2026-12-10 18:50:39,090 INFO START GET /api/status
+2026-12-10 18:50:39,390 INFO END GET /api/status status=200 ms=298.3
+2026-12-10 18:50:39,392 INFO START GET /api/status
+2026-12-10 18:50:39,664 INFO END GET /api/status status=200 ms=272.9
+2026-12-10 18:51:39,115 INFO START GET /api/status
+2026-12-10 18:51:39,476 INFO END GET /api/status status=200 ms=359.7
+2026-12-10 18:51:39,478 INFO START GET /api/status
+2026-12-10 18:51:39,794 INFO END GET /api/status status=200 ms=316.4
+2026-12-10 18:52:39,103 INFO START GET /api/status
+2026-12-10 18:52:39,386 INFO END GET /api/status status=200 ms=282.8
+2026-12-10 18:52:39,387 INFO START GET /api/status
+2026-12-10 18:52:39,659 INFO END GET /api/status status=200 ms=271.5
+2026-12-10 18:53:39,107 INFO START GET /api/status
+2026-12-10 18:53:39,390 INFO END GET /api/status status=200 ms=283.1
+2026-12-10 18:53:39,392 INFO START GET /api/status
+2026-12-10 18:53:39,707 INFO END GET /api/status status=200 ms=314.5
+2026-12-10 18:54:39,118 INFO START GET /api/status
+2026-12-10 18:54:39,415 INFO END GET /api/status status=200 ms=296.5
+2026-12-10 18:54:39,416 INFO START GET /api/status
+2026-12-10 18:54:39,695 INFO END GET /api/status status=200 ms=277.6
+2026-12-10 18:55:39,120 INFO START GET /api/status
+2026-12-10 18:55:39,509 INFO END GET /api/status status=200 ms=389.4
+2026-12-10 18:55:39,510 INFO START GET /api/status
+2026-12-10 18:55:39,830 INFO END GET /api/status status=200 ms=319.0
+2026-12-10 18:56:39,098 INFO START GET /api/status
+2026-12-10 18:56:39,383 INFO END GET /api/status status=200 ms=285.6
+2026-12-10 18:56:39,385 INFO START GET /api/status
+2026-12-10 18:56:39,660 INFO END GET /api/status status=200 ms=274.7
+2026-12-10 18:57:39,124 INFO START GET /api/status
+2026-12-10 18:57:39,515 INFO END GET /api/status status=200 ms=391.3
+2026-12-10 18:57:39,517 INFO START GET /api/status
+2026-12-10 18:57:39,824 INFO END GET /api/status status=200 ms=307.7
+2026-12-10 18:58:39,110 INFO START GET /api/status
+2026-12-10 18:58:39,390 INFO END GET /api/status status=200 ms=280.4
+2026-12-10 18:58:39,393 INFO START GET /api/status
+2026-12-10 18:58:39,676 INFO END GET /api/status status=200 ms=283.4
+2026-12-10 18:59:39,112 INFO START GET /api/status
+2026-12-10 18:59:39,490 INFO END GET /api/status status=200 ms=376.9
+2026-12-10 18:59:39,492 INFO START GET /api/status
+2026-12-10 18:59:39,856 INFO END GET /api/status status=200 ms=363.9
+2026-12-10 19:00:39,127 INFO START GET /api/status
+2026-12-10 19:00:39,407 INFO END GET /api/status status=200 ms=279.8
+2026-12-10 19:00:39,408 INFO START GET /api/status
+2026-12-10 19:00:39,675 INFO END GET /api/status status=200 ms=267.2
+2026-12-10 19:01:39,127 INFO START GET /api/status
+2026-12-10 19:01:39,492 INFO END GET /api/status status=200 ms=365.0
+2026-12-10 19:01:39,494 INFO START GET /api/status
+2026-12-10 19:01:39,809 INFO END GET /api/status status=200 ms=315.1
+2026-12-10 19:02:39,104 INFO START GET /api/status
+2026-12-10 19:02:39,391 INFO END GET /api/status status=200 ms=285.7
+2026-12-10 19:02:39,393 INFO START GET /api/status
+2026-12-10 19:02:39,660 INFO END GET /api/status status=200 ms=267.9
+2026-12-10 19:03:39,115 INFO START GET /api/status
+2026-12-10 19:03:39,480 INFO END GET /api/status status=200 ms=365.8
+2026-12-10 19:03:39,482 INFO START GET /api/status
+2026-12-10 19:03:39,791 INFO END GET /api/status status=200 ms=307.9
+2026-12-10 19:04:39,111 INFO START GET /api/status
+2026-12-10 19:04:39,403 INFO END GET /api/status status=200 ms=291.2
+2026-12-10 19:04:39,404 INFO START GET /api/status
+2026-12-10 19:04:39,697 INFO END GET /api/status status=200 ms=291.7
+2026-12-10 19:05:39,119 INFO START GET /api/status
+2026-12-10 19:05:39,503 INFO END GET /api/status status=200 ms=384.2
+2026-12-10 19:05:39,505 INFO START GET /api/status
+2026-12-10 19:05:39,824 INFO END GET /api/status status=200 ms=318.2
+2026-12-10 19:06:39,113 INFO START GET /api/status
+2026-12-10 19:06:39,392 INFO END GET /api/status status=200 ms=279.3
+2026-12-10 19:06:39,394 INFO START GET /api/status
+2026-12-10 19:06:39,667 INFO END GET /api/status status=200 ms=273.6
+2026-12-10 19:07:39,102 INFO START GET /api/status
+2026-12-10 19:07:39,470 INFO END GET /api/status status=200 ms=367.2
+2026-12-10 19:07:39,472 INFO START GET /api/status
+2026-12-10 19:07:39,774 INFO END GET /api/status status=200 ms=302.7
+2026-12-10 19:08:39,112 INFO START GET /api/status
+2026-12-10 19:08:39,396 INFO END GET /api/status status=200 ms=284.6
+2026-12-10 19:08:39,398 INFO START GET /api/status
+2026-12-10 19:08:39,689 INFO END GET /api/status status=200 ms=290.5
+2026-12-10 19:09:39,123 INFO START GET /api/status
+2026-12-10 19:09:39,451 INFO END GET /api/status status=200 ms=328.0
+2026-12-10 19:09:39,453 INFO START GET /api/status
+2026-12-10 19:09:39,739 INFO END GET /api/status status=200 ms=286.1
+2026-12-10 19:10:39,090 INFO START GET /api/status
+2026-12-10 19:10:39,374 INFO END GET /api/status status=200 ms=283.5
+2026-12-10 19:10:39,376 INFO START GET /api/status
+2026-12-10 19:10:39,645 INFO END GET /api/status status=200 ms=268.7
+2026-12-10 19:11:39,114 INFO START GET /api/status
+2026-12-10 19:11:39,475 INFO END GET /api/status status=200 ms=360.0
+2026-12-10 19:11:39,477 INFO START GET /api/status
+2026-12-10 19:11:39,786 INFO END GET /api/status status=200 ms=309.0
+2026-12-10 19:12:39,115 INFO START GET /api/status
+2026-12-10 19:12:39,402 INFO END GET /api/status status=200 ms=286.7
+2026-12-10 19:12:39,404 INFO START GET /api/status
+2026-12-10 19:12:39,672 INFO END GET /api/status status=200 ms=268.5
+2026-12-10 19:13:39,125 INFO START GET /api/status
+2026-12-10 19:13:39,424 INFO END GET /api/status status=200 ms=298.0
+2026-12-10 19:13:39,425 INFO START GET /api/status
+2026-12-10 19:13:39,721 INFO END GET /api/status status=200 ms=296.1
+2026-12-10 19:14:39,109 INFO START GET /api/status
+2026-12-10 19:14:39,395 INFO END GET /api/status status=200 ms=284.5
+2026-12-10 19:14:39,396 INFO START GET /api/status
+2026-12-10 19:14:39,698 INFO END GET /api/status status=200 ms=301.9
+2026-12-10 19:15:39,128 INFO START GET /api/status
+2026-12-10 19:15:39,520 INFO END GET /api/status status=200 ms=392.3
+2026-12-10 19:15:39,522 INFO START GET /api/status
+2026-12-10 19:15:39,828 INFO END GET /api/status status=200 ms=305.6
+2026-12-10 19:16:39,110 INFO START GET /api/status
+2026-12-10 19:16:39,388 INFO END GET /api/status status=200 ms=277.9
+2026-12-10 19:16:39,390 INFO START GET /api/status
+2026-12-10 19:16:39,657 INFO END GET /api/status status=200 ms=266.8
+2026-12-10 19:17:39,094 INFO START GET /api/status
+2026-12-10 19:17:39,382 INFO END GET /api/status status=200 ms=288.1
+2026-12-10 19:17:39,383 INFO START GET /api/status
+2026-12-10 19:17:39,654 INFO END GET /api/status status=200 ms=269.9
+2026-12-10 19:18:39,115 INFO START GET /api/status
+2026-12-10 19:18:39,483 INFO END GET /api/status status=200 ms=367.9
+2026-12-10 19:18:39,484 INFO START GET /api/status
+2026-12-10 19:18:39,782 INFO END GET /api/status status=200 ms=297.1
+2026-12-10 19:19:39,103 INFO START GET /api/status
+2026-12-10 19:19:39,397 INFO END GET /api/status status=200 ms=294.3
+2026-12-10 19:19:39,398 INFO START GET /api/status
+2026-12-10 19:19:39,684 INFO END GET /api/status status=200 ms=285.0
+2026-12-10 19:20:39,103 INFO START GET /api/status
+2026-12-10 19:20:39,386 INFO END GET /api/status status=200 ms=283.7
+2026-12-10 19:20:39,388 INFO START GET /api/status
+2026-12-10 19:20:39,661 INFO END GET /api/status status=200 ms=272.7
+2026-12-10 19:21:39,120 INFO START GET /api/status
+2026-12-10 19:21:39,473 INFO END GET /api/status status=200 ms=352.5
+2026-12-10 19:21:39,475 INFO START GET /api/status
+2026-12-10 19:21:39,782 INFO END GET /api/status status=200 ms=306.6
+2026-12-10 19:22:39,130 INFO START GET /api/status
+2026-12-10 19:22:39,410 INFO END GET /api/status status=200 ms=280.5
+2026-12-10 19:22:39,412 INFO START GET /api/status
+2026-12-10 19:22:39,675 INFO END GET /api/status status=200 ms=262.1
+2026-12-10 19:23:39,097 INFO START GET /api/status
+2026-12-10 19:23:39,384 INFO END GET /api/status status=200 ms=288.0
+2026-12-10 19:23:39,386 INFO START GET /api/status
+2026-12-10 19:23:39,677 INFO END GET /api/status status=200 ms=291.2
+2026-12-10 19:24:39,107 INFO START GET /api/status
+2026-12-10 19:24:39,400 INFO END GET /api/status status=200 ms=292.7
+2026-12-10 19:24:39,402 INFO START GET /api/status
+2026-12-10 19:24:39,685 INFO END GET /api/status status=200 ms=282.9
+2026-12-10 19:25:39,110 INFO START GET /api/status
+2026-12-10 19:25:39,481 INFO END GET /api/status status=200 ms=371.7
+2026-12-10 19:25:39,483 INFO START GET /api/status
+2026-12-10 19:25:39,799 INFO END GET /api/status status=200 ms=315.1
+2026-12-10 19:26:39,106 INFO START GET /api/status
+2026-12-10 19:26:39,391 INFO END GET /api/status status=200 ms=284.2
+2026-12-10 19:26:39,392 INFO START GET /api/status
+2026-12-10 19:26:39,659 INFO END GET /api/status status=200 ms=267.3
+2026-12-10 19:27:39,105 INFO START GET /api/status
+2026-12-10 19:27:39,476 INFO END GET /api/status status=200 ms=371.3
+2026-12-10 19:27:39,478 INFO START GET /api/status
+2026-12-10 19:27:39,804 INFO END GET /api/status status=200 ms=326.2
+2026-12-10 19:28:39,107 INFO START GET /api/status
+2026-12-10 19:28:39,393 INFO END GET /api/status status=200 ms=286.3
+2026-12-10 19:28:39,394 INFO START GET /api/status
+2026-12-10 19:28:39,703 INFO END GET /api/status status=200 ms=308.4
+2026-12-10 19:29:39,113 INFO START GET /api/status
+2026-12-10 19:29:39,504 INFO END GET /api/status status=200 ms=390.5
+2026-12-10 19:29:39,506 INFO START GET /api/status
+2026-12-10 19:29:39,865 INFO END GET /api/status status=200 ms=358.7
+2026-12-10 19:30:39,118 INFO START GET /api/status
+2026-12-10 19:30:39,398 INFO END GET /api/status status=200 ms=279.3
+2026-12-10 19:30:39,399 INFO START GET /api/status
+2026-12-10 19:30:39,666 INFO END GET /api/status status=200 ms=266.2
+2026-12-10 19:31:39,102 INFO START GET /api/status
+2026-12-10 19:31:39,470 INFO END GET /api/status status=200 ms=368.7
+2026-12-10 19:31:39,472 INFO START GET /api/status
+2026-12-10 19:31:39,788 INFO END GET /api/status status=200 ms=315.9
+2026-12-10 19:32:39,104 INFO START GET /api/status
+2026-12-10 19:32:39,388 INFO END GET /api/status status=200 ms=284.1
+2026-12-10 19:32:39,390 INFO START GET /api/status
+2026-12-10 19:32:39,658 INFO END GET /api/status status=200 ms=267.9
+2026-12-10 19:33:39,135 INFO START GET /api/status
+2026-12-10 19:33:39,453 INFO END GET /api/status status=200 ms=318.4
+2026-12-10 19:33:39,455 INFO START GET /api/status
+2026-12-10 19:33:39,780 INFO END GET /api/status status=200 ms=325.2
+2026-12-10 19:34:39,110 INFO START GET /api/status
+2026-12-10 19:34:39,395 INFO END GET /api/status status=200 ms=284.6
+2026-12-10 19:34:39,396 INFO START GET /api/status
+2026-12-10 19:34:39,688 INFO END GET /api/status status=200 ms=291.0
+2026-12-10 19:35:39,106 INFO START GET /api/status
+2026-12-10 19:35:39,476 INFO END GET /api/status status=200 ms=370.2
+2026-12-10 19:35:39,478 INFO START GET /api/status
+2026-12-10 19:35:39,795 INFO END GET /api/status status=200 ms=317.0
+2026-12-10 19:36:39,109 INFO START GET /api/status
+2026-12-10 19:36:39,395 INFO END GET /api/status status=200 ms=286.3
+2026-12-10 19:36:39,397 INFO START GET /api/status
+2026-12-10 19:36:39,667 INFO END GET /api/status status=200 ms=269.8
+2026-12-10 19:37:39,132 INFO START GET /api/status
+2026-12-10 19:37:39,487 INFO END GET /api/status status=200 ms=354.5
+2026-12-10 19:37:39,488 INFO START GET /api/status
+2026-12-10 19:37:39,821 INFO END GET /api/status status=200 ms=333.1
+2026-12-10 19:38:39,109 INFO START GET /api/status
+2026-12-10 19:38:39,392 INFO END GET /api/status status=200 ms=282.4
+2026-12-10 19:38:39,394 INFO START GET /api/status
+2026-12-10 19:38:39,674 INFO END GET /api/status status=200 ms=280.5
+2026-12-10 19:39:39,123 INFO START GET /api/status
+2026-12-10 19:39:39,484 INFO END GET /api/status status=200 ms=360.1
+2026-12-10 19:39:39,485 INFO START GET /api/status
+2026-12-10 19:39:39,820 INFO END GET /api/status status=200 ms=334.7
+2026-12-10 19:40:39,099 INFO START GET /api/status
+2026-12-10 19:40:39,386 INFO END GET /api/status status=200 ms=286.9
+2026-12-10 19:40:39,388 INFO START GET /api/status
+2026-12-10 19:40:39,681 INFO END GET /api/status status=200 ms=293.9
+2026-12-10 19:41:39,108 INFO START GET /api/status
+2026-12-10 19:41:39,475 INFO END GET /api/status status=200 ms=366.7
+2026-12-10 19:41:39,477 INFO START GET /api/status
+2026-12-10 19:41:39,796 INFO END GET /api/status status=200 ms=318.6
+2026-12-10 19:42:39,103 INFO START GET /api/status
+2026-12-10 19:42:39,389 INFO END GET /api/status status=200 ms=286.5
+2026-12-10 19:42:39,392 INFO START GET /api/status
+2026-12-10 19:42:39,658 INFO END GET /api/status status=200 ms=267.1
+2026-12-10 19:43:39,119 INFO START GET /api/status
+2026-12-10 19:43:39,404 INFO END GET /api/status status=200 ms=284.8
+2026-12-10 19:43:39,405 INFO START GET /api/status
+2026-12-10 19:43:39,696 INFO END GET /api/status status=200 ms=289.6
+2026-12-10 19:44:39,101 INFO START GET /api/status
+2026-12-10 19:44:39,383 INFO END GET /api/status status=200 ms=281.5
+2026-12-10 19:44:39,384 INFO START GET /api/status
+2026-12-10 19:44:39,667 INFO END GET /api/status status=200 ms=281.9
+2026-12-10 19:45:39,131 INFO START GET /api/status
+2026-12-10 19:45:39,482 INFO END GET /api/status status=200 ms=350.5
+2026-12-10 19:45:39,484 INFO START GET /api/status
+2026-12-10 19:45:39,824 INFO END GET /api/status status=200 ms=340.4
+2026-12-10 19:46:39,100 INFO START GET /api/status
+2026-12-10 19:46:39,393 INFO END GET /api/status status=200 ms=293.9
+2026-12-10 19:46:39,396 INFO START GET /api/status
+2026-12-10 19:46:39,670 INFO END GET /api/status status=200 ms=274.5
+2026-12-10 19:47:39,119 INFO START GET /api/status
+2026-12-10 19:47:39,481 INFO END GET /api/status status=200 ms=361.3
+2026-12-10 19:47:39,482 INFO START GET /api/status
+2026-12-10 19:47:39,805 INFO END GET /api/status status=200 ms=322.7
+2026-12-10 19:48:39,106 INFO START GET /api/status
+2026-12-10 19:48:39,432 INFO END GET /api/status status=200 ms=326.4
+2026-12-10 19:48:39,434 INFO START GET /api/status
+2026-12-10 19:48:39,760 INFO END GET /api/status status=200 ms=324.9
+2026-12-10 19:49:39,106 INFO START GET /api/status
+2026-12-10 19:49:39,483 INFO END GET /api/status status=200 ms=377.0
+2026-12-10 19:49:39,485 INFO START GET /api/status
+2026-12-10 19:49:39,844 INFO END GET /api/status status=200 ms=358.5
+2026-12-10 19:50:39,103 INFO START GET /api/status
+2026-12-10 19:50:39,390 INFO END GET /api/status status=200 ms=286.1
+2026-12-10 19:50:39,392 INFO START GET /api/status
+2026-12-10 19:50:39,658 INFO END GET /api/status status=200 ms=265.6
+2026-12-10 19:51:39,104 INFO START GET /api/status
+2026-12-10 19:51:39,508 INFO END GET /api/status status=200 ms=403.3
+2026-12-10 19:51:39,510 INFO START GET /api/status
+2026-12-10 19:51:39,843 INFO END GET /api/status status=200 ms=333.3
+2026-12-10 19:52:39,103 INFO START GET /api/status
+2026-12-10 19:52:39,393 INFO END GET /api/status status=200 ms=288.5
+2026-12-10 19:52:39,394 INFO START GET /api/status
+2026-12-10 19:52:39,661 INFO END GET /api/status status=200 ms=267.5
+2026-12-10 19:53:39,110 INFO START GET /api/status
+2026-12-10 19:53:39,397 INFO END GET /api/status status=200 ms=286.1
+2026-12-10 19:53:39,399 INFO START GET /api/status
+2026-12-10 19:53:39,699 INFO END GET /api/status status=200 ms=300.2
+2026-12-10 19:54:39,102 INFO START GET /api/status
+2026-12-10 19:54:39,388 INFO END GET /api/status status=200 ms=285.4
+2026-12-10 19:54:39,390 INFO START GET /api/status
+2026-12-10 19:54:39,673 INFO END GET /api/status status=200 ms=283.4
+2026-12-10 19:55:39,096 INFO START GET /api/status
+2026-12-10 19:55:39,388 INFO END GET /api/status status=200 ms=292.6
+2026-12-10 19:55:39,390 INFO START GET /api/status
+2026-12-10 19:55:39,656 INFO END GET /api/status status=200 ms=265.2
+2026-12-10 19:56:39,103 INFO START GET /api/status
+2026-12-10 19:56:39,391 INFO END GET /api/status status=200 ms=287.2
+2026-12-10 19:56:39,392 INFO START GET /api/status
+2026-12-10 19:56:39,662 INFO END GET /api/status status=200 ms=269.6
+2026-12-10 19:57:39,114 INFO START GET /api/status
+2026-12-10 19:57:39,491 INFO END GET /api/status status=200 ms=375.9
+2026-12-10 19:57:39,493 INFO START GET /api/status
+2026-12-10 19:57:39,806 INFO END GET /api/status status=200 ms=313.0
+2026-12-10 19:58:39,101 INFO START GET /api/status
+2026-12-10 19:58:39,391 INFO END GET /api/status status=200 ms=289.2
+2026-12-10 19:58:39,393 INFO START GET /api/status
+2026-12-10 19:58:39,675 INFO END GET /api/status status=200 ms=282.4
+2026-12-10 19:59:39,121 INFO START GET /api/status
+2026-12-10 19:59:39,519 INFO END GET /api/status status=200 ms=397.8
+2026-12-10 19:59:39,521 INFO START GET /api/status
+2026-12-10 19:59:39,885 INFO END GET /api/status status=200 ms=364.4
+2026-12-10 20:00:39,125 INFO START GET /api/status
+2026-12-10 20:00:39,398 INFO END GET /api/status status=200 ms=272.7
+2026-12-10 20:00:39,400 INFO START GET /api/status
+2026-12-10 20:00:39,669 INFO END GET /api/status status=200 ms=269.1
+2026-12-10 20:01:39,123 INFO START GET /api/status
+2026-12-10 20:01:39,520 INFO END GET /api/status status=200 ms=396.8
+2026-12-10 20:01:39,522 INFO START GET /api/status
+2026-12-10 20:01:39,916 INFO END GET /api/status status=200 ms=393.6
+2026-12-10 20:02:39,108 INFO START GET /api/status
+2026-12-10 20:02:39,456 INFO END GET /api/status status=200 ms=347.7
+2026-12-10 20:02:39,458 INFO START GET /api/status
+2026-12-10 20:02:39,779 INFO END GET /api/status status=200 ms=320.8

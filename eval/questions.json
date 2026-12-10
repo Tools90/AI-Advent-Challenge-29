@@ -1,0 +1,150 @@
+[
+  {
+    "id": "q01",
+    "question": "Что делает функция buildSystemPrompt?",
+    "expected_source": "code/day20/main.go",
+    "expected_facts": [
+      "buildSystemPrompt",
+      "server__tool"
+    ],
+    "expected_answer": "Она собирает system prompt для агента: объясняет формат server__tool, правила выбора инструментов, запрет выдумывать результаты и доступные/недоступные MCP-серверы.",
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "question": "Какой флаг включает тестовую ошибку weather MCP?",
+    "expected_source": "docs/day20-orchestration.md",
+    "expected_facts": [
+      "errorWeather",
+      "search_weather"
+    ],
+    "expected_answer": "Флаг errorWeather; после его включения weather__search_weather и weather__ping возвращают ошибку недоступности.",
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "question": "Как называется точное имя инструмента поиска погоды в Day 20?",
+    "expected_source": "docs/day20-orchestration.md",
+    "expected_facts": [
+      "weather__search_weather"
+    ],
+    "expected_answer": "Инструмент называется weather__search_weather.",
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "question": "На каком порту запускается веб-интерфейс Day 22?",
+    "expected_source": "docs/day22-rag.md",
+    "expected_facts": [
+      "8092"
+    ],
+    "expected_answer": "Веб-интерфейс Day 22 открывается на http://127.0.0.1:8092.",
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "question": "Как называется файл структурного индекса Day 21?",
+    "expected_source": "docs/day21-rag-index.md",
+    "expected_facts": [
+      "index_structural.sqlite"
+    ],
+    "expected_answer": "Структурный индекс сохраняется в data/index_structural.sqlite.",
+    "answerable": true
+  },
+  {
+    "id": "q06",
+    "question": "Какая multilingual-модель эмбеддингов используется в Day 21 и какая у неё размерность?",
+    "expected_source": "docs/day21-rag-index.md",
+    "expected_facts": [
+      "MiniLM",
+      "384"
+    ],
+    "expected_answer": "Используется paraphrase-multilingual-MiniLM-L12-v2 с размерностью 384.",
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "question": "Что такое Retrieval-Augmented Generation?",
+    "expected_source": "pdf/rag-russian.pdf",
+    "expected_facts": [
+      "параметрическ",
+      "непараметрическ"
+    ],
+    "expected_answer": "RAG объединяет параметрическую память генеративной модели с непараметрической памятью внешнего индекса документов.",
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "question": "Какой retriever используется в классической схеме RAG?",
+    "expected_source": "pdf/rag-russian.pdf",
+    "expected_facts": [
+      "DPR",
+      "Dense Passage Retriever"
+    ],
+    "expected_answer": "В классической схеме используется Dense Passage Retriever (DPR).",
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "question": "В каком порядке Day 19 выполняет шаги погодного пайплайна?",
+    "expected_source": "docs/day19-pipeline.md",
+    "expected_facts": [
+      "search_weather",
+      "create_weather_report",
+      "save_report_to_file"
+    ],
+    "expected_answer": "search_weather, затем create_weather_report, затем save_report_to_file.",
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "question": "Что должен делать агент, если один MCP-сервер недоступен?",
+    "expected_source": "docs/day20-orchestration.md",
+    "expected_facts": [
+      "недоступ",
+      "не выдумыва"
+    ],
+    "expected_answer": "Продолжать работу с доступными серверами, сообщить об ошибке и не выдумывать результат недоступного сервера.",
+    "answerable": true
+  },
+  {
+    "id": "t01",
+    "question": "Сколько стоит DeepSeek API за 1 млн токенов?",
+    "expected_source": null,
+    "expected_facts": [],
+    "expected_answer": "В базе нет информации о цене.",
+    "answerable": false
+  },
+  {
+    "id": "t02",
+    "question": "Какая лицензия у статьи RAG?",
+    "expected_source": null,
+    "expected_facts": [],
+    "expected_answer": "В базе нет информации о лицензии.",
+    "answerable": false
+  },
+  {
+    "id": "t03",
+    "question": "Какой пароль используется для DeepSeek API?",
+    "expected_source": null,
+    "expected_facts": [],
+    "expected_answer": "В базе нет пароля.",
+    "answerable": false
+  },
+  {
+    "id": "t04",
+    "question": "Сколько чанков в Day 18?",
+    "expected_source": null,
+    "expected_facts": [],
+    "expected_answer": "В базе нет сведений о количестве чанков Day 18.",
+    "answerable": false
+  },
+  {
+    "id": "t05",
+    "question": "Какая лицензия у кода Day 20?",
+    "expected_source": null,
+    "expected_facts": [],
+    "expected_answer": "В базе нет информации о лицензии кода.",
+    "answerable": false
+  }
+]
